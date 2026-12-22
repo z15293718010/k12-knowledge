@@ -33,7 +33,7 @@
     "aiGenerated": true,
     "notTextbookContent": true,
     "total": 0,
-    "note": "公开版辅助合集保持 0 条；地图/题库/小语种/助手练习/闯关路径依据校对台账单独开放"
+    "note": "公开版辅助合集保持 0 条；讲解/地图/题库/小语种/助手练习/闯关路径依据校对台账单独开放"
   },
   "counts": {
     "topics": 4385,
@@ -59,7 +59,7 @@
       "初中": 1317,
       "高中": 1161
     },
-    "explanations": 0,
+    "explanations": 35,
     "explanationsBySubject": {
       "biology": 2,
       "chemistry": 1,
@@ -82,9 +82,9 @@
     "quizQuestions": 42,
     "bankQuestions": 122,
     "bankChapters": 0,
-    "pitfallCards": 0,
-    "examples": 0,
-    "assistantPracticeItems": 1846,
+    "pitfallCards": 70,
+    "examples": 103,
+    "assistantPracticeItems": 459,
     "minorLanguages": 13,
     "minorLanguageLessons": 0,
     "minorLanguageWords": 780,
@@ -103,7 +103,7 @@
     "建立教材正典与 AI 辅助合集双轨制：4385 条人教版目录受 SHA-256 指纹保护、AI 不得改写，7519 条 AI 辅助收集与生成内容集中归档至「AI 辅助合集」并逐条标注 ai_draft",
     "小语种练习接入 AI 小助手：1560 道双向词义题与 39 张易混辨析卡，支持语种/主题专项与弱点直链；全部归入 AI 辅助合集、独立于人教版 K12 正典"
   ],
-  "notice": "公开版收录受 SHA-256 指纹保护的人教版正典目录（4385 条），以及依据 content/approval-record.json 逐条规则核验与人工复核签名的世界人文地图、年表、人文专题、章节自测、独立题库、小语种、AI 小助手练习与闯关路径（均为本库原创、非教材原文）；七段式讲解正文与 AI 辅助合集仍为本地草稿，暂不公开。",
+  "notice": "公开版收录受 SHA-256 指纹保护的人教版正典目录（4385 条），以及依据 content/approval-record.json 逐条人工审读、规则核验与人工复核签名的 35 条七段式讲解、世界人文地图、年表、人文专题、章节自测、独立题库、小语种、AI 小助手练习与闯关路径（均为本库原创、非教材原文）；知识依赖图与 AI 辅助合集仍为本地草稿，暂不公开。",
   "publicApproval": {
     "record": "content/approval-record.json",
     "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
@@ -113,6 +113,7 @@
       "atlas",
       "bank",
       "chronology",
+      "explanations",
       "humanities",
       "languages",
       "path",

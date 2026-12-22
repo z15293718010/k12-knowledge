@@ -6,16 +6,17 @@
 
 公开版采用「**正典指纹保护 + 校对签名台账放行**」双保险：本地预览源（`data/*.json`）仍如实保留 `aiGenerated: true` 与 `ai_draft` 草稿标识，`content/approval-record.json` 登记逐条规则核验与人工复核的校对人及源文件 SHA-256；`build_public.py` 仅在源指纹与台账一致时放行对应模块，并在公开快照中标注 `reviewStatus: proofread` 与校对人。
 
-已签名开放模块：**人文地图（355 锚点）、历史年表（80 条）、人文专题（50 张）、章节自测（12 章 42 题）、独立题库（122 题 + 122 变式）、小语种（13 语种 780 词）、AI 小助手题库/语言练习与闯关路径**。仍未公开：七段式讲解正文、知识依赖图与「AI 辅助合集」（公开版保持 `total = 0`）。
+已签名开放模块：**35 条七段式讲解（含 70 张易错辨析卡、103 道阶梯突破例题，逐条人工审读记录见 `content/proofread-explanations-log.json`）、人文地图（355 锚点）、历史年表（80 条）、人文专题（50 张）、章节自测（12 章 42 题）、独立题库（122 题 + 122 变式）、小语种（13 语种 780 词）、AI 小助手讲解衍生/题库/语言练习与闯关路径**。仍未公开：知识依赖图与「AI 辅助合集」（公开版保持 `total = 0`）。
 
 ```bash
+python3 scripts/proofread_explanations.py  # 讲解内容审读校订一次性脚本（修订 content/*.md 并生成逐条审阅记录）
 python3 scripts/approve_modules.py         # 逐条核验并刷新校对签名台账（修改过开放模块后必跑）
 python3 scripts/build_public.py --check    # 校验正典指纹与台账口径（4385 条）
 python3 scripts/build_public.py            # 生成 public/ 目录
 node scripts/test_public.js                # 校验开放模块完整、ai_draft 条目 0、0 死链
 ```
 
-将该目录上传到 GitHub Pages / Cloudflare Pages / EdgeOne Pages 即可获得免费二级域名。讲解正文完成人工逐条审定后，按同一台账机制追加签名即可开放。
+将该目录上传到 GitHub Pages / Cloudflare Pages / EdgeOne Pages 即可获得免费二级域名。新增讲解或改动任一开放模块后，先完成逐条审读再运行 `approve_modules.py` 追加签名；源指纹与台账不一致时公开构建会直接拒绝。
 
 **一键同步到 GitHub Pages**（仓库已建好并开启 Pages 后，以后更新只需一条命令，网址不变）：
 
