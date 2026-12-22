@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小语种学习 · 中小学知识讲解库</title>
+<meta name="description" content="免费公益的 13 语种入门学习模块（含英语生活口语）：主题短课、词表朗读、翻转闪卡、词义配对、听音辨词与 AI 小工具箱，接入站内 AI 小助手。全部原创 AI 草稿，不收集作答数据。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h11' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="assets/subjects.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/languages.css">
+<link rel="stylesheet" href="assets/tips.css">
+</head>
+<body class="page-languages">
+<header class="site-header">
+  <a class="brand" href="./">
+    <svg class="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 10h16M8 16h16M8 22h11" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span class="brand-name">中小学知识讲解库</span>
+  </a>
+  <nav class="site-nav" aria-label="主导航">
+    <a class="nav-link" href="./">首页</a>
+    <div class="nav-item has-menu">
+      <button type="button" class="nav-link back" aria-haspopup="true" aria-expanded="false">知识点<span class="caret" aria-hidden="true"></span></button>
+      <div class="nav-menu" role="menu" aria-label="按学段学科浏览" data-group="explore">
+        <a class="nav-link subject-link on" data-subject="math" role="menuitem" href="explore/">数学</a>
+        <a class="nav-link subject-link" data-subject="english" role="menuitem" href="explore/?subject=english">英语</a>
+        <a class="nav-link subject-link" data-subject="physics" role="menuitem" href="explore/?subject=physics">物理</a>
+        <a class="nav-link subject-link" data-subject="chinese" role="menuitem" href="explore/?subject=chinese">语文</a>
+      </div>
+    </div>
+    <a class="nav-link" href="atlas.html" data-no-subject>人文地图</a>
+    <a class="nav-link" href="quiz.html" data-no-subject>章节自测</a>
+    <a class="nav-link" href="bank.html" data-no-subject>题库</a>
+    <a class="nav-link" href="path.html" data-no-subject>闯关路径</a>
+    <a class="nav-link" href="assistant.html" data-no-subject>AI 小助手</a>
+    <a class="nav-link" href="ai-collection.html" data-no-subject>AI 辅助合集</a>
+    <a class="nav-link active" href="languages.html" data-no-subject aria-current="page">小语种</a>
+    <a class="nav-link" href="about.html" data-no-subject>关于纠错</a>
+  </nav>
+</header>
+<div class="public-notice" role="note"><strong>公开版口径说明：</strong>本公开站点仅收录受 SHA-256 指纹保护的 <strong>3666 条人教版教材正典目录</strong>；讲解、题库、自测、地图锚点、年表、人文专题、小语种词库、闯关路径与 AI 辅助合集等未人工校对内容（ai_draft）暂不公开，待逐条校对并签署校对人后再开放。</div>
+
+<main class="lng">
+  <section class="lng-head">
+    <nav class="lng-crumb" aria-label="面包屑">
+      <a href="./">首页</a><span aria-hidden="true">/</span><span aria-current="page">小语种学习</span>
+    </nav>
+    <div class="lng-head-row">
+      <div>
+        <h1>小语种学习 · 13 语种零基础入门（含英语生活口语）</h1>
+        <p class="lede">主题短课 · 词表朗读 · 翻转闪卡 · 词义配对 · 听音辨词 · AI 小工具箱</p>
+      </div>
+      <div class="lng-badge" role="note"><span class="lng-dot" aria-hidden="true"></span>原创 AI 草稿 · 待人工校对</div>
+    </div>
+    <div class="lng-notice" role="note">
+      <p><strong>功能与版权说明：</strong>本模块参考 <a href="https://www.lingohut.com/zh" target="_blank" rel="noopener noreferrer">LingoHut</a> 的<strong>功能形态</strong>（多语种、主题短课、词表、闪卡、配对、朗读与小测），<strong>未复制其词库、音频、文案、图像或品牌标识</strong>；下列词条、句型与工具卡均为本库原创整理，逐条标注 <code>ai_draft</code>，公开部署前须人工校对。</p>
+      <p>朗读仅调用浏览器内置语音合成，无外链音频、不做语音打分；不计时、不记分、不排名，不写 localStorage / Cookie，「还需巩固」与错题反查仅在本页内存有效，刷新即清空。小语种不属于人教版 K12 教材正典，全部归档于 <a href="ai-collection.html" data-no-subject>AI 辅助合集</a>；其中「英语」为生活口语主题词，与 K12 人教版英语教材目录严格隔离，不混用、不改写正典。</p>
+    </div>
+  </section>
+
+  <div id="warm-tip-slot" data-tip-scene="languages"></div>
+
+  <section class="lng-picker" aria-labelledby="lng-picker-title">
+    <div class="lng-picker-head">
+      <h2 id="lng-picker-title">选择语种</h2>
+      <span class="lng-picker-hint" id="lng-picker-hint">正在加载语种…</span>
+    </div>
+    <div class="lng-grid" id="lng-grid" aria-busy="true"></div>
+  </section>
+
+  <section class="lng-workspace" aria-label="学习工作台">
+    <div class="lng-main">
+      <div class="lng-tabs" role="tablist" aria-label="学习方式">
+        <button type="button" class="lng-tab on" role="tab" aria-selected="true" data-tab="lessons">主题课程</button>
+        <button type="button" class="lng-tab" role="tab" aria-selected="false" data-tab="words">词表与朗读</button>
+        <button type="button" class="lng-tab" role="tab" aria-selected="false" data-tab="cards">翻转闪卡</button>
+        <button type="button" class="lng-tab" role="tab" aria-selected="false" data-tab="match">词义配对</button>
+        <button type="button" class="lng-tab" role="tab" aria-selected="false" data-tab="listen">听音辨词</button>
+        <button type="button" class="lng-tab" role="tab" aria-selected="false" data-tab="tools">AI 小工具箱</button>
+      </div>
+      <div class="lng-panel" id="lng-panel" role="tabpanel" aria-live="polite"></div>
+    </div>
+
+    <aside class="lng-side" aria-label="课程进度与巩固清单">
+      <section class="lng-side-card" aria-labelledby="lng-current-title">
+        <h2 id="lng-current-title">当前课程</h2>
+        <div id="lng-current" class="lng-current">正在加载…</div>
+      </section>
+      <section class="lng-side-card" aria-labelledby="lng-weak-title">
+        <div class="lng-weak-head">
+          <h2 id="lng-weak-title">本次还需巩固</h2>
+          <span class="lng-weak-count" id="lng-weak-count">0</span>
+        </div>
+        <p class="lng-mini">仅本页内存有效，刷新即清空</p>
+        <div id="lng-weak-list" class="lng-weak-list"></div>
+        <div class="lng-weak-actions" id="lng-weak-actions" hidden>
+          <button type="button" id="lng-review-cards" class="lng-btn lng-btn-primary">复习这些词</button>
+          <a id="lng-ask-assistant" class="lng-btn lng-btn-ghost" href="assistant.html?mode=lang" data-no-subject>交给 AI 小助手</a>
+          <button type="button" id="lng-weak-clear" class="lng-btn lng-btn-text">清空</button>
+        </div>
+      </section>
+      <section class="lng-side-card" aria-labelledby="lng-tools-title">
+        <h2 id="lng-tools-title">小语种 AI 小工具</h2>
+        <ul class="lng-tool-mini" id="lng-tool-mini"></ul>
+      </section>
+    </aside>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>内容整理：知识库志愿者 · 免费公益、非商用。</p>
+  <p>框架数据基于 <a href="https://github.com/zhujiuyi/jiaocaitupu" target="_blank" rel="noopener noreferrer">zhujiuyi/jiaocaitupu</a> 修改，采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 许可，仅限非商业使用。详见 <a href="about.html" data-no-subject>关于纠错</a>。</p>
+</footer>
+<script src="assets/motion.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/languages.js"></script>
+<script src="assets/tips.js"></script>
+</body>
+</html>

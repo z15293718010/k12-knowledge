@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>闯关学习路径 · 中小学知识讲解库</title>
+<meta name="description" content="分单元引导式闯关路径：短关逐题即时反馈、单元指南、内嵌回看关与多样化互动题型。不计时、不记分、不排名、不收集作答数据。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h11' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="assets/subjects.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/path.css">
+<link rel="stylesheet" href="assets/tips.css">
+</head>
+<body class="page-path">
+<header class="site-header">
+  <a class="brand" href="./">
+    <svg class="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 10h16M8 16h16M8 22h11" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span class="brand-name">中小学知识讲解库</span>
+  </a>
+  <nav class="site-nav" aria-label="主导航">
+    <a class="nav-link" href="./">首页</a>
+    <div class="nav-item has-menu">
+      <button type="button" class="nav-link back" aria-haspopup="true" aria-expanded="false">知识点<span class="caret" aria-hidden="true"></span></button>
+      <div class="nav-menu" role="menu" aria-label="按学段学科浏览" data-group="explore">
+        <a class="nav-link subject-link on" data-subject="math" role="menuitem" href="explore/">数学</a>
+        <a class="nav-link subject-link" data-subject="english" role="menuitem" href="explore/?subject=english">英语</a>
+        <a class="nav-link subject-link" data-subject="physics" role="menuitem" href="explore/?subject=physics">物理</a>
+        <a class="nav-link subject-link" data-subject="chinese" role="menuitem" href="explore/?subject=chinese">语文</a>
+      </div>
+    </div>
+    <a class="nav-link" href="atlas.html" data-no-subject>人文地图</a>
+    <a class="nav-link" href="quiz.html" data-no-subject>章节自测</a>
+    <a class="nav-link" href="bank.html" data-no-subject>题库</a>
+    <a class="nav-link active" href="path.html" data-no-subject aria-current="page">闯关路径</a>
+    <a class="nav-link" href="assistant.html" data-no-subject>AI 小助手</a>
+    <a class="nav-link" href="languages.html" data-no-subject>小语种</a>
+    <a class="nav-link" href="ai-collection.html" data-no-subject>AI 辅助合集</a>
+    <a class="nav-link" href="about.html" data-no-subject>关于纠错</a>
+  </nav>
+</header>
+<div class="public-notice" role="note"><strong>公开版口径说明：</strong>本公开站点仅收录受 SHA-256 指纹保护的 <strong>3666 条人教版教材正典目录</strong>；讲解、题库、自测、地图锚点、年表、人文专题、小语种词库、闯关路径与 AI 辅助合集等未人工校对内容（ai_draft）暂不公开，待逐条校对并签署校对人后再开放。</div>
+
+<main class="path-page">
+  <section class="path-hero">
+    <div>
+      <h1>闯关学习路径</h1>
+      <p class="lede">分单元循序渐进 · 短关即时反馈 · 内嵌回看关 · 解释我的答案</p>
+    </div>
+    <div class="path-hero-badge" role="note"><span aria-hidden="true"></span>原创 AI 草稿 · 待人工校对</div>
+  </section>
+
+  <div id="warm-tip-slot" data-tip-scene="path"></div>
+
+  <section class="path-notice" role="note">
+    <p><strong>借鉴形态与合规边界：</strong>本模块只借鉴同类学习应用的功能形态（引导式路径、短关即时反馈、单元指南、间隔复习、多样化互动题型），<strong>不复制其任何词库、题目、图像、角色、文案或品牌标识</strong>；全部题目来自本库原创内容重组。</p>
+    <p>为坚持纯公益、零成本与隐私保护，<strong>不设连胜打卡、XP 积分、排行榜、爱心体力、宝石商店、订阅付费、限时挑战、账号与推送</strong>；不计时、不记分、不排名，本关进度与错题仅保存在当前页面内存中，刷新即清空，不写 localStorage / Cookie / IndexedDB。</p>
+  </section>
+
+  <section class="path-picker" aria-labelledby="path-picker-title">
+    <div class="path-picker-head">
+      <div class="path-group-tabs" role="tablist" aria-label="路径类别">
+        <button type="button" class="path-group-tab on" role="tab" aria-selected="true" data-group="k12">K12 人教版</button>
+        <button type="button" class="path-group-tab" role="tab" aria-selected="false" data-group="language">小语种（含英语）</button>
+      </div>
+      <span class="path-picker-hint" id="path-picker-hint">正在加载路径…</span>
+    </div>
+    <div class="path-track-list" id="path-track-list" role="tablist" aria-label="选择学习路径"></div>
+  </section>
+
+  <section class="path-layout">
+    <div class="path-main">
+      <div class="path-track-head" id="path-track-head"></div>
+      <div class="path-progress" id="path-progress"></div>
+      <div class="path-units" id="path-units" aria-live="polite"></div>
+    </div>
+    <aside class="path-side" aria-label="单元指南与练习中心">
+      <section class="path-card" id="path-guide" aria-live="polite">
+        <h2>单元指南</h2>
+        <p class="path-card-empty">点选任意单元的「指南」按钮，查看核心理解与直达链接。</p>
+      </section>
+      <section class="path-card" id="path-hub">
+        <h2>练习中心</h2>
+        <p class="path-hub-note">按需专项练习，不计时、不记分、不限次数。</p>
+        <button type="button" class="path-hub-btn" id="path-hub-wrong">错题回炉 <span id="path-wrong-count">0</span></button>
+        <button type="button" class="path-hub-btn" id="path-hub-match">词义配对专项</button>
+        <button type="button" class="path-hub-btn" id="path-hub-listen">听音辨词专项</button>
+        <a class="path-hub-link" href="assistant.html" data-no-subject>去 AI 小助手按难点出题 →</a>
+      </section>
+      <section class="path-card path-rules">
+        <h2>本页如何算「完成」</h2>
+        <ul>
+          <li>每关 1–6 小题，答完即显示反馈与「解释我的答案」。</li>
+          <li>答错或自评「还需巩固」会自动进入本页错题回炉清单。</li>
+          <li>每 3 个单元后有一次「回看关」，把已学内容隔段距离再练一次。</li>
+          <li>进度与清单仅本次会话有效，刷新页面全部清空。</li>
+        </ul>
+      </section>
+    </aside>
+  </section>
+</main>
+
+<div class="path-overlay" id="path-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="path-lesson-title">
+  <div class="path-lesson">
+    <div class="path-lesson-top">
+      <button type="button" class="path-lesson-close" id="path-lesson-close" aria-label="退出本关">✕ 退出</button>
+      <div class="path-lesson-bar"><div class="path-lesson-bar-fill" id="path-lesson-bar-fill"></div></div>
+      <span class="path-lesson-step" id="path-lesson-step">1 / 1</span>
+    </div>
+    <div class="path-lesson-body" id="path-lesson-body"></div>
+    <div class="path-lesson-foot" id="path-lesson-foot"></div>
+  </div>
+</div>
+
+<script src="assets/path.js"></script>
+<script src="assets/tips.js"></script>
+</body>
+</html>

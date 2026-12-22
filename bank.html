@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题库 · 中小学知识讲解库</title>
+<meta name="description" content="小学到高中十科 · 本库原创课标内巩固题。跨章节按多维筛选浏览，即时查看思路与解析，不计时、不记分、不收集作答数据。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h11' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="assets/subjects.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/bank.css">
+<link rel="stylesheet" href="assets/tips.css">
+</head>
+<body class="page-bank">
+<header class="site-header">
+  <a class="brand" href="./">
+    <svg class="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 10h16M8 16h16M8 22h11" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span class="brand-name">中小学知识讲解库</span>
+  </a>
+  <nav class="site-nav" aria-label="主导航">
+    <a class="nav-link" href="./">首页</a>
+    <div class="nav-item has-menu">
+      <button type="button" class="nav-link back" aria-haspopup="true" aria-expanded="false">知识点<span class="caret" aria-hidden="true"></span></button>
+      <div class="nav-menu" role="menu" aria-label="按学段学科浏览" data-group="explore">
+        <a class="nav-link subject-link on" data-subject="math" role="menuitem" href="explore/">数学</a>
+        <a class="nav-link subject-link" data-subject="english" role="menuitem" href="explore/?subject=english">英语</a>
+        <a class="nav-link subject-link" data-subject="physics" role="menuitem" href="explore/?subject=physics">物理</a>
+        <a class="nav-link subject-link" data-subject="chinese" role="menuitem" href="explore/?subject=chinese">语文</a>
+      </div>
+    </div>
+    <a class="nav-link" href="atlas.html" data-no-subject>人文地图</a>
+    <a class="nav-link" href="quiz.html" data-no-subject>章节自测</a>
+    <a class="nav-link active" href="bank.html" data-no-subject aria-current="page">题库</a>
+    <a class="nav-link" href="path.html" data-no-subject>闯关路径</a>
+    <a class="nav-link" href="assistant.html" data-no-subject>AI 小助手</a>
+    <a class="nav-link" href="ai-collection.html" data-no-subject>AI 辅助合集</a>
+    <a class="nav-link" href="languages.html" data-no-subject>小语种</a>
+    <a class="nav-link" href="about.html" data-no-subject>关于纠错</a>
+  </nav>
+</header>
+<div class="public-notice" role="note"><strong>公开版口径说明：</strong>本公开站点仅收录受 SHA-256 指纹保护的 <strong>3666 条人教版教材正典目录</strong>；讲解、题库、自测、地图锚点、年表、人文专题、小语种词库、闯关路径与 AI 辅助合集等未人工校对内容（ai_draft）暂不公开，待逐条校对并签署校对人后再开放。</div>
+<main class="bank">
+  <section class="bank-head">
+    <nav class="bank-breadcrumb" aria-label="面包屑">
+      <a href="./">首页</a><span aria-hidden="true">/</span><span aria-current="page">题库</span>
+    </nav>
+    <h1>题库</h1>
+    <p class="lede">小学到高中十科 · 本库原创课标内巩固题</p>
+    <div class="bank-notice" role="note" aria-label="内容与使用说明">
+      <p class="bank-notice-title">本库原创 · 课标内巩固题 · 不收录全网真题/试卷</p>
+      <p>不抓取全网题目、真题或试卷；作答仅在当前页面内存中即时核对，不计时、不记分、不排名、不收集作答数据，也不写入本地存储或 Cookie。</p>
+      <p>每题含原题与变式，解析随版本变化，帮助从不同角度理解同一知识点。</p>
+    </div>
+  </section>
+
+  <div id="warm-tip-slot" data-tip-scene="bank"></div>
+
+  <section class="bank-toolbar" aria-label="筛选与浏览方式">
+    <button type="button" id="bank-filters-toggle" class="bank-filters-toggle" aria-expanded="false" aria-controls="bank-filters">展开筛选条件</button>
+    <div id="bank-filters" class="bank-filters">
+      <div class="bank-filter-line">
+        <div class="bank-segmented" id="bank-stage" role="group" aria-label="学段筛选">
+          <button type="button" class="bank-seg on" data-stage="" aria-pressed="true">全部</button>
+          <button type="button" class="bank-seg" data-stage="小学" aria-pressed="false">小学</button>
+          <button type="button" class="bank-seg" data-stage="初中" aria-pressed="false">初中</button>
+          <button type="button" class="bank-seg" data-stage="高中" aria-pressed="false">高中</button>
+        </div>
+        <div class="bank-segmented" id="bank-mode" role="group" aria-label="浏览模式">
+          <button type="button" class="bank-seg on" data-mode="order" aria-pressed="true">顺序</button>
+          <button type="button" class="bank-seg" data-mode="random" aria-pressed="false">随机</button>
+        </div>
+        <button type="button" id="bank-shuffle" class="bank-shuffle">换一批</button>
+      </div>
+      <div class="bank-filter-line bank-filter-line--fields">
+        <label class="bank-field">
+          <span>学科</span>
+          <select id="bank-subject" aria-label="学科筛选"><option value="">全部学科</option></select>
+        </label>
+        <label class="bank-field">
+          <span>年级</span>
+          <select id="bank-grade" aria-label="年级筛选"><option value="">全部年级</option></select>
+        </label>
+        <label class="bank-field">
+          <span>章节</span>
+          <select id="bank-chapter" aria-label="章节筛选"><option value="">全部章节</option></select>
+        </label>
+        <label class="bank-field bank-field--search">
+          <span>知识点 / 题干搜索</span>
+          <input id="bank-search" type="search" placeholder="搜索知识点名、章节或题干" autocomplete="off" aria-label="搜索知识点名、章节或题干">
+        </label>
+      </div>
+    </div>
+    <p id="bank-summary" class="bank-summary" aria-live="polite">正在加载题库…</p>
+  </section>
+
+  <section class="bank-body" aria-label="题目列表与待巩固知识点">
+    <aside id="bank-weak" class="bank-weak" aria-labelledby="bank-weak-title">
+      <div class="bank-weak-head">
+        <div class="bank-weak-heading">
+          <h2 id="bank-weak-title" class="bank-weak-title">待巩固知识点</h2>
+          <p class="bank-weak-sub">仅本次浏览有效，刷新即清空，不记录个人信息</p>
+        </div>
+        <button type="button" id="bank-weak-toggle" class="bank-weak-toggle" aria-expanded="true" aria-controls="bank-weak-body">收起</button>
+      </div>
+      <div id="bank-weak-body" class="bank-weak-body">
+        <div id="bank-weak-list" class="bank-weak-list" aria-live="polite"></div>
+        <button type="button" id="bank-weak-clear" class="bank-weak-clear" hidden>清除本次记录</button>
+      </div>
+    </aside>
+    <div class="bank-list-wrap">
+      <div id="bank-list" class="bank-list"></div>
+      <div id="bank-empty" class="bank-empty" hidden></div>
+      <div id="bank-more-wrap" class="bank-more-wrap" hidden>
+        <button type="button" id="bank-more" class="bank-more">加载更多</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>内容整理：知识库志愿者 · 免费公益、非商用。</p>
+  <p>框架数据基于 <a href="https://github.com/zhujiuyi/jiaocaitupu" target="_blank" rel="noopener noreferrer">zhujiuyi/jiaocaitupu</a> 修改，采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 许可，仅限非商业使用。详见 <a href="about.html" data-no-subject>关于纠错</a>。</p>
+</footer>
+<script src="assets/motion.js"></script>
+<script src="assets/subjects.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/bank.js"></script>
+<script src="assets/tips.js"></script>
+</body>
+</html>

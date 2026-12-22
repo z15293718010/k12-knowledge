@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>章节自测 · 中小学知识讲解库</title>
+<meta name="description" content="按学段、学科、章节巩固课堂知识，即时看思路与解析。免费公益、非商用，不记分、不计时、不收集作答数据。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h11' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="assets/subjects.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/quiz.css">
+<link rel="stylesheet" href="assets/tips.css">
+</head>
+<body class="page-quiz">
+<header class="site-header">
+  <a class="brand" href="./">
+    <svg class="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 10h16M8 16h16M8 22h11" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span class="brand-name">中小学知识讲解库</span>
+  </a>
+  <nav class="site-nav" aria-label="主导航">
+    <a class="nav-link" href="./">首页</a>
+    <div class="nav-item has-menu">
+      <button type="button" class="nav-link back" aria-haspopup="true" aria-expanded="false">知识点<span class="caret" aria-hidden="true"></span></button>
+      <div class="nav-menu" role="menu" aria-label="按学段学科浏览" data-group="explore">
+        <a class="nav-link subject-link on" data-subject="math" role="menuitem" href="explore/">数学</a>
+        <a class="nav-link subject-link" data-subject="english" role="menuitem" href="explore/?subject=english">英语</a>
+        <a class="nav-link subject-link" data-subject="physics" role="menuitem" href="explore/?subject=physics">物理</a>
+        <a class="nav-link subject-link" data-subject="chinese" role="menuitem" href="explore/?subject=chinese">语文</a>
+      </div>
+    </div>
+    <a class="nav-link" href="atlas.html" data-no-subject>人文地图</a>
+    <a class="nav-link active" href="quiz.html" data-no-subject aria-current="page">章节自测</a>
+    <a class="nav-link" href="bank.html" data-no-subject>题库</a>
+    <a class="nav-link" href="path.html" data-no-subject>闯关路径</a>
+    <a class="nav-link" href="assistant.html" data-no-subject>AI 小助手</a>
+    <a class="nav-link" href="ai-collection.html" data-no-subject>AI 辅助合集</a>
+    <a class="nav-link" href="languages.html" data-no-subject>小语种</a>
+    <a class="nav-link" href="about.html" data-no-subject>关于纠错</a>
+  </nav>
+</header>
+<div class="public-notice" role="note"><strong>公开版口径说明：</strong>本公开站点仅收录受 SHA-256 指纹保护的 <strong>3666 条人教版教材正典目录</strong>；讲解、题库、自测、地图锚点、年表、人文专题、小语种词库、闯关路径与 AI 辅助合集等未人工校对内容（ai_draft）暂不公开，待逐条校对并签署校对人后再开放。</div>
+<main class="quiz">
+  <section class="quiz-head">
+    <nav class="quiz-breadcrumb" aria-label="面包屑">
+      <a href="./">首页</a><span aria-hidden="true">/</span><span aria-current="page">章节自测</span>
+    </nav>
+    <h1>章节自测</h1>
+    <p class="lede">按学段、学科、章节巩固课堂知识，即时看思路与解析</p>
+    <p class="quiz-head-note">作答仅在当前页面即时核对，不计时、不记分、不排名、不收集作答数据。</p>
+  </section>
+
+  <div id="warm-tip-slot" data-tip-scene="quiz"></div>
+
+  <section class="quiz-toolbar" aria-label="筛选章节">
+    <div class="quiz-filter-line">
+      <div class="quiz-segmented" id="quiz-stage" role="group" aria-label="学段筛选">
+        <button type="button" class="quiz-seg on" data-stage="" aria-pressed="true">全部</button>
+        <button type="button" class="quiz-seg" data-stage="小学" aria-pressed="false">小学</button>
+        <button type="button" class="quiz-seg" data-stage="初中" aria-pressed="false">初中</button>
+        <button type="button" class="quiz-seg" data-stage="高中" aria-pressed="false">高中</button>
+      </div>
+      <label class="quiz-field quiz-field--subject">
+        <span>学科</span>
+        <select id="quiz-subject" aria-label="学科筛选"><option value="">全部学科</option></select>
+      </label>
+      <label class="quiz-field quiz-field--search">
+        <span>章节搜索</span>
+        <input id="quiz-search" type="search" placeholder="搜索章节名或自测标题" autocomplete="off" aria-label="搜索章节">
+      </label>
+    </div>
+    <p class="quiz-summary" id="quiz-summary" aria-live="polite">正在加载章节…</p>
+  </section>
+
+  <section class="quiz-layout" aria-label="章节目录与答题区">
+    <button type="button" id="quiz-chapters-toggle" class="quiz-chapters-toggle" aria-expanded="false" aria-controls="quiz-sidebar">展开章节目录</button>
+    <aside class="quiz-sidebar" id="quiz-sidebar" aria-label="章节目录">
+      <h2 class="quiz-sidebar-title">章节目录</h2>
+      <div id="quiz-chapters" class="quiz-chapters"><p class="quiz-muted">正在加载章节…</p></div>
+    </aside>
+    <div id="quiz-panel" class="quiz-panel"><p class="quiz-muted">正在加载自测题…</p></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>内容整理：知识库志愿者 · 免费公益、非商用。</p>
+  <p>框架数据基于 <a href="https://github.com/zhujiuyi/jiaocaitupu" target="_blank" rel="noopener noreferrer">zhujiuyi/jiaocaitupu</a> 修改，采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 许可，仅限非商业使用。详见 <a href="about.html" data-no-subject>关于纠错</a>。</p>
+</footer>
+<script src="assets/motion.js"></script>
+<script src="assets/subjects.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/quiz.js"></script>
+<script src="assets/tips.js"></script>
+</body>
+</html>

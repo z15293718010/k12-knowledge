@@ -1,0 +1,95 @@
+{
+  "schema": "ai-assisted-collection/1",
+  "policy": "公开版仅收录已人工校对的 AI 辅助条目；当前全部条目为 ai_draft，暂不公开",
+  "aiGenerated": true,
+  "notTextbookContent": true,
+  "canonicalCatalog": "data/pep-catalog.json",
+  "counts": {
+    "topicAssists": 0,
+    "explanations": 0,
+    "bank": 0,
+    "quizzes": 0,
+    "atlas": 0,
+    "chronology": 0,
+    "humanities": 0,
+    "dependencyGraph": 0,
+    "minorLanguages": 0,
+    "learningPath": 0
+  },
+  "total": 0,
+  "groupMeta": [
+    {
+      "key": "topicAssists",
+      "label": "知识点辅助解读",
+      "desc": "描述、掌握标准、诊断题、前置原因与课标备注（非教材原文）",
+      "count": 3666
+    },
+    {
+      "key": "explanations",
+      "label": "七段式讲解与难点卡",
+      "desc": "定义、思维导图、讲解、难点举例、阶梯突破例题、易错辨析与小结",
+      "count": 35
+    },
+    {
+      "key": "bank",
+      "label": "题库与变式",
+      "desc": "本库原创题与真实变式，逐题独立解析",
+      "count": 122
+    },
+    {
+      "key": "quizzes",
+      "label": "章节自测题",
+      "desc": "按章节编排的课标内巩固题",
+      "count": 42
+    },
+    {
+      "key": "atlas",
+      "label": "人文地图锚点",
+      "desc": "历史与地理坐标锚点导读、朝代与地貌季风说明",
+      "count": 355
+    },
+    {
+      "key": "chronology",
+      "label": "历史年表",
+      "desc": "中国朝代与世界各国政权时间线导读",
+      "count": 80
+    },
+    {
+      "key": "humanities",
+      "label": "人文专题卡片",
+      "desc": "自然与人文地理、文明交流专题导读",
+      "count": 50
+    },
+    {
+      "key": "dependencyGraph",
+      "label": "知识依赖图",
+      "desc": "由 AI 辅助推断的前置关系，仅供学习路径参考",
+      "count": 1
+    },
+    {
+      "key": "minorLanguages",
+      "label": "小语种原创词条与工具卡",
+      "desc": "13 语种（含英语生活口语）主题词表、场景句、易混辨析与发音要点（非教材原文、非第三方词库）",
+      "count": 871
+    },
+    {
+      "key": "learningPath",
+      "label": "闯关学习路径与互动练习",
+      "desc": "借鉴同类应用引导路径与即时反馈形态的原创关卡、回看关与六类互动题（非教材原文、无积分排名）",
+      "count": 1578
+    }
+  ],
+  "groups": {
+    "topicAssists": [],
+    "explanations": [],
+    "bank": [],
+    "quizzes": [],
+    "atlas": [],
+    "chronology": [],
+    "humanities": [],
+    "dependencyGraph": [],
+    "minorLanguages": [],
+    "learningPath": []
+  },
+  "updatedAt": "2026-12-22"
+}

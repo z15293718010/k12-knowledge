@@ -1,0 +1,107 @@
+/* 温馨提示语与名人名言卡片：暖色护眼、浅色主题，仅装饰与陪伴，不记分不排名。 */
+.warm-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  max-width: 1180px;
+  margin: 20px auto;
+  padding: 14px 18px;
+  border: 1px solid #FDE68A;
+  border-left: 4px solid #F59E0B;
+  border-radius: 12px;
+  background: #FFFBEB;
+  color: #78350F;
+  box-shadow: 0 2px 8px rgba(180, 83, 9, 0.05);
+}
+.warm-tip--explore {
+  border-color: #BAE6FD;
+  border-left-color: #0EA5E9;
+  background: #F0F9FF;
+  color: #0C4A6E;
+}
+.warm-tip--quote {
+  border-color: #DDD6FE;
+  border-left-color: #8B5CF6;
+  background: #F5F3FF;
+  color: #4C1D95;
+  box-shadow: 0 2px 8px rgba(91, 33, 182, 0.05);
+}
+.warm-tip-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #FEF3C7;
+  color: #D97706;
+}
+.warm-tip--explore .warm-tip-icon { background: #E0F2FE; color: #0284C7; }
+.warm-tip--quote .warm-tip-icon { background: #EDE9FE; color: #7C3AED; }
+.warm-tip-icon svg { display: block; width: 24px; height: 24px; }
+.warm-tip-body { flex: 1 1 auto; min-width: 0; }
+.warm-tip-kicker {
+  margin: 0 0 2px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  opacity: 0.75;
+}
+.warm-tip-title { display: block; font-size: 1rem; line-height: 1.45; margin-bottom: 3px; }
+.warm-tip-quote {
+  margin: 2px 0 6px;
+  padding-left: 10px;
+  border-left: 3px solid #A78BFA;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.warm-tip-text { margin: 0; font-size: 0.88rem; line-height: 1.65; opacity: 0.92; }
+.warm-tip-source {
+  margin: 5px 0 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  opacity: 0.78;
+  text-align: right;
+}
+.warm-tip-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin-top: 6px;
+  color: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.warm-tip-actions {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.warm-tip-next, .warm-tip-kind {
+  min-height: 32px;
+  padding: 5px 11px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0.82;
+  cursor: pointer;
+}
+.warm-tip-kind { opacity: 0.7; }
+.warm-tip-next:hover, .warm-tip-kind:hover { opacity: 1; background: rgba(255, 255, 255, 0.65); }
+.page-home .warm-tip { margin: 24px 0 4px; }
+.page-assistant .warm-tip, .page-atlas .warm-tip { margin: 14px 0 0; }
+.page-path .warm-tip, .page-languages .warm-tip { margin: 14px 20px; }
+.page-quiz .warm-tip, .page-bank .warm-tip { margin: 14px auto 0; }
+@media (max-width: 600px) {
+  .warm-tip { flex-wrap: wrap; padding: 12px 14px; gap: 10px; }
+  .warm-tip-actions { flex-direction: row; margin-left: auto; }
+}

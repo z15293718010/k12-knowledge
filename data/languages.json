@@ -1,0 +1,24 @@
+{
+  "schema": "cnm.minor.languages/v1",
+  "version": "2026.12",
+  "updatedAt": "2026-12-22",
+  "policy": "公开版未收录未校对词条；小语种原创词条全部为 ai_draft，待人工校对后开放",
+  "aiGenerated": true,
+  "reviewStatus": "ai_draft",
+  "notTextbookContent": true,
+  "counts": {
+    "languages": 0,
+    "lessons": 0,
+    "words": 0,
+    "tools": 0,
+    "assistantItems": 0,
+    "confusionCards": 0
+  },
+  "languages": [],
+  "lessons": [],
+  "words": [],
+  "confusionCards": [],
+  "assistantItems": [],
+  "resources": {},
+  "tools": []
+}

@@ -1,0 +1,1246 @@
+{
+  "schema": "cnm.warm.tips/v2",
+  "updatedAt": "2026-12-22",
+  "policy": "站点公益陪伴文案与公用领域名句导读，非教材原文、非知识点讲解；不计时、不记分、不排名、不写本地存储",
+  "count": 70,
+  "counts": {
+    "tip": 42,
+    "quote": 28
+  },
+  "items": [
+    {
+      "id": "tip_world_go_out",
+      "kind": "tip",
+      "category": "探索",
+      "title": "世界那么大，该出去看看",
+      "text": "书本里的山河、季风与古城，都在真实世界里等着你。先在人文地图里认识它们，再抬头看看窗外的天空；有机会和家人一起走出去，把课本知识与真实风景连起来。",
+      "scenes": [
+        "home",
+        "atlas"
+      ],
+      "emphasis": true,
+      "link": {
+        "href": "atlas.html",
+        "label": "打开世界人文地图 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_places_stories",
+      "kind": "tip",
+      "category": "探索",
+      "title": "一个地名，常常装着好几门课",
+      "text": "同一个地方，可能有朝代更替、有季风与地貌，也有当地人的生活习惯与特色建筑。点开地图上的锚点，就能把历史和地理串成一条线。",
+      "scenes": [
+        "atlas",
+        "home"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "atlas.html?theme=customs",
+        "label": "看各国生活习惯 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_eye_rest",
+      "kind": "tip",
+      "category": "护眼",
+      "title": "看屏幕 20 分钟，抬头望远处 20 秒",
+      "text": "眼睛累了就先歇一歇，站起来伸个懒腰、喝口水，比硬撑着多刷十道题更有用。",
+      "scenes": [
+        "home",
+        "atlas",
+        "assistant",
+        "path",
+        "languages",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": true,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_slow_is_fast",
+      "kind": "tip",
+      "category": "学习",
+      "title": "慢慢来，比较快",
+      "text": "今天真正弄懂一个小知识点，胜过匆匆翻过十页。遇到卡住的地方，先看看三级提示，再自己试一次。",
+      "scenes": [
+        "home",
+        "assistant",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_mistake_gift",
+      "kind": "tip",
+      "category": "学习",
+      "title": "错题是在指路，不是在扣分",
+      "text": "这里不计时、不记分、不排名。做错或点「还需巩固」，只是帮你找到下一站该补哪里。",
+      "scenes": [
+        "assistant",
+        "path",
+        "quiz",
+        "bank",
+        "home"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_ask_voice",
+      "kind": "tip",
+      "category": "学习",
+      "title": "不会打字，也可以直接说",
+      "text": "在 AI 小助手里点一下麦克风，用普通话说说想练的难点即可；音频由本机浏览器识别，本站不录音、不上传。",
+      "scenes": [
+        "assistant",
+        "home"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "assistant.html",
+        "label": "去试试语音提问 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_parent_talk",
+      "kind": "tip",
+      "category": "亲子",
+      "title": "陪孩子聊思路，比替他给答案更好",
+      "text": "不妨问一句「你第一步是怎么想的？」——把思路说清楚，往往比多做题更能建立信心。",
+      "scenes": [
+        "home",
+        "path",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "about.html",
+        "label": "了解隐私与教材口径 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_daily_words",
+      "kind": "tip",
+      "category": "语言",
+      "title": "每天记住三个词，比一次背三十个更牢",
+      "text": "语言是慢慢长出来的。读一读、听一听、换到句子里用一次，比单纯盯着词表更不容易忘。",
+      "scenes": [
+        "languages",
+        "home"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "languages.html",
+        "label": "打开小语种词表 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_curiosity",
+      "kind": "tip",
+      "category": "探索",
+      "title": "好奇心是最好的老师",
+      "text": "为什么会刮季风？为什么古城总建在河边？带着问题去查讲解，知识就不再是一行行文字。",
+      "scenes": [
+        "home",
+        "atlas",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_breathing",
+      "kind": "tip",
+      "category": "护眼",
+      "title": "远近交替看，眼睛会松一口气",
+      "text": "看久了近处的字，不妨望望窗外的树梢或远处的楼，让眼睛的肌肉换一换节奏。",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank",
+        "path",
+        "languages"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_posture",
+      "kind": "tip",
+      "category": "作息",
+      "title": "坐直一点，肩膀放下来",
+      "text": "别扭的姿势会让身体先累。脚踩地面、屏幕与视线齐平，学起来也更精神。",
+      "scenes": [
+        "home",
+        "assistant",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_water",
+      "kind": "tip",
+      "category": "作息",
+      "title": "先喝一口水，再开始下一节",
+      "text": "学习间隙补充一点水分，比一口气坐两三个小时更照顾身体。",
+      "scenes": [
+        "home",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_sunlight",
+      "kind": "tip",
+      "category": "护眼",
+      "title": "好天气，到户外走十分钟",
+      "text": "自然光和远眺是眼睛的好朋友。课间出去活动一下，回来注意力反而更集中。",
+      "scenes": [
+        "home",
+        "atlas",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_sleep",
+      "kind": "tip",
+      "category": "作息",
+      "title": "睡够了，记忆才来得及整理",
+      "text": "睡眠不是偷懒，大脑会在夜里把白天学过的东西慢慢归位。别用熬夜换进度。",
+      "scenes": [
+        "home",
+        "path",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_break",
+      "kind": "tip",
+      "category": "作息",
+      "title": "休息也是学习计划的一部分",
+      "text": "学一段、歇一小会儿，再回来接着看，比一直硬撑到头晕更有效率。",
+      "scenes": [
+        "home",
+        "assistant",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_one_thing",
+      "kind": "tip",
+      "category": "专注",
+      "title": "一次只做一件事",
+      "text": "把别的页面先收起来，只留当下这一小节。专心十分钟，胜过心不在焉一小时。",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_read_aloud",
+      "kind": "tip",
+      "category": "学习",
+      "title": "读不出来，往往是还没真懂",
+      "text": "试着用自己的话把概念讲一遍，或者小声念出来；卡住的那句，就是值得再看一眼的地方。",
+      "scenes": [
+        "home",
+        "assistant",
+        "quiz",
+        "languages",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_write_down",
+      "kind": "tip",
+      "category": "学习",
+      "title": "手里写一遍，脑子里留得更久",
+      "text": "不只是盯着看，顺手把关键步骤或新词写一遍，手和眼一起帮忙记忆。",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank",
+        "languages"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_first_principles",
+      "kind": "tip",
+      "category": "学习",
+      "title": "先问「为什么」，再记「是什么」",
+      "text": "弄明白一个公式、一个朝代、一种气候是怎么来的，比死记结论更不容易忘。",
+      "scenes": [
+        "home",
+        "atlas",
+        "assistant",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_connect",
+      "kind": "tip",
+      "category": "学习",
+      "title": "新知识，找个老朋友牵上手",
+      "text": "把今天学的内容和已经懂的那一点连起来，知识就不再是散落的单页。",
+      "scenes": [
+        "home",
+        "atlas",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_review",
+      "kind": "tip",
+      "category": "学习",
+      "title": "隔一天再看，比当天重复三遍更牢",
+      "text": "过一阵子还能想起来，说明真的记住了；忘了也没关系，再看一次就好。",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank",
+        "languages"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_ask_question",
+      "kind": "tip",
+      "category": "学习",
+      "title": "问出问题，就已经懂了一半",
+      "text": "「这一步为什么这样」「它和昨天那个有什么不同」——好问题比快答案更珍贵。",
+      "scenes": [
+        "home",
+        "assistant",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_no_rush",
+      "kind": "tip",
+      "category": "心态",
+      "title": "不必和别人比快慢",
+      "text": "每颗种子发芽的时间不同。今天比昨天多明白一点点，就值得给自己一个点头。",
+      "scenes": [
+        "home",
+        "path",
+        "quiz",
+        "bank",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_be_kind_self",
+      "kind": "tip",
+      "category": "心态",
+      "title": "卡住了，先对自己温柔一点",
+      "text": "谁都会遇到看不懂的一页。先放一放、换个角度，或者请小助手给一级提示，都不丢人。",
+      "scenes": [
+        "home",
+        "assistant",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_effort_not_score",
+      "kind": "tip",
+      "category": "心态",
+      "title": "把注意力放在「弄懂」上",
+      "text": "这里的练习没有分数和排名；你真正收获的，是「原来是这样」的那一刻。",
+      "scenes": [
+        "quiz",
+        "bank",
+        "assistant",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_courage",
+      "kind": "tip",
+      "category": "心态",
+      "title": "敢说「我还不会」，是进步的开始",
+      "text": "把不会的地方标出来，下一站才知道往哪儿走。藏着不说，它才会一直挡路。",
+      "scenes": [
+        "assistant",
+        "path",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_small_step",
+      "kind": "tip",
+      "category": "习惯",
+      "title": "今天只要前进一小步",
+      "text": "不必等「状态最好」才开始。先打开一页、读一段，往往就自然接上了。",
+      "scenes": [
+        "home",
+        "path",
+        "languages",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_regular",
+      "kind": "tip",
+      "category": "习惯",
+      "title": "短一点、常一点，比偶尔突击更稳",
+      "text": "每天十来分钟，比周末一口气熬很久更容易坚持，也更少疲惫。",
+      "scenes": [
+        "home",
+        "languages",
+        "path",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_check_source",
+      "kind": "tip",
+      "category": "习惯",
+      "title": "看到新说法，顺手核对一下出处",
+      "text": "年份、人名、地名最怕记串。多查一步，知识就多一分可靠。",
+      "scenes": [
+        "home",
+        "atlas",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_map_compare",
+      "kind": "tip",
+      "category": "探索",
+      "title": "把地图和历史年表摆在一起看",
+      "text": "同一个年份，不同大陆正在发生什么？对照着看，世界一下子有了立体感。",
+      "scenes": [
+        "atlas",
+        "home"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "atlas.html",
+        "label": "去人文地图对照 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_landform",
+      "kind": "tip",
+      "category": "探索",
+      "title": "地貌会说话，季风有方向",
+      "text": "为什么有些地方多雨、有些地方干燥？看山脉走向与海陆位置，答案往往就藏在地图里。",
+      "scenes": [
+        "atlas",
+        "home"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "atlas.html?theme=landform",
+        "label": "看地貌与季风图层 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_customs",
+      "kind": "tip",
+      "category": "探索",
+      "title": "远方的生活习惯，也值得认真了解",
+      "text": "一顿饭、一座屋顶、一种问候方式，背后都是当地气候与历史的长久积累。",
+      "scenes": [
+        "atlas",
+        "languages",
+        "home"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "atlas.html?theme=customs",
+        "label": "看各国生活习惯 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_building",
+      "kind": "tip",
+      "category": "探索",
+      "title": "建筑是写在大地上的历史书",
+      "text": "尖顶为了排雪、厚墙为了隔热、庭院为了通风；看懂一座房子，就看懂了一方水土。",
+      "scenes": [
+        "atlas",
+        "home"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "atlas.html?theme=architecture",
+        "label": "看特色建筑 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_photo",
+      "kind": "tip",
+      "category": "探索",
+      "title": "看一眼真实风景，再回到课本",
+      "text": "照片里的山、河与古城，能把书上的名词变成可以想象的画面。",
+      "scenes": [
+        "atlas",
+        "home"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_listen_first",
+      "kind": "tip",
+      "category": "语言",
+      "title": "先听一遍，再开口跟读",
+      "text": "耳朵先熟悉节奏，嘴巴就不容易紧张。读得不像也没关系，大胆读出来就好。",
+      "scenes": [
+        "languages",
+        "home"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_use_word",
+      "kind": "tip",
+      "category": "语言",
+      "title": "把一个新词放进自己的句子里",
+      "text": "「今天我……」哪怕只造一个短短的句子，这个词就从词表走进了你的生活。",
+      "scenes": [
+        "languages",
+        "home"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_mistake_word",
+      "kind": "tip",
+      "category": "语言",
+      "title": "念错、拼错，是语言在给你反馈",
+      "text": "每种语言都有和汉语不一样的地方，多对照一次易混辨析，就会越来越顺。",
+      "scenes": [
+        "languages",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_path_guide",
+      "kind": "tip",
+      "category": "学习",
+      "title": "路径是一张地图，不是一条跑道",
+      "text": "闯关路径帮你安排顺序，但不必赶着往前冲；遇到想回看的关卡，随时停下来就好。",
+      "scenes": [
+        "path",
+        "home"
+      ],
+      "emphasis": false,
+      "link": {
+        "href": "path.html",
+        "label": "看看学习路径 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_weak_review",
+      "kind": "tip",
+      "category": "学习",
+      "title": "弱点清单，是给自己准备的复习单",
+      "text": "点「还需巩固」收集起来的知识点，只留在当前页面内存里，方便你回头再看一眼。",
+      "scenes": [
+        "path",
+        "assistant",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_parent_listen",
+      "kind": "tip",
+      "category": "亲子",
+      "title": "听孩子讲五分钟，比追问「考了多少」更好",
+      "text": "让他挑一个今天觉得有意思的知识点讲给你听，眼里的光比任何分数都清楚。",
+      "scenes": [
+        "home",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_parent_company",
+      "kind": "tip",
+      "category": "亲子",
+      "title": "陪伴不是盯着，而是一起好奇",
+      "text": "遇到不确定的答案，不妨说「我们一起查一查」，这比立刻给结论更有力量。",
+      "scenes": [
+        "home",
+        "atlas",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "tip_screen_balance",
+      "kind": "tip",
+      "category": "亲子",
+      "title": "屏幕之外，还有一整个真实世界",
+      "text": "一起做饭、散步、看云、认星星，和生活连起来的知识，孩子会记得更久。",
+      "scenes": [
+        "home",
+        "atlas"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_learning_teacher",
+      "kind": "quote",
+      "category": "勤学",
+      "title": "三人行，必有我师焉。择其善者而从之，其不善者而改之。",
+      "text": "身边的人各有长处，也各有值得提醒自己的地方；保持虚心，处处都能学到东西。",
+      "author": "孔子",
+      "source": "《论语·述而》",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_review_new",
+      "kind": "quote",
+      "category": "勤学",
+      "title": "温故而知新，可以为师矣。",
+      "text": "回头再看学过的知识，常会读出新的体会；复习不是重复，而是重新发现。",
+      "author": "孔子",
+      "source": "《论语·为政》",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_think_learn",
+      "kind": "quote",
+      "category": "治学",
+      "title": "学而不思则罔，思而不学则殆。",
+      "text": "只读书不琢磨容易迷糊，只空想不查证容易跑偏；学与思要结伴走。",
+      "author": "孔子",
+      "source": "《论语·为政》",
+      "scenes": [
+        "home",
+        "assistant",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_love_learning",
+      "kind": "quote",
+      "category": "治学",
+      "title": "知之者不如好之者，好之者不如乐之者。",
+      "text": "从「知道」到「喜欢」，再到「乐意钻研」，兴趣会让学习变得更轻松。",
+      "author": "孔子",
+      "source": "《论语·雍也》",
+      "scenes": [
+        "home",
+        "path",
+        "languages"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_keep_going",
+      "kind": "quote",
+      "category": "笃行",
+      "title": "譬如为山，未成一篑，止，吾止也；譬如平地，虽覆一篑，进，吾往也。",
+      "text": "差一筐土就成山，停不停在自己；才刚倒下第一筐，继续也在自己。进度由你决定。",
+      "author": "孔子",
+      "source": "《论语·子罕》",
+      "scenes": [
+        "home",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_small_steps",
+      "kind": "quote",
+      "category": "笃行",
+      "title": "不积跬步，无以至千里；不积小流，无以成江海。",
+      "text": "再远的路也是一步一步走出来的，今天弄懂一个点，就已经在路上了。",
+      "author": "荀子",
+      "source": "《荀子·劝学》",
+      "scenes": [
+        "home",
+        "path",
+        "languages",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_persist",
+      "kind": "quote",
+      "category": "笃行",
+      "title": "锲而不舍，金石可镂。",
+      "text": "遇到难题先别急着放下，多试一次、多换一种思路，坚硬的地方也会慢慢松动。",
+      "author": "荀子",
+      "source": "《荀子·劝学》",
+      "scenes": [
+        "home",
+        "path",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_five_steps",
+      "kind": "quote",
+      "category": "治学",
+      "title": "博学之，审问之，慎思之，明辨之，笃行之。",
+      "text": "广泛地看、仔细地问、认真地想、清楚地分辨，再踏踏实实去做，这就是完整的学习。",
+      "author": "《礼记》",
+      "source": "《礼记·中庸》",
+      "scenes": [
+        "home",
+        "assistant",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_self_improve",
+      "kind": "quote",
+      "category": "立志",
+      "title": "天行健，君子以自强不息。",
+      "text": "像天体运行那样不停向前，不靠一时冲劲，而靠稳稳的坚持。",
+      "author": "《周易》",
+      "source": "《周易·乾卦·象传》",
+      "scenes": [
+        "home",
+        "path",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_broad_virtue",
+      "kind": "quote",
+      "category": "修身",
+      "title": "地势坤，君子以厚德载物。",
+      "text": "大地承载万物，待人宽厚、做事踏实，也是成长里很重要的一课。",
+      "author": "《周易》",
+      "source": "《周易·坤卦·象传》",
+      "scenes": [
+        "home",
+        "atlas",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_seek",
+      "kind": "quote",
+      "category": "探索",
+      "title": "路漫漫其修远兮，吾将上下而求索。",
+      "text": "求知的路很长，带着问题一路寻找，本身就是一件很值得的事。",
+      "author": "屈原",
+      "source": "《离骚》",
+      "scenes": [
+        "home",
+        "atlas",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_higher_view",
+      "kind": "quote",
+      "category": "探索",
+      "title": "欲穷千里目，更上一层楼。",
+      "text": "想看得更远，就往高处再走一步；多学一点，眼前的世界就会更开阔。",
+      "author": "王之涣",
+      "source": "《登鹳雀楼》",
+      "scenes": [
+        "home",
+        "atlas",
+        "path",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_summit",
+      "kind": "quote",
+      "category": "立志",
+      "title": "会当凌绝顶，一览众山小。",
+      "text": "不怕山高，先定下往上走的心；等登上高处，来时的路也会看得清清楚楚。",
+      "author": "杜甫",
+      "source": "《望岳》",
+      "scenes": [
+        "home",
+        "atlas",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_diligence",
+      "kind": "quote",
+      "category": "勤学",
+      "title": "业精于勤，荒于嬉；行成于思，毁于随。",
+      "text": "学业靠勤勉变得扎实，做事靠思考才有章法；偶尔松一松可以，别任由自己随波逐流。",
+      "author": "韩愈",
+      "source": "《进学解》",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_practice",
+      "kind": "quote",
+      "category": "笃行",
+      "title": "纸上得来终觉浅，绝知此事要躬行。",
+      "text": "书里读到的，总不如亲手试过真切；去观察、去实验、去实地看一看，理解会更深。",
+      "author": "陆游",
+      "source": "《冬夜读书示子聿》",
+      "scenes": [
+        "home",
+        "atlas",
+        "assistant",
+        "path"
+      ],
+      "emphasis": true,
+      "link": {
+        "href": "atlas.html",
+        "label": "到人文地图里看一看 →"
+      },
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_source_water",
+      "kind": "quote",
+      "category": "治学",
+      "title": "问渠那得清如许？为有源头活水来。",
+      "text": "心里要一直清亮，就得不断有新的问题、新的阅读流进来。",
+      "author": "朱熹",
+      "source": "《观书有感·其一》",
+      "scenes": [
+        "home",
+        "languages",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_lushan",
+      "kind": "quote",
+      "category": "治学",
+      "title": "不识庐山真面目，只缘身在此山中。",
+      "text": "卡在一道题里出不来时，不妨退后一步看整体，换个角度常有新发现。",
+      "author": "苏轼",
+      "source": "《题西林壁》",
+      "scenes": [
+        "home",
+        "assistant",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_spring",
+      "kind": "quote",
+      "category": "心态",
+      "title": "沉舟侧畔千帆过，病树前头万木春。",
+      "text": "一次没做好，不代表后面都停住；新的一页总会翻开，别把自己困在上一题里。",
+      "author": "刘禹锡",
+      "source": "《酬乐天扬州初逢席上见赠》",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_grass",
+      "kind": "quote",
+      "category": "心态",
+      "title": "野火烧不尽，春风吹又生。",
+      "text": "基础打稳了，就算暂时受挫，也有重新长起来的力量。",
+      "author": "白居易",
+      "source": "《赋得古原草送别》",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_nurture",
+      "kind": "quote",
+      "category": "亲子",
+      "title": "落红不是无情物，化作春泥更护花。",
+      "text": "长辈的陪伴与付出，常常安静地落在看不见的地方；也愿每一份用心都被温柔看见。",
+      "author": "龚自珍",
+      "source": "《己亥杂诗·其五》",
+      "scenes": [
+        "home",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_read_three",
+      "kind": "quote",
+      "category": "勤学",
+      "title": "读书好，多读书，读好书。",
+      "text": "简单九个字，把「为什么读、怎么读、读什么」都说清楚了。",
+      "author": "冰心",
+      "source": "《忆读书》",
+      "scenes": [
+        "home",
+        "quiz",
+        "bank"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_road",
+      "kind": "quote",
+      "category": "笃行",
+      "title": "其实地上本没有路，走的人多了，也便成了路。",
+      "text": "没见过的解法、没试过的方向，都可以自己试着走一走；第一步最珍贵。",
+      "author": "鲁迅",
+      "source": "《故乡》",
+      "scenes": [
+        "home",
+        "path",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_action_knowledge",
+      "kind": "quote",
+      "category": "笃行",
+      "title": "行是知之始，知是行之成。",
+      "text": "先动手做、去观察，认识才真正开始；想明白了再去做，知识才算落成。",
+      "author": "陶行知",
+      "source": "《行是知之始》",
+      "scenes": [
+        "home",
+        "atlas",
+        "path",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_bacon_read",
+      "kind": "quote",
+      "category": "勤学",
+      "title": "读书足以怡情，足以傅彩，足以长才。",
+      "text": "读书能让心情舒展、谈吐有光，也能实实在在长本事；随手翻几页都算数。",
+      "author": "弗朗西斯·培根",
+      "source": "《论读书》",
+      "scenes": [
+        "home",
+        "languages",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_giants",
+      "kind": "quote",
+      "category": "探索",
+      "title": "如果说我看得比别人更远些，那是因为我站在巨人的肩膀上。",
+      "text": "今天能明白的许多事，都建在前人反复求证之上；学会借力，也记得致敬。",
+      "author": "艾萨克·牛顿",
+      "source": "1675 年致罗伯特·胡克的书信",
+      "scenes": [
+        "home",
+        "atlas",
+        "path"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_wonder",
+      "kind": "quote",
+      "category": "好奇",
+      "title": "求知是人类的本性。",
+      "text": "会好奇、爱追问，本来就是人最自然的样子；别把问题憋在心里。",
+      "author": "亚里士多德",
+      "source": "《形而上学》",
+      "scenes": [
+        "home",
+        "atlas",
+        "assistant"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_think_exist",
+      "kind": "quote",
+      "category": "治学",
+      "title": "我思故我在。",
+      "text": "肯自己动脑分辨，比记住一堆现成结论更重要。",
+      "author": "勒内·笛卡尔",
+      "source": "《谈谈方法》",
+      "scenes": [
+        "home",
+        "assistant",
+        "quiz"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    },
+    {
+      "id": "quote_mind_ocean",
+      "kind": "quote",
+      "category": "修身",
+      "title": "世界上最宽阔的是海洋，比海洋更宽阔的是天空，比天空更宽阔的是人的胸怀。",
+      "text": "包容不同的看法、接纳暂时的不足，心里的天地会比风景更辽阔。",
+      "author": "维克多·雨果",
+      "source": "《悲惨世界》",
+      "scenes": [
+        "home",
+        "atlas",
+        "languages"
+      ],
+      "emphasis": false,
+      "link": null,
+      "aiGenerated": false,
+      "notTextbookContent": true
+    }
+  ]
+}

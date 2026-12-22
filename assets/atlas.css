@@ -1,0 +1,1038 @@
+/* 世界人文地图：浅色护眼风格，沿用 site.css 变量；仅用系统字体，零外链资源。 */
+
+:root {
+  --atlas-history: #B45309;
+  --atlas-geo: #0F766E;
+  --atlas-muted: #6B7280;
+  --atlas-map-bg: #F4F1EA;
+  --atlas-hit: 44px;
+}
+
+body.page-atlas { min-height: 100vh; }
+
+/* ---------------- 页头 ---------------- */
+.atlas { width: min(1200px, 100%); margin: 0 auto; padding: 26px 24px 56px; }
+.atlas-head { animation: rise-in 420ms var(--ease-out) both; }
+.atlas-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+.atlas-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--atlas-hit);
+  padding: 0 6px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.atlas-breadcrumb a:hover { color: var(--primary); }
+.atlas-head h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.atlas-head .lede {
+  margin: 8px 0 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.atlas-head-note { margin: 4px 0 0; font-size: 0.88rem; color: var(--text-muted); }
+
+/* ---------------- 筛选工具条 ---------------- */
+.atlas-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0 18px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.atlas-filter-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.atlas-filter-line--inputs { align-items: flex-end; }
+
+.atlas-segmented {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface-soft);
+}
+.atlas-seg {
+  min-height: var(--atlas-hit);
+  padding: 6px 16px;
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+.atlas-seg[aria-pressed="true"] {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--primary);
+  box-shadow: var(--shadow);
+}
+
+.atlas-eras, .atlas-themes { display: flex; flex-wrap: wrap; gap: 6px; }
+.atlas-themes { padding-top: 2px; }
+.atlas-era, .atlas-theme {
+  min-height: var(--atlas-hit);
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+}
+.atlas-era[aria-pressed="true"], .atlas-theme[aria-pressed="true"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #FFFFFF;
+}
+.atlas-era:disabled { opacity: 0.45; cursor: not-allowed; }
+.atlas-era-hint { margin: 0; font-size: 0.8rem; color: var(--text-muted); }
+
+.atlas-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.atlas-field > span { font-size: 0.8rem; font-weight: 700; color: var(--text-muted); }
+.atlas-field--region { flex: 0 1 200px; }
+.atlas-field--search { flex: 1 1 260px; }
+.atlas-field select, .atlas-field input { width: 100%; min-height: var(--atlas-hit); }
+.atlas-drawer-toggle { display: none; }
+.atlas-summary {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------------- 地图与溯源卡片布局 ---------------- */
+@media (min-width: 1024px) {
+  .atlas-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 24px;
+    align-items: start;
+  }
+}
+@media (max-width: 1023px) {
+  .atlas-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+}
+
+.atlas-map-col { min-width: 0; }
+.atlas-map {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  min-height: 520px;
+  max-height: 72vh;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--atlas-map-bg);
+  overflow: hidden;
+}
+.atlas-map-stage { position: absolute; inset: 0; background: var(--atlas-map-bg); }
+.atlas-map.is-fallback .atlas-map-stage { overflow: auto; padding: 62px 18px 20px; scrollbar-gutter: stable; }
+.atlas-map-status {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100% - 24px);
+  padding: 6px 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+.atlas-map-status[hidden] { display: none; }
+.atlas-map-status-btn {
+  flex: none;
+  min-height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--primary);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.atlas-map-status-btn:hover { border-color: var(--primary); }
+
+/* 图例：纯 CSS 圆点，历史赭石、地理青绿、双科同心双环、待补充虚线空心圆 */
+.atlas-legend {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 6;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  max-width: calc(100% - 24px);
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: var(--shadow);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.atlas-legend-title { font-weight: 700; color: var(--text); }
+.atlas-legend-item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.atlas-dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  flex: none;
+  border-radius: 50%;
+}
+.atlas-dot--history { background: var(--atlas-history); }
+.atlas-dot--geo { background: var(--atlas-geo); }
+.atlas-dot--both { background: var(--atlas-geo); border: 3px solid var(--atlas-history); }
+.atlas-dot--pending { background: transparent; border: 2px dashed var(--atlas-muted); }
+.is-selected .atlas-dot,
+.atlas-dot.is-selected { box-shadow: 0 0 0 4px rgba(37, 99, 235, .22); }
+
+/* 地图弹卡 */
+.atlas-popover {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 7;
+  width: min(290px, calc(100% - 24px));
+  padding: 10px 14px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(31, 41, 55, 0.14);
+}
+.atlas-popover-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.atlas-popover h3 { margin: 0; font-size: 0.98rem; line-height: 1.4; }
+.atlas-popover-close {
+  flex: none;
+  min-width: var(--atlas-hit);
+  min-height: var(--atlas-hit);
+  margin: -8px -10px 0 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+}
+.atlas-popover-close:hover { background: var(--surface-soft); }
+.atlas-popover-meta { margin: 2px 0 0; font-size: 0.78rem; color: var(--text-muted); }
+.atlas-popover-text { margin: 6px 0 0; font-size: 0.84rem; line-height: 1.6; color: var(--text); }
+.atlas-popover-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 6px; }
+.atlas-popover-actions button {
+  min-height: var(--atlas-hit);
+  padding: 5px 10px;
+  font-size: 0.82rem;
+}
+
+/* ---------------- 降级视图：知识点索引 ---------------- */
+.atlas-fallback-notice {
+  max-width: 760px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+}
+.atlas-fallback-notice h2 { margin: 0; font-size: 1rem; line-height: 1.5; }
+.atlas-fallback-notice p { margin: 4px 0 0; font-size: 0.84rem; color: var(--text-muted); }
+.atlas-map-key-form { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
+.atlas-map-key-label { display: block; font-size: 0.86rem; font-weight: 700; color: var(--text); }
+.atlas-map-key-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.atlas-map-key-row input {
+  flex: 1 1 240px;
+  min-width: 0;
+  min-height: var(--atlas-hit);
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.84rem;
+}
+.atlas-map-key-btn {
+  flex: none;
+  min-height: var(--atlas-hit);
+  padding: 0 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.atlas-map-key-btn:hover { filter: brightness(1.06); }
+.atlas-map-key-note { margin-top: 6px !important; font-size: 0.78rem !important; line-height: 1.5; }
+.atlas-config-help { margin-top: 4px; }
+.atlas-config-help summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--atlas-hit);
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+.atlas-config-help ol { margin: 2px 0 8px; padding-left: 1.35em; font-size: 0.84rem; color: var(--text-muted); }
+.atlas-config-help li { margin: 3px 0; }
+.atlas-config-help code { font-size: 0.82em; }
+.atlas-config-help a { display: inline-flex; align-items: center; min-height: var(--atlas-hit); font-weight: 700; }
+
+.atlas-fallback-index { display: grid; gap: 16px; margin-top: 16px; }
+.atlas-index-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.atlas-index-group h3 span { color: var(--text-muted); font-size: 0.78rem; font-weight: 600; }
+.atlas-index-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.atlas-index-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  width: 100%;
+  min-height: var(--atlas-hit);
+  padding: 9px 12px;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: inset 3px 0 0 transparent;
+}
+.atlas-index-item:hover { border-color: var(--primary); background: var(--primary-weak); }
+.atlas-index-item.is-history { box-shadow: inset 3px 0 0 var(--atlas-history); }
+.atlas-index-item.is-geo { box-shadow: inset 3px 0 0 var(--atlas-geo); }
+.atlas-index-item.is-selected {
+  border-color: var(--primary);
+  box-shadow: inset 3px 0 0 var(--primary), 0 0 0 4px rgba(37, 99, 235, .22);
+}
+.atlas-index-item-top { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 0.76rem; color: var(--text-muted); }
+.atlas-index-item strong { font-size: 0.92rem; line-height: 1.45; }
+.atlas-index-item small { font-size: 0.78rem; color: var(--text-muted); line-height: 1.5; }
+.atlas-empty {
+  padding: 18px;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+/* ---------------- 地点溯源卡片栏（桌面） ---------------- */
+.atlas-sidebar {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.atlas-sidebar-head { padding: 12px 16px; border-bottom: 1px solid var(--border); background: var(--surface-soft); }
+.atlas-sidebar-head h2 { margin: 0; font-size: 0.95rem; font-weight: 700; }
+.atlas-sidebar-body { padding: 16px; max-height: 72vh; overflow: auto; scrollbar-gutter: stable; }
+.atlas-place-head { margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px dashed var(--border); }
+.atlas-place-title { margin: 0; font-size: 1.12rem; line-height: 1.4; }
+.atlas-place-meta { margin: 4px 0 0; font-size: 0.8rem; color: var(--text-muted); }
+
+/* 时间轴：按时间由早到晚 */
+.atlas-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 16px;
+  border-left: 2px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.atlas-timeline-item {
+  position: relative;
+  padding: 11px 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.atlas-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -24px;
+  top: 18px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 3px solid var(--dot-color, var(--atlas-muted));
+}
+.atlas-timeline-item.is-history { --dot-color: var(--atlas-history); }
+.atlas-timeline-item.is-geo { --dot-color: var(--atlas-geo); }
+.atlas-timeline-item.is-both { --dot-color: var(--atlas-geo); }
+.atlas-timeline-item.is-pending { --dot-color: var(--atlas-muted); }
+.atlas-timeline-item.is-pending::before { border-style: dashed; }
+.atlas-timeline-item.is-focused {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, .22);
+}
+.atlas-timeline-head { display: flex; align-items: flex-start; gap: 8px; }
+.atlas-timeline-head .atlas-dot { margin-top: 5px; }
+.atlas-timeline-kicker { margin: 0; font-size: 0.76rem; color: var(--text-muted); line-height: 1.5; }
+.atlas-timeline-name { margin: 2px 0 0; font-size: 0.98rem; line-height: 1.45; font-weight: 700; }
+.atlas-timeline-era { color: var(--atlas-history); font-weight: 700; }
+.atlas-timeline-item.is-geo .atlas-timeline-era { color: var(--atlas-geo); }
+.atlas-timeline-summary { margin: 6px 0 0; font-size: 0.86rem; line-height: 1.65; color: var(--text-muted); }
+.atlas-badge-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.atlas-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.atlas-badge--ai { background: var(--primary-weak); border-color: #BFDBFE; color: var(--primary); }
+.atlas-badge--approved { background: #ECFDF5; border-color: #A7F3D0; color: var(--success); }
+.atlas-badge--pending { background: #FFFBEB; border-color: #FDE68A; color: #92400E; }
+.atlas-badge--dim { font-family: var(--mono); font-weight: 600; }
+.atlas-topic-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--atlas-hit);
+  margin-top: 4px;
+  padding: 0 8px 0 0;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.atlas-topic-link:hover { text-decoration: underline; }
+.atlas-no-link { display: inline-block; margin-top: 6px; font-size: 0.8rem; color: var(--text-muted); }
+.atlas-place-note { margin: 12px 0 0; font-size: 0.8rem; color: var(--text-muted); }
+
+/* ---------------- 移动端 ---------------- */
+.atlas-mobile-card { display: none; }
+@media (max-width: 767px) {
+  .atlas { padding: 16px 14px 40px; }
+  .atlas-toolbar { padding: 12px; }
+  .atlas-era-hint { flex: 1 1 100%; }
+  .atlas-field--region, .atlas-field--search { flex: 1 1 100%; }
+  .atlas-map {
+    height: 46vh;
+    min-height: 260px;
+    max-height: 380px;
+    aspect-ratio: auto;
+  }
+  .atlas-map.is-fallback .atlas-map-stage { padding: 60px 12px 16px; }
+  .atlas-legend { gap: 4px 8px; padding: 6px 8px; font-size: 0.72rem; }
+  .atlas-popover { top: auto; bottom: 12px; right: 12px; }
+  .atlas-sidebar { display: none; }
+  .atlas-drawer-toggle { display: inline-flex; flex: 1 1 100%; min-height: var(--atlas-hit); }
+  .atlas-mobile-card {
+    display: block;
+    margin-top: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .atlas-mobile-card .atlas-sidebar-body { max-height: none; padding: 12px; }
+  .atlas-index-items { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* 底部抽屉 */
+.atlas-drawer { position: fixed; inset: 0; z-index: 80; }
+.atlas-drawer-backdrop { position: absolute; inset: 0; background: rgba(31, 41, 55, 0.42); }
+.atlas-drawer-panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-radius: 14px 14px 0 0;
+  box-shadow: 0 -8px 28px rgba(31, 41, 55, 0.16);
+}
+.atlas-drawer-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 14px;
+  border-bottom: 1px solid var(--border);
+}
+.atlas-drawer-head h2 { margin: 0; font-size: 1rem; }
+.atlas-drawer-close { min-width: var(--atlas-hit); min-height: var(--atlas-hit); }
+.atlas-drawer-list { overflow: auto; padding: 12px 14px 20px; }
+
+/* 朝代搜索与朝代知识点速查 */
+.atlas-filter-line--dynasty { align-items: flex-end; }
+.atlas-field--dynasty { flex: 1 1 280px; }
+.atlas-dynasty-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.atlas-dynasty-chip, .atlas-dynasty-clear {
+  min-height: var(--atlas-hit);
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.atlas-dynasty-chip:hover, .atlas-dynasty-clear:hover { border-color: var(--primary); }
+.atlas-dynasty-chip[aria-pressed="true"] {
+  border-color: var(--primary);
+  background: var(--primary-weak);
+  color: var(--primary);
+  font-weight: 700;
+}
+.atlas-dynasty-clear { color: var(--text-muted); }
+.atlas-dynasty-results {
+  margin-top: 20px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.atlas-dynasty-results-title { margin: 0 0 4px; font-size: 1rem; font-weight: 700; }
+.atlas-dynasty-results-meta { margin: 0 0 10px; font-size: 0.85rem; color: var(--text-muted); }
+.atlas-dynasty-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.atlas-dynasty-list li { display: flex; align-items: center; gap: 8px; min-height: var(--atlas-hit); }
+.atlas-dynasty-tag {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--primary-weak);
+  color: var(--atlas-history);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.atlas-dynasty-link { color: var(--primary); text-decoration: none; }
+.atlas-dynasty-link:hover { text-decoration: underline; }
+.atlas-dynasty-more { margin: 10px 0 0; font-size: 0.82rem; color: var(--text-muted); }
+@media (max-width: 767px) {
+  .atlas-dynasty-chips { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; }
+  .atlas-dynasty-chip { flex: none; }
+  .atlas-dynasty-list { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------------- 完整度统计条 ---------------- */
+.atlas-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin: -4px 0 18px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.atlas-stat { color: var(--text); font-weight: 700; }
+.atlas-polity-active {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding: 6px 10px;
+  background: var(--primary-weak);
+  border: 1px solid #BFDBFE;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+.atlas-polity-active button {
+  min-height: var(--atlas-hit);
+  padding: 0 12px;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* ---------------- 地貌与季风图例与卡片 ---------------- */
+.atlas-dot--landform {
+  background: var(--atlas-geo);
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+.atlas-timeline-item.is-landform { --dot-color: var(--atlas-geo); }
+.atlas-geo-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin-top: 8px;
+  padding: 8px 10px;
+  background: #F0FDFA;
+  border: 1px solid #99F6E4;
+  border-radius: 8px;
+}
+.atlas-geo-type {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #CCFBF1;
+  color: var(--atlas-geo);
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+.atlas-geo-name { font-size: 0.88rem; color: var(--text); }
+.atlas-geo-desc { flex: 1 1 100%; margin: 0; font-size: 0.8rem; line-height: 1.6; color: var(--text-muted); }
+
+/* ---------------- 人物与事件标签 ---------------- */
+.atlas-figure-row, .atlas-event-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+.atlas-figure-label, .atlas-event-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.atlas-figure-tag, .atlas-event-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+.atlas-figure-tag { background: var(--primary-weak); border: 1px solid #BFDBFE; color: var(--primary); }
+.atlas-event-tag { background: var(--surface-soft); border: 1px solid var(--border); color: var(--text); }
+
+/* ---------------- 本地 CC 照片 ---------------- */
+.atlas-photo { margin: 10px 0 0; }
+.atlas-photo-frame {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--surface-soft);
+  aspect-ratio: 4 / 3;
+  cursor: zoom-in;
+}
+.atlas-photo-frame:hover { border-color: var(--primary); }
+.atlas-photo-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.atlas-photo-caption { display: flex; flex-direction: column; gap: 2px; margin: 5px 0 0; font-size: 0.78rem; }
+.atlas-photo-title { color: var(--text); font-weight: 700; }
+.atlas-photo-credit { color: var(--text-muted); line-height: 1.5; }
+.atlas-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.atlas-lightbox-backdrop { position: absolute; inset: 0; background: rgba(17, 24, 39, 0.72); }
+.atlas-lightbox-panel {
+  position: relative;
+  z-index: 1;
+  width: min(760px, 100%);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 14px;
+  background: var(--surface);
+  border-radius: 12px;
+  box-shadow: 0 18px 48px rgba(31, 41, 55, 0.28);
+}
+.atlas-lightbox-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.atlas-lightbox-head h2 { margin: 0; font-size: 1rem; }
+.atlas-lightbox-close {
+  min-height: var(--atlas-hit);
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-soft);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.86rem;
+}
+.atlas-lightbox-img {
+  display: block;
+  width: 100%;
+  max-height: 66vh;
+  object-fit: contain;
+  margin-top: 10px;
+  background: var(--surface-soft);
+  border-radius: 8px;
+}
+.atlas-lightbox-caption { margin: 8px 0 0; font-size: 0.9rem; font-weight: 700; }
+.atlas-lightbox-credit { margin: 2px 0 0; font-size: 0.8rem; color: var(--text-muted); }
+
+/* ---------------- 历史年表 ---------------- */
+.atlas-chronology {
+  margin-top: 28px;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.atlas-chron-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.atlas-chron-head h2 { margin: 0; font-size: 1.2rem; }
+.atlas-chron-lede { margin: 4px 0 0; font-size: 0.84rem; color: var(--text-muted); }
+.atlas-chron-count {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+.atlas-chron-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px 14px;
+  margin-top: 14px;
+  padding: 12px;
+  background: var(--surface-soft);
+  border-radius: 9px;
+}
+.atlas-chron-types { display: flex; flex-wrap: wrap; gap: 6px; }
+.atlas-chron-type {
+  min-height: var(--atlas-hit);
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.86rem;
+}
+.atlas-chron-type[aria-pressed="true"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #FFFFFF;
+  font-weight: 700;
+}
+.atlas-field--year { flex: 0 1 190px; }
+.atlas-field--year-range { flex: 1 1 200px; }
+.atlas-field--year-range input { width: 100%; min-height: var(--atlas-hit); }
+.atlas-field--chron-search { flex: 1 1 260px; }
+.atlas-chron-year-note { margin: 8px 0 0; font-size: 0.78rem; color: var(--text-muted); }
+.atlas-chron-list {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+}
+.atlas-chron-item {
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--atlas-history);
+  border-radius: 9px;
+  cursor: pointer;
+}
+.atlas-chron-item:hover { border-color: var(--primary); }
+.atlas-chron-item.is-linked {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.22);
+}
+.atlas-chron-head-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.atlas-chron-type-tag {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--primary-weak);
+  color: var(--primary);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+.atlas-chron-name { margin: 0; font-size: 1rem; font-weight: 800; }
+.atlas-chron-years {
+  margin-left: auto;
+  color: var(--atlas-history);
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.atlas-chron-meta { margin: 6px 0 0; font-size: 0.8rem; color: var(--text-muted); }
+.atlas-chron-summary { margin: 8px 0 0; font-size: 0.84rem; line-height: 1.6; color: var(--text-muted); }
+.atlas-chron-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+}
+.atlas-chron-filter {
+  min-height: var(--atlas-hit);
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.atlas-chron-filter[aria-pressed="true"] { background: var(--primary-weak); border-color: var(--primary); }
+.atlas-chron-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--atlas-hit);
+  color: var(--primary);
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.atlas-chron-link:hover { text-decoration: underline; }
+.atlas-chron-filter:focus-visible,
+.atlas-chron-link:focus-visible,
+.atlas-photo-frame:focus-visible,
+.atlas-lightbox-close:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+/* ---------------- 人文地理专题 ---------------- */
+.atlas-humanities {
+  margin-top: 28px;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.atlas-hum-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.atlas-hum-head h2 { margin: 0; font-size: 1.2rem; }
+.atlas-hum-lede { margin: 4px 0 0; font-size: 0.84rem; color: var(--text-muted); line-height: 1.6; }
+.atlas-hum-count {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+.atlas-hum-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px 14px;
+  margin-top: 14px;
+  padding: 12px;
+  background: var(--surface-soft);
+  border-radius: 9px;
+}
+.atlas-hum-dims { display: flex; flex-wrap: wrap; gap: 6px; }
+.atlas-hum-dim {
+  min-height: var(--atlas-hit);
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.86rem;
+}
+.atlas-hum-dim[aria-pressed="true"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #FFFFFF;
+  font-weight: 700;
+}
+.atlas-field--hum-region { flex: 0 1 190px; }
+.atlas-field--hum-search { flex: 1 1 240px; }
+.atlas-hum-link-active {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 6px 10px;
+  background: var(--primary-weak);
+  border: 1px solid #BFDBFE;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+.atlas-hum-link-active button {
+  min-height: var(--atlas-hit);
+  padding: 0 12px;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.atlas-hum-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.atlas-hum-card {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--atlas-muted);
+  border-radius: 9px;
+  cursor: pointer;
+}
+.atlas-hum-card:hover { border-color: var(--primary); }
+.atlas-hum-card.is-linked {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.22);
+}
+/* 六维色标：人口蓝、聚落青绿、语言宗教文化紫、经济琥珀、生活习惯橙、特色建筑青 */
+.hum-dim-pop { border-left-color: #2563EB; }
+.hum-dim-settle { border-left-color: var(--atlas-geo); }
+.hum-dim-culture { border-left-color: #7C3AED; }
+.hum-dim-econ { border-left-color: var(--atlas-history); }
+.hum-dim-custom { border-left-color: #D97706; }
+.hum-dim-arch { border-left-color: #0891B2; }
+.hum-dim-other { border-left-color: var(--atlas-muted); }
+.atlas-hum-card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.atlas-hum-dim-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  background: var(--atlas-muted);
+}
+.hum-dim-pop .atlas-hum-dim-tag { background: #2563EB; }
+.hum-dim-settle .atlas-hum-dim-tag { background: var(--atlas-geo); }
+.hum-dim-culture .atlas-hum-dim-tag { background: #7C3AED; }
+.hum-dim-econ .atlas-hum-dim-tag { background: var(--atlas-history); }
+.hum-dim-custom .atlas-hum-dim-tag { background: #D97706; }
+.hum-dim-arch .atlas-hum-dim-tag { background: #0891B2; }
+.atlas-hum-region-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.atlas-hum-title { margin: 8px 0 0; font-size: 0.98rem; line-height: 1.45; font-weight: 800; }
+.atlas-hum-lede-card { margin: 6px 0 0; font-size: 0.84rem; line-height: 1.6; color: var(--text); }
+.atlas-hum-facts { margin: 8px 0 0; padding-left: 1.15em; color: var(--text-muted); font-size: 0.8rem; line-height: 1.6; }
+.atlas-hum-facts li { margin: 2px 0; }
+.atlas-hum-meta { margin: 8px 0 0; font-size: 0.74rem; line-height: 1.5; color: var(--text-muted); }
+.atlas-hum-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+.atlas-hum-link-btn {
+  min-height: var(--atlas-hit);
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.atlas-hum-link-btn[aria-pressed="true"] { background: var(--primary-weak); border-color: var(--primary); }
+.atlas-hum-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--atlas-hit);
+  color: var(--primary);
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.atlas-hum-link:hover { text-decoration: underline; }
+.atlas-hum-card:focus-visible,
+.atlas-hum-link-btn:focus-visible,
+.atlas-hum-link:focus-visible,
+.atlas-hum-dim:focus-visible,
+.atlas-hum-link-active button:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.atlas-field--chron-region { flex: 0 1 150px; }
+
+@media (max-width: 767px) {
+  .atlas-stats { margin: 0 0 14px; }
+  .atlas-chronology { padding: 12px; }
+  .atlas-chron-list { grid-template-columns: minmax(0, 1fr); }
+  .atlas-field--year, .atlas-field--year-range, .atlas-field--chron-search { flex: 1 1 100%; }
+  .atlas-lightbox { padding: 8px; }
+  .atlas-lightbox-panel { padding: 10px; }
+  .atlas-humanities { padding: 12px; }
+  .atlas-hum-grid { grid-template-columns: minmax(0, 1fr); }
+  .atlas-field--hum-region, .atlas-field--hum-search { flex: 1 1 100%; }
+  .atlas-hum-dims { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; }
+  .atlas-hum-dim { flex: none; }
+}

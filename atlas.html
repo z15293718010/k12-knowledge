@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界人文地图 · 中小学知识讲解库</title>
+<meta name="description" content="在同一地点，跨时期、跨历史与地理两科浏览知识点讲解。免费公益、非商用。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h11' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/atlas.css">
+<link rel="stylesheet" href="assets/tips.css">
+</head>
+<body class="page-atlas">
+<header class="site-header">
+  <a class="brand" href="./">
+    <svg class="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 10h16M8 16h16M8 22h11" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span class="brand-name">中小学知识讲解库</span>
+  </a>
+  <nav class="site-nav" aria-label="主导航">
+    <a class="nav-link" href="./">首页</a>
+    <div class="nav-item has-menu">
+      <button type="button" class="nav-link back" aria-haspopup="true" aria-expanded="false">知识点<span class="caret" aria-hidden="true"></span></button>
+      <div class="nav-menu" role="menu" aria-label="按学段学科浏览" data-group="explore">
+        <a class="nav-link subject-link on" data-subject="math" role="menuitem" href="explore/">数学</a>
+        <a class="nav-link subject-link" data-subject="english" role="menuitem" href="explore/?subject=english">英语</a>
+        <a class="nav-link subject-link" data-subject="physics" role="menuitem" href="explore/?subject=physics">物理</a>
+        <a class="nav-link subject-link" data-subject="chinese" role="menuitem" href="explore/?subject=chinese">语文</a>
+      </div>
+    </div>
+    <a class="nav-link active" href="atlas.html" data-no-subject aria-current="page">人文地图</a>
+    <a class="nav-link" href="quiz.html" data-no-subject>章节自测</a>
+    <a class="nav-link" href="bank.html" data-no-subject>题库</a>
+    <a class="nav-link" href="path.html" data-no-subject>闯关路径</a>
+    <a class="nav-link" href="assistant.html" data-no-subject>AI 小助手</a>
+    <a class="nav-link" href="ai-collection.html" data-no-subject>AI 辅助合集</a>
+    <a class="nav-link" href="languages.html" data-no-subject>小语种</a>
+    <a class="nav-link" href="about.html" data-no-subject>关于纠错</a>
+  </nav>
+</header>
+<div class="public-notice" role="note"><strong>公开版口径说明：</strong>本公开站点仅收录受 SHA-256 指纹保护的 <strong>3666 条人教版教材正典目录</strong>；讲解、题库、自测、地图锚点、年表、人文专题、小语种词库、闯关路径与 AI 辅助合集等未人工校对内容（ai_draft）暂不公开，待逐条校对并签署校对人后再开放。</div>
+<main class="atlas">
+  <section class="atlas-head">
+    <nav class="atlas-breadcrumb" aria-label="面包屑">
+      <a href="./">首页</a><span aria-hidden="true">/</span><span aria-current="page">世界人文地图</span>
+    </nav>
+    <h1>世界人文地图</h1>
+    <p class="lede">同一地点，跨时期、跨两科看历史与地理</p>
+    <p class="atlas-head-note">按地点聚合历史与地理知识点，顺着时间线读懂一处地方。</p>
+  </section>
+
+  <div id="warm-tip-slot" data-tip-scene="atlas" data-tip-pin="tip_world_go_out"></div>
+
+  <section class="atlas-toolbar" aria-label="地图筛选工具">
+    <div class="atlas-filter-line">
+      <div class="atlas-segmented" id="atlas-layer" role="group" aria-label="学科图层">
+        <button type="button" class="atlas-seg" data-layer="history" aria-pressed="false">历史</button>
+        <button type="button" class="atlas-seg" data-layer="geo" aria-pressed="false">地理</button>
+        <button type="button" class="atlas-seg" data-layer="both" aria-pressed="true">双科叠加</button>
+        <button type="button" class="atlas-seg" data-layer="landform" aria-pressed="false">地貌与季风</button>
+      </div>
+      <div class="atlas-eras" id="atlas-eras" role="group" aria-label="时期筛选">
+        <button type="button" class="atlas-era" data-eraKey="" aria-pressed="true">全部</button>
+        <button type="button" class="atlas-era" data-eraKey="ancient" aria-pressed="false">古代文明</button>
+        <button type="button" class="atlas-era" data-eraKey="early_modern" aria-pressed="false">近代（1500—1919）</button>
+        <button type="button" class="atlas-era" data-eraKey="modern" aria-pressed="false">现代（1919—1945）</button>
+        <button type="button" class="atlas-era" data-eraKey="contemporary" aria-pressed="false">当代（1945—今）</button>
+      </div>
+      <p class="atlas-era-hint" id="atlas-era-hint" aria-live="polite">时期筛选作用于中外历史锚点；地理锚点归入当代图层</p>
+    </div>
+    <div class="atlas-filter-line">
+      <div class="atlas-themes" id="atlas-theme" role="group" aria-label="专题主题筛选">
+        <button type="button" class="atlas-theme" data-theme="" aria-pressed="true">全部主题</button>
+        <button type="button" class="atlas-theme" data-theme="生活习惯" aria-pressed="false">各国生活习惯</button>
+        <button type="button" class="atlas-theme" data-theme="特色建筑" aria-pressed="false">各国特色建筑</button>
+        <button type="button" class="atlas-theme" data-theme="地貌" aria-pressed="false">地貌</button>
+        <button type="button" class="atlas-theme" data-theme="季风" aria-pressed="false">季风气候</button>
+      </div>
+    </div>
+    <div class="atlas-filter-line atlas-filter-line--inputs">
+      <label class="atlas-field atlas-field--region">
+        <span>地区</span>
+        <select id="atlas-region" aria-label="地区筛选"><option value="">全部地区</option></select>
+      </label>
+      <label class="atlas-field atlas-field--search">
+        <span>搜索锚点</span>
+        <input id="atlas-search" type="search" placeholder="按地点名、知识点名或导读筛选" autocomplete="off" aria-label="搜索锚点">
+      </label>
+      <button type="button" id="atlas-drawer-toggle" class="atlas-drawer-toggle" aria-controls="atlas-drawer" aria-expanded="false">地点清单</button>
+    </div>
+    <div class="atlas-filter-line atlas-filter-line--dynasty">
+      <label class="atlas-field atlas-field--dynasty">
+        <span>朝代搜索</span>
+        <input id="atlas-dynasty" type="search" list="atlas-dynasty-list" placeholder="输入朝代或时期，如 唐、宋、清、中华民国、近现代；留空为全部" autocomplete="off" aria-label="按朝代或时期搜索历史知识点">
+        <datalist id="atlas-dynasty-list">
+          <option value="夏"></option><option value="商"></option><option value="西周"></option>
+          <option value="春秋"></option><option value="战国"></option><option value="秦"></option>
+          <option value="西汉"></option><option value="东汉"></option><option value="三国"></option>
+          <option value="西晋"></option><option value="东晋"></option><option value="南北朝"></option>
+          <option value="隋"></option><option value="唐"></option><option value="北宋"></option>
+          <option value="南宋"></option><option value="辽"></option><option value="西夏"></option>
+          <option value="金"></option><option value="元"></option><option value="明"></option>
+          <option value="清"></option><option value="中华民国"></option>
+          <option value="中华人民共和国"></option><option value="近现代"></option>
+        </datalist>
+      </label>
+      <div class="atlas-dynasty-chips" id="atlas-dynasty-chips" role="group" aria-label="常用朝代与时期快捷筛选">
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="" aria-pressed="true">全部</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="夏商周" aria-pressed="false">夏商周</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="春秋战国" aria-pressed="false">春秋战国</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="秦" aria-pressed="false">秦</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="汉" aria-pressed="false">汉</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="三国两晋南北朝" aria-pressed="false">三国两晋南北朝</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="隋唐" aria-pressed="false">隋唐</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="宋" aria-pressed="false">宋</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="元" aria-pressed="false">元</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="明清" aria-pressed="false">明清</button>
+        <button type="button" class="atlas-dynasty-chip" data-dynasty="近现代" aria-pressed="false">近现代</button>
+      </div>
+      <button type="button" id="atlas-dynasty-clear" class="atlas-dynasty-clear" hidden>清除朝代</button>
+    </div>
+    <p class="atlas-summary" id="atlas-summary" aria-live="polite">正在载入锚点数据…</p>
+    <div class="atlas-polity-active" id="atlas-polity-active" role="status" aria-live="polite" hidden></div>
+  </section>
+
+  <p class="atlas-stats" id="atlas-stats" role="status" aria-live="polite">正在统计地图数据…</p>
+
+  <section class="atlas-layout" aria-label="地图与地点溯源">
+    <div class="atlas-map-col">
+      <div id="atlas-map" class="atlas-map" aria-label="世界人文地图区域">
+        <div class="atlas-legend" aria-label="图例">
+          <span class="atlas-legend-title">图例</span>
+          <span class="atlas-legend-item"><i class="atlas-dot atlas-dot--history" aria-hidden="true"></i>历史</span>
+          <span class="atlas-legend-item"><i class="atlas-dot atlas-dot--geo" aria-hidden="true"></i>地理</span>
+          <span class="atlas-legend-item"><i class="atlas-dot atlas-dot--both" aria-hidden="true"></i>双科</span>
+          <span class="atlas-legend-item"><i class="atlas-dot atlas-dot--landform" aria-hidden="true"></i>地貌季风</span>
+          <span class="atlas-legend-item"><i class="atlas-dot atlas-dot--pending" aria-hidden="true"></i>待补充</span>
+        </div>
+        <div id="atlas-map-stage" class="atlas-map-stage"></div>
+        <div id="atlas-map-status" class="atlas-map-status" hidden></div>
+        <div id="atlas-popover" class="atlas-popover" hidden></div>
+      </div>
+      <div id="atlas-mobile-card" class="atlas-mobile-card" aria-live="polite"></div>
+    </div>
+    <aside id="atlas-sidebar" class="atlas-sidebar" aria-label="地点溯源卡片栏">
+      <div class="atlas-sidebar-head"><h2>地点溯源卡片栏</h2></div>
+      <div id="atlas-sidebar-body" class="atlas-sidebar-body"></div>
+    </aside>
+  </section>
+  <section id="atlas-dynasty-results" class="atlas-dynasty-results" aria-label="朝代知识点速查" hidden></section>
+
+  <section id="atlas-chronology" class="atlas-chronology" aria-label="历史年表">
+    <div class="atlas-chron-head">
+      <div>
+        <h2>历史年表</h2>
+        <p class="atlas-chron-lede">按政权类型、年份或人物检索；点击卡片可联动筛选地图锚点，再点取消。</p>
+      </div>
+      <p class="atlas-chron-count" id="chron-count" role="status" aria-live="polite">正在载入年表…</p>
+    </div>
+    <div class="atlas-chron-filters">
+      <div class="atlas-chron-types" id="chron-types" role="group" aria-label="年表类型切换">
+        <button type="button" class="atlas-chron-type" data-chron-type="" aria-pressed="true">全部</button>
+        <button type="button" class="atlas-chron-type" data-chron-type="中国朝代" aria-pressed="false">中国朝代</button>
+        <button type="button" class="atlas-chron-type" data-chron-type="世界帝国" aria-pressed="false">世界帝国</button>
+      </div>
+      <label class="atlas-field atlas-field--chron-region">
+        <span>地区</span>
+        <select id="chron-region" aria-label="按地区筛选年表"><option value="">全部地区</option></select>
+      </label>
+      <label class="atlas-field atlas-field--year">
+        <span>输入年份（公元前用负数）</span>
+        <input id="chron-year" type="number" step="1" placeholder="如 -221 或 1500" aria-label="输入年份筛选年表，公元前用负数">
+      </label>
+      <label class="atlas-field atlas-field--year-range">
+        <span>年份滑动条</span>
+        <input id="chron-year-range" type="range" step="1" aria-label="年份滑动条筛选年表">
+      </label>
+      <label class="atlas-field atlas-field--chron-search">
+        <span>政权 / 人物搜索</span>
+        <input id="chron-search" type="search" placeholder="搜索政权、人物、都城或事件" autocomplete="off" aria-label="按政权或人物搜索年表">
+      </label>
+    </div>
+    <p class="atlas-chron-year-note" id="chron-year-note">年份留空显示全部；命中规则：起始年 ≤ 输入年份 ≤ 结束年。</p>
+    <ol class="atlas-chron-list" id="chron-list"></ol>
+  </section>
+
+  <section id="atlas-humanities" class="atlas-humanities" aria-label="人文地理专题">
+    <div class="atlas-hum-head">
+      <div>
+        <h2>人文地理专题</h2>
+        <p class="atlas-hum-lede">按人口、聚落、语言宗教文化与经济四个维度浏览客观人文事实；点击卡片可联动筛选地图锚点，再点取消。</p>
+      </div>
+      <p class="atlas-hum-count" id="hum-count" role="status" aria-live="polite">正在载入专题…</p>
+    </div>
+    <div class="atlas-hum-filters">
+      <div class="atlas-hum-dims" id="hum-dims" role="group" aria-label="人文维度筛选">
+        <button type="button" class="atlas-hum-dim" data-hum-dim="" aria-pressed="true">全部</button>
+        <button type="button" class="atlas-hum-dim" data-hum-dim="人口与人种" aria-pressed="false">人口与人种</button>
+        <button type="button" class="atlas-hum-dim" data-hum-dim="聚落与城镇" aria-pressed="false">聚落与城镇</button>
+        <button type="button" class="atlas-hum-dim" data-hum-dim="语言宗教与文化" aria-pressed="false">语言宗教与文化</button>
+        <button type="button" class="atlas-hum-dim" data-hum-dim="经济发展与合作" aria-pressed="false">经济发展与合作</button>
+        <button type="button" class="atlas-hum-dim" data-hum-dim="生活习惯" aria-pressed="false">生活习惯</button>
+        <button type="button" class="atlas-hum-dim" data-hum-dim="特色建筑" aria-pressed="false">特色建筑</button>
+      </div>
+      <label class="atlas-field atlas-field--hum-region">
+        <span>地区</span>
+        <select id="hum-region" aria-label="按地区筛选人文专题"><option value="">全部地区</option></select>
+      </label>
+      <label class="atlas-field atlas-field--hum-search">
+        <span>关键词搜索</span>
+        <input id="hum-search" type="search" placeholder="按标题、导读或事实筛选" autocomplete="off" aria-label="按关键词搜索人文专题">
+      </label>
+    </div>
+    <div class="atlas-hum-link-active" id="hum-link-active" role="status" aria-live="polite" hidden></div>
+    <div class="atlas-hum-grid" id="hum-grid"></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>内容整理：知识库志愿者 · 免费公益、非商用。</p>
+  <p>框架数据基于 <a href="https://github.com/zhujiuyi/jiaocaitupu" target="_blank" rel="noopener noreferrer">zhujiuyi/jiaocaitupu</a> 修改，采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 许可，仅限非商业使用。详见 <a href="about.html" data-no-subject>关于纠错</a>。</p>
+</footer>
+<div id="atlas-drawer" class="atlas-drawer" hidden role="dialog" aria-modal="true" aria-label="地点与锚点清单">
+  <div class="atlas-drawer-backdrop" data-close-drawer></div>
+  <div class="atlas-drawer-panel">
+    <div class="atlas-drawer-head">
+      <h2>地点与锚点清单</h2>
+      <button type="button" class="atlas-drawer-close" data-close-drawer>关闭</button>
+    </div>
+    <div id="atlas-drawer-list" class="atlas-drawer-list"></div>
+  </div>
+</div>
+<div id="atlas-lightbox" class="atlas-lightbox" hidden role="dialog" aria-modal="true" aria-label="照片大图">
+  <div class="atlas-lightbox-backdrop" data-close-lightbox></div>
+  <div class="atlas-lightbox-panel">
+    <div class="atlas-lightbox-head">
+      <h2 id="atlas-lightbox-title">照片大图</h2>
+      <button type="button" class="atlas-lightbox-close" data-close-lightbox>关闭</button>
+    </div>
+    <img id="atlas-lightbox-img" class="atlas-lightbox-img" alt="">
+    <p id="atlas-lightbox-caption" class="atlas-lightbox-caption"></p>
+    <p id="atlas-lightbox-credit" class="atlas-lightbox-credit"></p>
+  </div>
+</div>
+<script src="assets/motion.js"></script>
+<script src="assets/subjects.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/atlas.js"></script>
+<script src="assets/tips.js"></script>
+</body>
+</html>

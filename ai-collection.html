@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 辅助合集 · 中小学知识讲解库</title>
+<meta name="description" content="集中收纳全站 AI 辅助收集与生成内容，逐条标注草稿状态；教材目录以受指纹保护的人教版正典为准，AI 不得改写。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h11' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="assets/subjects.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/ai-collection.css">
+</head>
+<body class="page-ai-collection">
+<header class="site-header">
+  <a class="brand" href="./">
+    <svg class="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 10h16M8 16h16M8 22h11" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span class="brand-name">中小学知识讲解库</span>
+  </a>
+  <nav class="site-nav" aria-label="主导航">
+    <a class="nav-link" href="./">首页</a>
+    <div class="nav-item has-menu">
+      <button type="button" class="nav-link back" aria-haspopup="true" aria-expanded="false">知识点<span class="caret" aria-hidden="true"></span></button>
+      <div class="nav-menu" role="menu" aria-label="按学段学科浏览" data-group="explore">
+        <a class="nav-link subject-link on" data-subject="math" role="menuitem" href="explore/">数学</a>
+        <a class="nav-link subject-link" data-subject="english" role="menuitem" href="explore/?subject=english">英语</a>
+        <a class="nav-link subject-link" data-subject="physics" role="menuitem" href="explore/?subject=physics">物理</a>
+        <a class="nav-link subject-link" data-subject="chinese" role="menuitem" href="explore/?subject=chinese">语文</a>
+      </div>
+    </div>
+    <a class="nav-link" href="atlas.html" data-no-subject>人文地图</a>
+    <a class="nav-link" href="quiz.html" data-no-subject>章节自测</a>
+    <a class="nav-link" href="bank.html" data-no-subject>题库</a>
+    <a class="nav-link" href="path.html" data-no-subject>闯关路径</a>
+    <a class="nav-link" href="assistant.html" data-no-subject>AI 小助手</a>
+    <a class="nav-link active" href="ai-collection.html" data-no-subject aria-current="page">AI 辅助合集</a>
+    <a class="nav-link" href="languages.html" data-no-subject>小语种</a>
+    <a class="nav-link" href="about.html" data-no-subject>关于纠错</a>
+  </nav>
+</header>
+<div class="public-notice" role="note"><strong>公开版口径说明：</strong>本公开站点仅收录受 SHA-256 指纹保护的 <strong>3666 条人教版教材正典目录</strong>；讲解、题库、自测、地图锚点、年表、人文专题、小语种词库、闯关路径与 AI 辅助合集等未人工校对内容（ai_draft）暂不公开，待逐条校对并签署校对人后再开放。</div>
+
+<main class="aicol">
+  <section class="aicol-head">
+    <nav class="aicol-crumb" aria-label="面包屑">
+      <a href="./">首页</a><span aria-hidden="true">/</span><span aria-current="page">AI 辅助合集</span>
+    </nav>
+    <h1>AI 辅助合集</h1>
+    <p class="lede">全部 AI 辅助收集与生成内容集中归档，逐条标注草稿状态；教材目录严格按国家教育部课程标准与人教版教材收录，AI 不得改写。</p>
+    <div class="aicol-notice" role="note">
+      <strong>双轨边界声明</strong>
+      <ul>
+        <li><strong>第一轨 · 教材正典目录</strong>（3666 条）：仅收录人教版（含统编人教版、人教鄂教版）学科、年级、册次、单元与课题名称，由 <code>data/pep-catalog.json</code> 的 SHA-256 指纹保护，任何 AI 编译脚本只读，改写即触发 P0 门禁失败；修订须人工核准并签名。</li>
+        <li><strong>第二轨 · AI 辅助合集</strong>（本页）：收录知识点辅助解读、讲解、例题、易错卡、题目与变式、地图导读、年表与专题，全部标注 <code>aiGenerated: true</code>、<code>ai_draft</code>、<code>非教材原文</code>，公开部署前须人工校对。</li>
+        <li>本站只对齐公开教材目录名称，不复制教材原文、插图、配套习题或电子课本，不宣称获得教材版权授权。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="aicol-stats" id="aicol-stats" aria-label="合集分类统计"></section>
+
+  <section class="aicol-panel" aria-label="合集检索">
+    <div class="aicol-groups" id="aicol-groups" role="group" aria-label="按内容类型筛选"></div>
+    <div class="aicol-controls">
+      <label class="aicol-field">
+        <span>学科</span>
+        <select id="aicol-subject"><option value="">全部学科</option></select>
+      </label>
+      <label class="aicol-field">
+        <span>学段</span>
+        <select id="aicol-stage">
+          <option value="">全部学段</option><option value="小学">小学</option>
+          <option value="初中">初中</option><option value="高中">高中</option>
+        </select>
+      </label>
+      <label class="aicol-field aicol-search">
+        <span>关键词</span>
+        <input id="aicol-q" type="search" placeholder="搜索标题、章节或辅助解读内容" autocomplete="off">
+      </label>
+    </div>
+    <p class="aicol-result" id="aicol-result" aria-live="polite">正在加载合集…</p>
+  </section>
+
+  <section class="aicol-list" id="aicol-list" aria-label="AI 辅助内容列表"></section>
+  <nav class="aicol-pager" id="aicol-pager" aria-label="分页"></nav>
+</main>
+
+<script src="assets/nav.js"></script>
+<script src="assets/ai-collection.js"></script>
+</body>
+</html>

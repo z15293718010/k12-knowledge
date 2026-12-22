@@ -1,0 +1,56 @@
+[
+  {
+    "key": "colosseum",
+    "file": "assets/photos/colosseum.jpg",
+    "title": "File:Colosseum in Rome, Italy - April 2007.jpg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Diliff",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+    "bytes": 46749
+  },
+  {
+    "key": "taj_mahal",
+    "file": "assets/photos/taj_mahal.jpg",
+    "title": "File:Aks The Reflection Taj Mahal.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Antrix3",
+    "source": "https://commons.wikimedia.org/wiki/File:Aks_The_Reflection_Taj_Mahal.jpg",
+    "bytes": 42018
+  },
+  {
+    "key": "kilimanjaro",
+    "file": "assets/photos/kilimanjaro.jpg",
+    "title": "File:Kilimanjaro from Amboseli.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sergey Pesterev",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "bytes": 45236
+  },
+  {
+    "key": "sydney",
+    "file": "assets/photos/sydney.jpg",
+    "title": "File:Sydney (AU), Opera House -- 2019 -- 3054.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_3054.jpg",
+    "bytes": 30826
+  },
+  {
+    "key": "great_wall",
+    "file": "assets/photos/great_wall.jpg",
+    "title": "File:Great_Wall_of_China.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Eunice winG from Malaysia",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China.jpg",
+    "bytes": 77333
+  },
+  {
+    "key": "fuji",
+    "file": "assets/photos/fuji.jpg",
+    "title": "File:Mount_Fuji_from_Lake_Kawaguchi.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Subramaniam K V",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Lake_Kawaguchi.jpg",
+    "bytes": 29370
+  }
+]

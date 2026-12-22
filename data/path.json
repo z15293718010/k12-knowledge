@@ -1,0 +1,31 @@
+{
+  "schema": "cnm.learning.path/v1",
+  "version": "2026.12",
+  "updatedAt": "2026-12-22",
+  "source": "本库原创内容重组 · 公开版待人工校对后开放",
+  "policy": {
+    "privacy": "不计时、不记分、不排名、不写本地存储",
+    "prompt": "公开版仅收录已人工校对内容；当前关卡与互动练习均为 ai_draft，暂不公开"
+  },
+  "aiGenerated": true,
+  "reviewStatus": "ai_draft",
+  "notTextbookContent": true,
+  "stats": {
+    "tracks": 0,
+    "k12Tracks": 0,
+    "languageTracks": 0,
+    "units": 0,
+    "nodes": 0,
+    "exercises": 0,
+    "byType": {
+      "choice": 0,
+      "judge": 0,
+      "selfcheck": 0,
+      "match": 0,
+      "listen": 0,
+      "order": 0
+    }
+  },
+  "tracks": [],
+  "exercises": {}
+}
