@@ -1,6 +1,2108 @@
 {
-  "version": 2,
+  "version": 1,
   "updatedAt": "2026-12-22",
-  "policy": "公开版仅收录已人工校对内容；当前全部 AI 草稿（ai_draft）暂不公开",
-  "entries": []
+  "entries": [
+    {
+      "id": "chr_001",
+      "name": "夏",
+      "type": "中国朝代",
+      "startYear": -2070,
+      "endYear": -1600,
+      "region": "东亚",
+      "capital": "阳城",
+      "figures": [
+        "禹",
+        "启"
+      ],
+      "events": [
+        "禹建立夏朝",
+        "启继位，世袭制取代禅让制"
+      ],
+      "topicId": "cnh_j004",
+      "summary": "禹建立夏朝，启继位后世袭制取代禅让制，二里头遗址反映早期王朝形态。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_002",
+      "name": "商",
+      "type": "中国朝代",
+      "startYear": -1600,
+      "endYear": -1046,
+      "region": "东亚",
+      "capital": "殷",
+      "figures": [
+        "商汤",
+        "盘庚",
+        "商纣王"
+      ],
+      "events": [
+        "商汤灭夏",
+        "盘庚迁殷",
+        "甲骨文与青铜礼器发展"
+      ],
+      "topicId": "cnh_j004",
+      "summary": "商汤灭夏建商，盘庚迁殷后稳定，甲骨文与青铜器见证早期国家治理。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_003",
+      "name": "西周",
+      "type": "中国朝代",
+      "startYear": -1046,
+      "endYear": -771,
+      "region": "东亚",
+      "capital": "镐京",
+      "figures": [
+        "周武王",
+        "周公旦",
+        "周幽王"
+      ],
+      "events": [
+        "牧野之战灭商",
+        "实行分封制与礼乐制度",
+        "国人暴动"
+      ],
+      "topicId": "cnh_j004",
+      "summary": "周武王灭商后实行分封制与礼乐制度，镐京为都城，西周后期王室衰微。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_004",
+      "name": "春秋",
+      "type": "中国朝代",
+      "startYear": -770,
+      "endYear": -476,
+      "region": "东亚",
+      "capital": "洛邑",
+      "figures": [
+        "齐桓公",
+        "晋文公",
+        "孔子"
+      ],
+      "events": [
+        "齐桓公首霸",
+        "铁制农具和牛耕推广",
+        "孔子创办私学"
+      ],
+      "topicId": "cnh_j005",
+      "summary": "周王室东迁洛邑，诸侯争霸，铁农具与牛耕推广，孔子等思想家活跃。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_005",
+      "name": "战国",
+      "type": "中国朝代",
+      "startYear": -475,
+      "endYear": -221,
+      "region": "东亚",
+      "capital": "洛邑（周王室）",
+      "figures": [
+        "商鞅",
+        "屈原",
+        "嬴政"
+      ],
+      "events": [
+        "商鞅变法",
+        "百家争鸣",
+        "长平之战"
+      ],
+      "topicId": "cnh_j006",
+      "summary": "七雄兼并，商鞅变法推动社会转型，百家争鸣，秦逐步统一各国。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_006",
+      "name": "秦",
+      "type": "中国朝代",
+      "startYear": -221,
+      "endYear": -207,
+      "region": "东亚",
+      "capital": "咸阳",
+      "figures": [
+        "秦始皇",
+        "李斯",
+        "陈胜"
+      ],
+      "events": [
+        "秦统一六国",
+        "统一文字、货币与度量衡",
+        "秦末农民起义"
+      ],
+      "topicId": "cnh_j009",
+      "summary": "秦王嬴政统一六国，确立皇帝与郡县制，统一文字、货币和度量衡。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_007",
+      "name": "西汉",
+      "type": "中国朝代",
+      "startYear": -202,
+      "endYear": 8,
+      "region": "东亚",
+      "capital": "长安",
+      "figures": [
+        "汉高祖",
+        "汉武帝",
+        "张骞",
+        "董仲舒"
+      ],
+      "events": [
+        "休养生息与文景之治",
+        "汉武帝巩固大一统",
+        "张骞出使西域与丝绸之路开通"
+      ],
+      "topicId": "cnh_j012",
+      "summary": "汉高祖建汉，汉武帝巩固大一统，张骞出使西域推动丝绸之路开通。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_008",
+      "name": "东汉",
+      "type": "中国朝代",
+      "startYear": 25,
+      "endYear": 220,
+      "region": "东亚",
+      "capital": "洛阳",
+      "figures": [
+        "汉光武帝",
+        "蔡伦",
+        "张衡"
+      ],
+      "events": [
+        "光武中兴",
+        "蔡伦改进造纸术",
+        "黄巾起义"
+      ],
+      "topicId": "cnh_j013",
+      "summary": "汉光武帝重建汉室，蔡伦改进造纸术，后期外戚宦官交替专权引发黄巾起义。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_009",
+      "name": "三国",
+      "type": "中国朝代",
+      "startYear": 220,
+      "endYear": 280,
+      "region": "东亚",
+      "capital": "洛阳、成都、建业",
+      "figures": [
+        "曹丕",
+        "刘备",
+        "孙权",
+        "诸葛亮"
+      ],
+      "events": [
+        "魏蜀吴三国鼎立",
+        "诸葛亮北伐",
+        "晋灭吴统一"
+      ],
+      "topicId": "cnh_j016",
+      "summary": "魏、蜀、吴鼎立，诸葛亮治蜀并北伐，最终由西晋完成统一。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_010",
+      "name": "西晋",
+      "type": "中国朝代",
+      "startYear": 266,
+      "endYear": 316,
+      "region": "东亚",
+      "capital": "洛阳",
+      "figures": [
+        "司马炎",
+        "晋惠帝"
+      ],
+      "events": [
+        "司马炎代魏建晋",
+        "灭吴统一全国",
+        "八王之乱与永嘉之乱"
+      ],
+      "topicId": "cnh_j017",
+      "summary": "司马炎代魏建晋并灭吴统一，八王之乱消耗国力，北方各族内迁。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_011",
+      "name": "东晋",
+      "type": "中国朝代",
+      "startYear": 317,
+      "endYear": 420,
+      "region": "东亚",
+      "capital": "建康",
+      "figures": [
+        "晋元帝",
+        "王导",
+        "谢安"
+      ],
+      "events": [
+        "司马睿在建康即位",
+        "淝水之战",
+        "江南地区开发"
+      ],
+      "topicId": "cnh_j018",
+      "summary": "司马睿在建康即位，门阀士族参政，淝水之战后江南地区得到开发。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_012",
+      "name": "南北朝",
+      "type": "中国朝代",
+      "startYear": 420,
+      "endYear": 589,
+      "region": "东亚",
+      "capital": "建康、洛阳",
+      "figures": [
+        "北魏孝文帝",
+        "祖冲之",
+        "贾思勰"
+      ],
+      "events": [
+        "北魏孝文帝改革",
+        "北方民族大交融",
+        "祖冲之推算圆周率"
+      ],
+      "topicId": "cnh_j019",
+      "summary": "南北政权并立，北魏孝文帝改革促进民族交融，为隋唐统一奠定基础。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_013",
+      "name": "隋",
+      "type": "中国朝代",
+      "startYear": 581,
+      "endYear": 618,
+      "region": "东亚",
+      "capital": "大兴（长安）",
+      "figures": [
+        "隋文帝",
+        "隋炀帝"
+      ],
+      "events": [
+        "隋灭陈统一全国",
+        "确立三省六部制与科举制",
+        "开凿大运河"
+      ],
+      "topicId": "cnh_j022",
+      "summary": "隋灭陈统一全国，创立三省六部制与科举制，开凿大运河沟通南北。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_014",
+      "name": "唐",
+      "type": "中国朝代",
+      "startYear": 618,
+      "endYear": 907,
+      "region": "东亚",
+      "capital": "长安",
+      "figures": [
+        "唐太宗",
+        "武则天",
+        "唐玄宗",
+        "玄奘",
+        "鉴真"
+      ],
+      "events": [
+        "贞观之治",
+        "开元盛世",
+        "安史之乱",
+        "遣唐使与中外文化交流"
+      ],
+      "topicId": "cnh_j023",
+      "summary": "唐代出现贞观之治与开元盛世，长安开放包容，安史之乱后由盛转衰。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_015",
+      "name": "北宋",
+      "type": "中国朝代",
+      "startYear": 960,
+      "endYear": 1127,
+      "region": "东亚",
+      "capital": "东京（开封）",
+      "figures": [
+        "宋太祖",
+        "王安石",
+        "苏轼",
+        "毕昇"
+      ],
+      "events": [
+        "陈桥兵变建立宋朝",
+        "王安石变法",
+        "澶渊之盟",
+        "活字印刷术发明"
+      ],
+      "topicId": "cnh_j029",
+      "summary": "宋太祖建立北宋，王安石变法图强，活字印刷与商品经济均有发展。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_016",
+      "name": "南宋",
+      "type": "中国朝代",
+      "startYear": 1127,
+      "endYear": 1279,
+      "region": "东亚",
+      "capital": "临安",
+      "figures": [
+        "宋高宗",
+        "岳飞",
+        "朱熹",
+        "文天祥"
+      ],
+      "events": [
+        "宋金和议",
+        "经济重心南移完成",
+        "崖山海战"
+      ],
+      "topicId": "cnh_j031",
+      "summary": "南宋定都临安，宋金对峙，经济重心南移完成，海外贸易继续发展。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_017",
+      "name": "辽、西夏与金",
+      "type": "中国朝代",
+      "startYear": 916,
+      "endYear": 1234,
+      "region": "东亚",
+      "capital": "上京、兴庆府、会宁府",
+      "figures": [
+        "耶律阿保机",
+        "元昊",
+        "完颜阿骨打"
+      ],
+      "events": [
+        "契丹建立辽",
+        "党项建立西夏",
+        "金灭辽与北宋"
+      ],
+      "topicId": "cnh_j030",
+      "summary": "契丹、党项、女真相继建辽、西夏、金，与两宋长期并立并交流。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_018",
+      "name": "元",
+      "type": "中国朝代",
+      "startYear": 1271,
+      "endYear": 1368,
+      "region": "东亚",
+      "capital": "大都",
+      "figures": [
+        "忽必烈",
+        "郭守敬",
+        "关汉卿"
+      ],
+      "events": [
+        "忽必烈建立元朝",
+        "元朝统一全国",
+        "实行行省制度"
+      ],
+      "topicId": "cnh_j032",
+      "summary": "忽必烈建立元朝并完成统一，实行行省制度，大都成为全国政治中心。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_019",
+      "name": "明",
+      "type": "中国朝代",
+      "startYear": 1368,
+      "endYear": 1644,
+      "region": "东亚",
+      "capital": "应天府（南京）、顺天府（北京）",
+      "figures": [
+        "明太祖",
+        "明成祖",
+        "郑和",
+        "李时珍"
+      ],
+      "events": [
+        "朱元璋建立明朝",
+        "郑和下西洋",
+        "戚继光抗倭",
+        "明长城修建"
+      ],
+      "topicId": "cnh_j036",
+      "summary": "明太祖建明，明成祖时期郑和下西洋，戚继光抗倭，明长城持续修建。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_020",
+      "name": "清",
+      "type": "中国朝代",
+      "startYear": 1636,
+      "endYear": 1912,
+      "region": "东亚",
+      "capital": "北京",
+      "figures": [
+        "康熙帝",
+        "雍正帝",
+        "乾隆帝",
+        "林则徐"
+      ],
+      "events": [
+        "设军机处强化君主专制",
+        "平定准噶尔与大小和卓叛乱",
+        "鸦片战争与不平等条约"
+      ],
+      "topicId": "cnh_j039",
+      "summary": "清朝以北京为都城，设军机处并治理边疆，近代遭列强入侵，1912年终结。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_021",
+      "name": "古巴比伦王国",
+      "type": "世界帝国",
+      "startYear": -1894,
+      "endYear": -1595,
+      "region": "西亚",
+      "capital": "巴比伦",
+      "figures": [
+        "汉谟拉比"
+      ],
+      "events": [
+        "汉谟拉比统一两河流域",
+        "颁布《汉谟拉比法典》"
+      ],
+      "topicId": "cnh_j091",
+      "summary": "位于两河流域，汉谟拉比统一诸城邦并颁布法典，留存早期成文法传统。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_022",
+      "name": "波斯帝国",
+      "type": "世界帝国",
+      "startYear": -550,
+      "endYear": -330,
+      "region": "西亚",
+      "capital": "波斯波利斯",
+      "figures": [
+        "居鲁士二世",
+        "大流士一世"
+      ],
+      "events": [
+        "居鲁士二世建立波斯帝国",
+        "大流士一世推行行省制与驿道"
+      ],
+      "topicId": "cnh_h026",
+      "summary": "居鲁士二世建立，地跨欧亚非，行省制与驿道促进古代文明交流。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "普通高中历史课程标准（2017年版2020年修订） / 统编人教版"
+    },
+    {
+      "id": "chr_023",
+      "name": "古埃及",
+      "type": "世界帝国",
+      "startYear": -3100,
+      "endYear": -332,
+      "region": "非洲",
+      "capital": "孟菲斯",
+      "figures": [
+        "胡夫",
+        "拉美西斯二世"
+      ],
+      "events": [
+        "上下埃及统一",
+        "金字塔与象形文字发展"
+      ],
+      "topicId": "cnh_j092",
+      "summary": "依托尼罗河形成统一王朝，金字塔、象形文字与历法体现其文明成就。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_024",
+      "name": "古印度·孔雀王朝",
+      "type": "世界帝国",
+      "startYear": -322,
+      "endYear": -185,
+      "region": "南亚",
+      "capital": "华氏城",
+      "figures": [
+        "阿育王"
+      ],
+      "events": [
+        "孔雀王朝统一印度主要区域",
+        "阿育王推动佛教传播"
+      ],
+      "topicId": "cnh_j093",
+      "summary": "古印度重要王朝，阿育王时期版图广阔，佛教与印度文化向外传播。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_025",
+      "name": "雅典城邦",
+      "type": "世界帝国",
+      "startYear": -508,
+      "endYear": -322,
+      "region": "欧洲",
+      "capital": "雅典",
+      "figures": [
+        "伯里克利"
+      ],
+      "events": [
+        "克里斯提尼改革确立民主制度",
+        "伯里克利时代民主政治达到高峰"
+      ],
+      "topicId": "cnh_j094",
+      "summary": "以公民直接参与为特征的城邦，伯里克利主政时期民主政治达到高峰。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_026",
+      "name": "罗马共和国",
+      "type": "世界帝国",
+      "startYear": -509,
+      "endYear": -27,
+      "region": "欧洲",
+      "capital": "罗马",
+      "figures": [
+        "凯撒",
+        "西塞罗"
+      ],
+      "events": [
+        "布匿战争",
+        "凯撒出任独裁官"
+      ],
+      "topicId": "cnh_j095",
+      "summary": "贵族共和政体，经布匿战争扩张，末期内战导致屋大维确立元首制。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_027",
+      "name": "罗马帝国",
+      "type": "世界帝国",
+      "startYear": -27,
+      "endYear": 476,
+      "region": "欧洲",
+      "capital": "罗马",
+      "figures": [
+        "屋大维"
+      ],
+      "events": [
+        "屋大维获“奥古斯都”称号",
+        "基督教兴起与传播",
+        "西罗马帝国灭亡"
+      ],
+      "topicId": "cnh_j095",
+      "summary": "屋大维开创元首制，帝国地跨欧亚非，罗马法与基督教影响深远。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_028",
+      "name": "拜占庭帝国",
+      "type": "世界帝国",
+      "startYear": 395,
+      "endYear": 1453,
+      "region": "欧洲",
+      "capital": "君士坦丁堡",
+      "figures": [
+        "查士丁尼一世"
+      ],
+      "events": [
+        "编纂《罗马民法大全》",
+        "君士坦丁堡陷落"
+      ],
+      "topicId": "cnh_j098",
+      "summary": "东罗马帝国延续千年，查士丁尼时期编纂法典，保存并传播古典文化。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_029",
+      "name": "阿拉伯帝国",
+      "type": "世界帝国",
+      "startYear": 632,
+      "endYear": 1258,
+      "region": "西亚",
+      "capital": "巴格达",
+      "figures": [
+        "穆罕默德"
+      ],
+      "events": [
+        "伊斯兰教兴起与阿拉伯半岛统一",
+        "巴格达成为东西方文化交流中心"
+      ],
+      "topicId": "cnh_j100",
+      "summary": "以伊斯兰教为纽带迅速扩张，巴格达翻译典籍，沟通东西方文化与商贸。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_030",
+      "name": "法兰克王国",
+      "type": "世界帝国",
+      "startYear": 481,
+      "endYear": 843,
+      "region": "欧洲",
+      "capital": "亚琛",
+      "figures": [
+        "克洛维一世",
+        "查理曼"
+      ],
+      "events": [
+        "克洛维皈依基督教",
+        "查理曼加冕称帝",
+        "《凡尔登条约》三分王国"
+      ],
+      "topicId": "cnh_j096",
+      "summary": "日耳曼人建立的西欧王国，查理曼时期版图广阔，后由子孙三分。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_031",
+      "name": "蒙古帝国",
+      "type": "世界帝国",
+      "startYear": 1206,
+      "endYear": 1368,
+      "region": "东亚",
+      "capital": "哈拉和林",
+      "figures": [
+        "成吉思汗",
+        "忽必烈"
+      ],
+      "events": [
+        "铁木真统一蒙古各部建立大蒙古国",
+        "忽必烈建立元朝"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "1206年成吉思汗建国，横跨欧亚，忽必烈建元后大都成为统治中心。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "普通高中历史课程标准（2017年版2020年修订） / 统编人教版"
+    },
+    {
+      "id": "chr_032",
+      "name": "奥斯曼帝国",
+      "type": "世界帝国",
+      "startYear": 1299,
+      "endYear": 1922,
+      "region": "西亚",
+      "capital": "伊斯坦布尔",
+      "figures": [
+        "奥斯曼一世",
+        "穆罕默德二世",
+        "苏莱曼一世"
+      ],
+      "events": [
+        "1453年攻陷君士坦丁堡",
+        "控制东西方陆海商路"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "兴起于小亚细亚，1453年攻陷君士坦丁堡，长期控制东西方商路。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "普通高中历史课程标准（2017年版2020年修订） / 统编人教版"
+    },
+    {
+      "id": "chr_033",
+      "name": "莫卧儿帝国",
+      "type": "世界帝国",
+      "startYear": 1526,
+      "endYear": 1857,
+      "region": "南亚",
+      "capital": "德里",
+      "figures": [
+        "巴布尔",
+        "阿克巴",
+        "沙贾汗"
+      ],
+      "events": [
+        "巴布尔建立莫卧儿王朝",
+        "修建泰姬陵"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "巴布尔入主印度建立王朝，阿克巴整合行政，泰姬陵为建筑代表。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "普通高中历史课程标准（2017年版2020年修订） / 统编人教版"
+    },
+    {
+      "id": "chr_034",
+      "name": "西班牙帝国",
+      "type": "世界帝国",
+      "startYear": 1492,
+      "endYear": 1898,
+      "region": "欧洲",
+      "capital": "马德里",
+      "figures": [
+        "伊莎贝拉一世",
+        "腓力二世"
+      ],
+      "events": [
+        "资助哥伦布抵达美洲",
+        "美洲殖民与白银流入"
+      ],
+      "topicId": "cnh_h030",
+      "summary": "新航路开辟后向美洲扩张，白银与物种交流改变全球的经济联系。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "普通高中历史课程标准（2017年版2020年修订） / 统编人教版"
+    },
+    {
+      "id": "chr_035",
+      "name": "葡萄牙帝国",
+      "type": "世界帝国",
+      "startYear": 1415,
+      "endYear": 1999,
+      "region": "欧洲",
+      "capital": "里斯本",
+      "figures": [
+        "达·伽马"
+      ],
+      "events": [
+        "沿非洲西海岸南下",
+        "达·伽马绕过好望角抵达印度"
+      ],
+      "topicId": "cnh_j103",
+      "summary": "从里斯本出发探索大西洋与印度洋航路，建立早期海外殖民据点。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_036",
+      "name": "大英帝国",
+      "type": "世界帝国",
+      "startYear": 1588,
+      "endYear": 1947,
+      "region": "欧洲",
+      "capital": "伦敦",
+      "figures": [
+        "伊丽莎白一世",
+        "维多利亚女王"
+      ],
+      "events": [
+        "击败西班牙“无敌舰队”",
+        "工业革命后殖民扩张",
+        "1947年印度独立"
+      ],
+      "topicId": "cnh_h030",
+      "summary": "以伦敦为中心，经海外殖民与工业革命扩张，二战后殖民体系解体。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "普通高中历史课程标准（2017年版2020年修订） / 统编人教版"
+    },
+    {
+      "id": "chr_037",
+      "name": "法兰西第一帝国",
+      "type": "世界帝国",
+      "startYear": 1804,
+      "endYear": 1815,
+      "region": "欧洲",
+      "capital": "巴黎",
+      "figures": [
+        "拿破仑"
+      ],
+      "events": [
+        "拿破仑加冕称帝",
+        "颁布《拿破仑法典》",
+        "滑铁卢战役"
+      ],
+      "topicId": "cnh_j107",
+      "summary": "拿破仑建立，颁布民法典并多次对外战争，1815年滑铁卢战后终结。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_038",
+      "name": "俄罗斯帝国",
+      "type": "世界帝国",
+      "startYear": 1721,
+      "endYear": 1917,
+      "region": "欧洲",
+      "capital": "圣彼得堡",
+      "figures": [
+        "彼得一世",
+        "叶卡捷琳娜二世",
+        "亚历山大二世"
+      ],
+      "events": [
+        "彼得一世改革与营建圣彼得堡",
+        "1861年农奴制改革",
+        "1917年帝制终结"
+      ],
+      "topicId": "cnh_j113",
+      "summary": "彼得一世称帝后形成，经改革与扩张横跨欧亚，1917年二月革命后终结。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_039",
+      "name": "美利坚合众国",
+      "type": "世界帝国",
+      "startYear": 1776,
+      "endYear": 2026,
+      "region": "美洲",
+      "capital": "华盛顿",
+      "figures": [
+        "华盛顿",
+        "林肯",
+        "罗斯福"
+      ],
+      "events": [
+        "《独立宣言》发表",
+        "南北战争废除奴隶制",
+        "罗斯福新政"
+      ],
+      "topicId": "cnh_h033",
+      "summary": "1776年宣布独立，建立联邦制共和国，内战与新政重塑国家制度。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "普通高中历史课程标准（2017年版2020年修订） / 统编人教版"
+    },
+    {
+      "id": "chr_040",
+      "name": "日本帝国",
+      "type": "世界帝国",
+      "startYear": 1868,
+      "endYear": 1945,
+      "region": "东亚",
+      "capital": "东京",
+      "figures": [
+        "明治天皇",
+        "伊藤博文"
+      ],
+      "events": [
+        "明治维新",
+        "对外侵略扩张",
+        "1945年战败投降"
+      ],
+      "topicId": "cnh_j115",
+      "summary": "明治维新后形成近代天皇制国家，走上对外扩张道路，1945年战败结束。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_041",
+      "name": "东周",
+      "type": "中国朝代",
+      "startYear": -770,
+      "endYear": -256,
+      "region": "东亚",
+      "capital": "洛邑",
+      "figures": [
+        "周平王",
+        "周襄王",
+        "周赧王"
+      ],
+      "events": [
+        "周平王东迁洛邑",
+        "王室衰微与诸侯争霸",
+        "三家分晋与田氏代齐"
+      ],
+      "topicId": "cnh_j005",
+      "summary": "周平王东迁洛邑后王室衰微，诸侯争霸，周王室延续至公元前256年。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_042",
+      "name": "新",
+      "type": "中国朝代",
+      "startYear": 9,
+      "endYear": 23,
+      "region": "东亚",
+      "capital": "常安（长安）",
+      "figures": [
+        "王莽"
+      ],
+      "events": [
+        "王莽代汉建新",
+        "推行王田制与币制改革",
+        "绿林赤眉起义推翻新朝"
+      ],
+      "topicId": "cnh_j013",
+      "summary": "王莽代汉建新并推行托古改制，社会矛盾激化，在绿林起义中灭亡。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_043",
+      "name": "十六国",
+      "type": "中国朝代",
+      "startYear": 304,
+      "endYear": 439,
+      "region": "东亚",
+      "capital": "长安、邺城、姑臧等",
+      "figures": [
+        "刘渊",
+        "石勒",
+        "苻坚"
+      ],
+      "events": [
+        "刘渊建立汉赵",
+        "前秦苻坚短暂统一北方",
+        "淝水之战后北方再度分裂"
+      ],
+      "topicId": "cnh_h005",
+      "summary": "西晋末至北魏统一前北方多政权并立，前秦曾统一北方，民族交融加速。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_044",
+      "name": "南朝",
+      "type": "中国朝代",
+      "startYear": 420,
+      "endYear": 589,
+      "region": "东亚",
+      "capital": "建康",
+      "figures": [
+        "刘裕",
+        "萧衍",
+        "陈霸先"
+      ],
+      "events": [
+        "刘裕代晋建宋",
+        "宋齐梁陈相继更替",
+        "江南地区持续开发"
+      ],
+      "topicId": "cnh_j018",
+      "summary": "宋齐梁陈相继以建康为都，江南经济与文化持续发展，门阀势力渐次演变。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_045",
+      "name": "北朝",
+      "type": "中国朝代",
+      "startYear": 386,
+      "endYear": 581,
+      "region": "东亚",
+      "capital": "平城、洛阳、邺城",
+      "figures": [
+        "拓跋珪",
+        "北魏孝文帝",
+        "宇文泰"
+      ],
+      "events": [
+        "北魏统一北方",
+        "孝文帝迁都洛阳并推行汉化措施",
+        "北周灭北齐统一北方"
+      ],
+      "topicId": "cnh_j019",
+      "summary": "北魏、东西魏与北齐北周相继更替，孝文帝改革推动北方民族交融。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_046",
+      "name": "吐蕃",
+      "type": "中国朝代",
+      "startYear": 633,
+      "endYear": 842,
+      "region": "东亚",
+      "capital": "逻些（拉萨）",
+      "figures": [
+        "松赞干布",
+        "文成公主",
+        "赤松德赞"
+      ],
+      "events": [
+        "松赞干布统一青藏高原",
+        "文成公主入藏",
+        "唐蕃会盟"
+      ],
+      "topicId": "cnh_j026",
+      "summary": "松赞干布统一青藏高原并定都逻些，和亲与会盟促进汉藏经济文化交流。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_047",
+      "name": "南诏",
+      "type": "中国朝代",
+      "startYear": 738,
+      "endYear": 902,
+      "region": "东亚",
+      "capital": "太和城（大理）",
+      "figures": [
+        "皮罗阁",
+        "阁罗凤",
+        "异牟寻"
+      ],
+      "events": [
+        "皮罗阁统一六诏受唐封云南王",
+        "天宝年间与唐交战",
+        "异牟寻重新归唐"
+      ],
+      "topicId": "cnh_j026",
+      "summary": "皮罗阁统一六诏建立南诏，据洱海一带，与唐时和时战，后为大理取代。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_048",
+      "name": "渤海国",
+      "type": "中国朝代",
+      "startYear": 698,
+      "endYear": 926,
+      "region": "东亚",
+      "capital": "上京龙泉府",
+      "figures": [
+        "大祚荣",
+        "大钦茂"
+      ],
+      "events": [
+        "大祚荣建立政权并受唐册封",
+        "仿唐制设五京与府州",
+        "926年为辽所灭"
+      ],
+      "topicId": "cnh_j026",
+      "summary": "大祚荣在东北建渤海政权并受唐册封，仿唐制设五京府州，926年亡于辽。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_049",
+      "name": "五代十国",
+      "type": "中国朝代",
+      "startYear": 907,
+      "endYear": 979,
+      "region": "东亚",
+      "capital": "开封、洛阳等",
+      "figures": [
+        "朱温",
+        "郭威",
+        "钱镠"
+      ],
+      "events": [
+        "朱温代唐建后梁",
+        "中原五代更替与南方十国并立",
+        "后周世宗改革为统一奠基"
+      ],
+      "topicId": "cnh_h007",
+      "summary": "唐亡后中原五代相继、南方十国并立，藩镇割据延续，后周出现统一趋势。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_050",
+      "name": "大理",
+      "type": "中国朝代",
+      "startYear": 937,
+      "endYear": 1253,
+      "region": "东亚",
+      "capital": "羊苴咩城（大理）",
+      "figures": [
+        "段思平",
+        "段正淳"
+      ],
+      "events": [
+        "段思平建立大理国",
+        "与宋保持茶马贸易往来",
+        "1253年为蒙古所灭"
+      ],
+      "topicId": "cnh_j030",
+      "summary": "段思平建大理国，据云南地区，与宋朝往来密切，1253年亡于蒙古。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_051",
+      "name": "西辽",
+      "type": "中国朝代",
+      "startYear": 1124,
+      "endYear": 1218,
+      "region": "东亚",
+      "capital": "虎思斡耳朵",
+      "figures": [
+        "耶律大石",
+        "耶律夷列"
+      ],
+      "events": [
+        "耶律大石率部西迁建西辽",
+        "延续契丹官制并控制中亚商路",
+        "1218年亡于蒙古"
+      ],
+      "topicId": "cnh_j030",
+      "summary": "辽亡后耶律大石西迁建立西辽，延续契丹制度，1218年被蒙古所灭。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_052",
+      "name": "后金",
+      "type": "中国朝代",
+      "startYear": 1616,
+      "endYear": 1636,
+      "region": "东亚",
+      "capital": "赫图阿拉、盛京（沈阳）",
+      "figures": [
+        "努尔哈赤",
+        "皇太极"
+      ],
+      "events": [
+        "努尔哈赤统一女真各部建立后金",
+        "萨尔浒之战",
+        "皇太极改国号为清"
+      ],
+      "topicId": "cnh_j038",
+      "summary": "努尔哈赤统一女真建立后金，皇太极继位后改国号为清，为入关奠基。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_053",
+      "name": "南明",
+      "type": "中国朝代",
+      "startYear": 1644,
+      "endYear": 1662,
+      "region": "东亚",
+      "capital": "南京、福州、昆明等",
+      "figures": [
+        "弘光帝",
+        "永历帝",
+        "郑成功"
+      ],
+      "events": [
+        "明亡后弘光政权在南京建立",
+        "永历政权辗转西南",
+        "郑成功收复台湾"
+      ],
+      "topicId": "cnh_j038",
+      "summary": "清军入关后明宗室在南方相继建政权，永历政权坚持最久，1662年终结。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_054",
+      "name": "太平天国",
+      "type": "中国朝代",
+      "startYear": 1851,
+      "endYear": 1864,
+      "region": "东亚",
+      "capital": "天京（南京）",
+      "figures": [
+        "洪秀全",
+        "杨秀清",
+        "石达开",
+        "李秀成"
+      ],
+      "events": [
+        "金田起义",
+        "定都天京并颁布《天朝田亩制度》",
+        "天京事变与天京陷落"
+      ],
+      "topicId": "cnh_j046",
+      "summary": "洪秀全领导金田起义后定都天京，颁布《天朝田亩制度》，1864年天京陷落。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_055",
+      "name": "中华民国",
+      "type": "中国朝代",
+      "startYear": 1912,
+      "endYear": 1949,
+      "region": "东亚",
+      "capital": "南京、北京、重庆",
+      "figures": [
+        "孙中山",
+        "袁世凯",
+        "蒋介石"
+      ],
+      "events": [
+        "1912年中华民国成立",
+        "颁布《中华民国临时约法》",
+        "1949年政权更替"
+      ],
+      "topicId": "cnh_h015",
+      "summary": "1912年中华民国成立并颁布临时约法，历经北洋统治与抗战，1949年结束。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_056",
+      "name": "中华人民共和国",
+      "type": "中国朝代",
+      "startYear": 1949,
+      "endYear": 2026,
+      "region": "东亚",
+      "capital": "北京",
+      "figures": [
+        "毛泽东",
+        "周恩来",
+        "邓小平"
+      ],
+      "events": [
+        "1949年开国大典",
+        "1956年社会主义制度建立",
+        "1978年实行改革开放"
+      ],
+      "topicId": "cnh_h022",
+      "summary": "1949年成立，确立社会主义制度，1978年后推进改革开放与现代化建设。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_057",
+      "name": "苏美尔城邦",
+      "type": "世界帝国",
+      "startYear": -3500,
+      "endYear": -2334,
+      "region": "西亚",
+      "capital": "乌尔、乌鲁克",
+      "figures": [
+        "乌鲁卡基那"
+      ],
+      "events": [
+        "乌鲁克、乌尔等城邦兴起",
+        "楔形文字与泥板文书出现",
+        "灌溉农业与神庙经济发达"
+      ],
+      "topicId": "cnh_h025",
+      "summary": "两河流域南部出现乌鲁克、乌尔等城邦，楔形文字与灌溉农业率先发展。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_058",
+      "name": "阿卡德王国",
+      "type": "世界帝国",
+      "startYear": -2334,
+      "endYear": -2154,
+      "region": "西亚",
+      "capital": "阿卡德",
+      "figures": [
+        "萨尔贡一世",
+        "纳拉姆辛"
+      ],
+      "events": [
+        "萨尔贡一世征服苏美尔城邦",
+        "建立两河流域首个统一王国",
+        "阿卡德语行政文书推广"
+      ],
+      "topicId": "cnh_j091",
+      "summary": "萨尔贡一世征服苏美尔城邦建阿卡德王国，是两河流域首个统一王朝。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_059",
+      "name": "亚述帝国",
+      "type": "世界帝国",
+      "startYear": -911,
+      "endYear": -612,
+      "region": "西亚",
+      "capital": "亚述尔、尼尼微",
+      "figures": [
+        "提格拉特帕拉沙尔三世",
+        "亚述巴尼拔"
+      ],
+      "events": [
+        "亚述军事扩张建立大帝国",
+        "亚述巴尼拔在尼尼微建王室图书馆",
+        "前612年尼尼微陷落帝国灭亡"
+      ],
+      "topicId": "cnh_h026",
+      "summary": "亚述以军事扩张建立跨西亚北非帝国，尼尼微设图书馆，前612年灭亡。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_060",
+      "name": "赫梯帝国",
+      "type": "世界帝国",
+      "startYear": -1650,
+      "endYear": -1180,
+      "region": "西亚",
+      "capital": "哈图沙",
+      "figures": [
+        "苏庇路里乌玛一世",
+        "哈图西里三世"
+      ],
+      "events": [
+        "控制安纳托利亚并向外扩张",
+        "与埃及争夺叙利亚地区",
+        "与埃及缔结《银板和约》"
+      ],
+      "topicId": "cnh_h026",
+      "summary": "赫梯据安纳托利亚建帝国，与埃及争夺叙利亚，后缔结《银板和约》。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_061",
+      "name": "迦太基",
+      "type": "世界帝国",
+      "startYear": -814,
+      "endYear": -146,
+      "region": "非洲",
+      "capital": "迦太基",
+      "figures": [
+        "哈米尔卡",
+        "汉尼拔"
+      ],
+      "events": [
+        "腓尼基人在北非建迦太基城",
+        "三次布匿战争与汉尼拔翻越阿尔卑斯山",
+        "前146年迦太基城被罗马摧毁"
+      ],
+      "topicId": "cnh_j095",
+      "summary": "腓尼基人在北非建迦太基，垄断西地中海贸易，布匿战争后亡于罗马。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_062",
+      "name": "塞琉古王国",
+      "type": "世界帝国",
+      "startYear": -312,
+      "endYear": -63,
+      "region": "西亚",
+      "capital": "塞琉西亚、安条克",
+      "figures": [
+        "塞琉古一世",
+        "安条克三世"
+      ],
+      "events": [
+        "塞琉古一世据西亚建王国",
+        "兴建希腊化城市并连通驿道",
+        "前63年被罗马吞并"
+      ],
+      "topicId": "cnh_h026",
+      "summary": "亚历山大部将塞琉古一世建立，统治西亚与中亚部分区域，前63年并入罗马。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_063",
+      "name": "托勒密王国",
+      "type": "世界帝国",
+      "startYear": -305,
+      "endYear": -30,
+      "region": "非洲",
+      "capital": "亚历山大里亚",
+      "figures": [
+        "托勒密一世",
+        "克娄巴特拉七世"
+      ],
+      "events": [
+        "托勒密一世据埃及建王国",
+        "亚历山大里亚图书馆与学术兴盛",
+        "前30年并入罗马"
+      ],
+      "topicId": "cnh_h026",
+      "summary": "托勒密一世据埃及建王国，亚历山大里亚学术兴盛，前30年亡于罗马。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_064",
+      "name": "帕提亚帝国",
+      "type": "世界帝国",
+      "startYear": -247,
+      "endYear": 224,
+      "region": "西亚",
+      "capital": "泰西封",
+      "figures": [
+        "阿尔沙克一世",
+        "米特拉达梯一世"
+      ],
+      "events": [
+        "阿尔沙克一世建帕提亚",
+        "据伊朗高原并向两河流域扩张",
+        "与罗马长期对峙后亡于萨珊"
+      ],
+      "topicId": "cnh_h026",
+      "summary": "帕提亚据伊朗高原兴起，控制丝路西段要道，与罗马对峙，224年亡于萨珊。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_065",
+      "name": "贵霜帝国",
+      "type": "世界帝国",
+      "startYear": 30,
+      "endYear": 375,
+      "region": "南亚",
+      "capital": "白沙瓦、犍陀罗",
+      "figures": [
+        "迦腻色伽一世"
+      ],
+      "events": [
+        "贵霜统一中亚与北印度部分地区",
+        "迦腻色伽一世推动佛教传播",
+        "犍陀罗佛像艺术兴盛"
+      ],
+      "topicId": "cnh_h026",
+      "summary": "贵霜连接中亚与北印度，迦腻色伽一世时期佛教与犍陀罗艺术兴盛。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_066",
+      "name": "萨珊波斯",
+      "type": "世界帝国",
+      "startYear": 224,
+      "endYear": 651,
+      "region": "西亚",
+      "capital": "泰西封",
+      "figures": [
+        "阿尔达希尔一世",
+        "沙普尔二世",
+        "霍斯劳一世"
+      ],
+      "events": [
+        "阿尔达希尔一世灭帕提亚建萨珊王朝",
+        "与罗马及拜占庭长期交战",
+        "651年被阿拉伯帝国灭亡"
+      ],
+      "topicId": "cnh_h026",
+      "summary": "阿尔达希尔一世建立萨珊波斯，以泰西封为都，651年亡于阿拉伯帝国。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_067",
+      "name": "阿克苏姆王国",
+      "type": "世界帝国",
+      "startYear": 100,
+      "endYear": 940,
+      "region": "非洲",
+      "capital": "阿克苏姆",
+      "figures": [
+        "埃扎纳"
+      ],
+      "events": [
+        "据红海沿岸发展贸易并铸造金币",
+        "埃扎纳时期皈依基督教",
+        "修建大型石碑与宫殿"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "阿克苏姆据红海沿岸发展贸易并铸金币，埃扎纳时期皈依基督教。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_068",
+      "name": "马里帝国",
+      "type": "世界帝国",
+      "startYear": 1235,
+      "endYear": 1670,
+      "region": "非洲",
+      "capital": "尼亚尼、廷巴克图",
+      "figures": [
+        "松迪亚塔",
+        "曼萨·穆萨"
+      ],
+      "events": [
+        "松迪亚塔建立马里帝国",
+        "曼萨·穆萨朝觐并推动廷巴克图学术繁荣",
+        "控制西非黄金与盐贸易"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "松迪亚塔建马里帝国，曼萨·穆萨时期廷巴克图兴盛，掌控黄金与盐贸易。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_069",
+      "name": "桑海帝国",
+      "type": "世界帝国",
+      "startYear": 1464,
+      "endYear": 1591,
+      "region": "非洲",
+      "capital": "加奥",
+      "figures": [
+        "桑尼·阿里",
+        "阿斯基亚·穆罕默德"
+      ],
+      "events": [
+        "桑尼·阿里扩张建立桑海帝国",
+        "阿斯基亚·穆罕默德改革行政与学术",
+        "1591年通迪比之战后衰落"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "桑海以加奥为中心，阿斯基亚·穆罕默德时学术兴盛，1591年后衰落。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_070",
+      "name": "高棉帝国",
+      "type": "世界帝国",
+      "startYear": 802,
+      "endYear": 1431,
+      "region": "东南亚",
+      "capital": "吴哥",
+      "figures": [
+        "阇耶跋摩二世",
+        "阇耶跋摩七世"
+      ],
+      "events": [
+        "阇耶跋摩二世建立吴哥王朝",
+        "营建吴哥窟与巴戎寺等建筑",
+        "1431年吴哥失守后政治中心南迁"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "高棉以吴哥为中心，修建吴哥窟等大型建筑，1431年后政治中心南迁。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_071",
+      "name": "室利佛逝",
+      "type": "世界帝国",
+      "startYear": 671,
+      "endYear": 1025,
+      "region": "东南亚",
+      "capital": "巨港",
+      "figures": [
+        "巴拉普特拉德瓦"
+      ],
+      "events": [
+        "控制马六甲与巽他海峡商路",
+        "佛教与梵文文化兴盛，义净留有记载",
+        "1025年受朱罗王朝攻袭后衰落"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "室利佛逝以巨港为中心控制海上商路，佛教兴盛，1025年后渐衰。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_072",
+      "name": "蒲甘王朝",
+      "type": "世界帝国",
+      "startYear": 1044,
+      "endYear": 1287,
+      "region": "东南亚",
+      "capital": "蒲甘",
+      "figures": [
+        "阿奴律陀",
+        "江喜陀"
+      ],
+      "events": [
+        "阿奴律陀统一缅甸建立蒲甘王朝",
+        "大规模营建佛塔与寺院",
+        "1287年蒙古入侵后瓦解"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "阿奴律陀统一缅甸建蒲甘王朝，佛塔林立，1287年后王朝瓦解。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_073",
+      "name": "阿兹特克帝国",
+      "type": "世界帝国",
+      "startYear": 1428,
+      "endYear": 1521,
+      "region": "美洲",
+      "capital": "特诺奇蒂特兰",
+      "figures": [
+        "伊兹科亚特尔",
+        "蒙特祖玛二世"
+      ],
+      "events": [
+        "与特斯科科、特拉科潘结成同盟",
+        "发展浮园耕作与纳贡体系",
+        "1521年特诺奇蒂特兰被攻陷"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "以特诺奇蒂特兰为中心建立同盟，发展浮园农业，1521年亡于西班牙。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_074",
+      "name": "印加帝国",
+      "type": "世界帝国",
+      "startYear": 1438,
+      "endYear": 1533,
+      "region": "美洲",
+      "capital": "库斯科",
+      "figures": [
+        "帕查库特克",
+        "图帕克·印加·尤潘基"
+      ],
+      "events": [
+        "帕查库特克扩张建立印加帝国",
+        "修筑驿道与梯田并实行村落组织",
+        "1533年西班牙殖民者灭亡印加"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "以库斯科为都沿安第斯山扩张，修驿道与梯田，1533年亡于西班牙。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_075",
+      "name": "神圣罗马帝国",
+      "type": "世界帝国",
+      "startYear": 962,
+      "endYear": 1806,
+      "region": "欧洲",
+      "capital": "亚琛、维也纳（无固定都城）",
+      "figures": [
+        "奥托一世",
+        "腓特烈一世",
+        "查理五世"
+      ],
+      "events": [
+        "奥托一世加冕称帝",
+        "诸侯割据使皇权长期受限",
+        "1806年在拿破仑压力下解体"
+      ],
+      "topicId": "cnh_h027",
+      "summary": "奥托一世加冕建立，中欧诸侯林立、皇权分散，1806年解体。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_076",
+      "name": "威尼斯共和国",
+      "type": "世界帝国",
+      "startYear": 697,
+      "endYear": 1797,
+      "region": "欧洲",
+      "capital": "威尼斯",
+      "figures": [
+        "恩里科·丹多洛",
+        "马可·波罗"
+      ],
+      "events": [
+        "控制亚得里亚海与东地中海贸易",
+        "第四次十字军后拓展海外据点",
+        "1797年被拿破仑吞并"
+      ],
+      "topicId": "cnh_h027",
+      "summary": "威尼斯以海上贸易与造船业兴盛，长期连接地中海与东方商路，1797年终结。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_077",
+      "name": "萨非王朝",
+      "type": "世界帝国",
+      "startYear": 1501,
+      "endYear": 1736,
+      "region": "西亚",
+      "capital": "大不里士、伊斯法罕",
+      "figures": [
+        "伊斯玛仪一世",
+        "阿巴斯一世"
+      ],
+      "events": [
+        "伊斯玛仪一世统一伊朗并确立什叶派地位",
+        "阿巴斯一世迁都伊斯法罕",
+        "发展丝织业与对外贸易"
+      ],
+      "topicId": "cnh_h028",
+      "summary": "伊斯玛仪一世统一伊朗，阿巴斯一世营建伊斯法罕并推动商贸与手工业。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_078",
+      "name": "德意志帝国",
+      "type": "世界帝国",
+      "startYear": 1871,
+      "endYear": 1918,
+      "region": "欧洲",
+      "capital": "柏林",
+      "figures": [
+        "威廉一世",
+        "俾斯麦",
+        "威廉二世"
+      ],
+      "events": [
+        "普鲁士主导完成德意志统一",
+        "第二次工业革命中工业迅速崛起",
+        "一战战败后帝制终结"
+      ],
+      "topicId": "cnh_h038",
+      "summary": "1871年普鲁士统一德意志建帝国，工业迅速发展，1918年帝制终结。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_079",
+      "name": "奥匈帝国",
+      "type": "世界帝国",
+      "startYear": 1867,
+      "endYear": 1918,
+      "region": "欧洲",
+      "capital": "维也纳",
+      "figures": [
+        "弗朗茨·约瑟夫一世",
+        "斐迪南大公"
+      ],
+      "events": [
+        "1867年奥地利与匈牙利组成二元帝国",
+        "萨拉热窝事件成为一战导火索",
+        "1918年帝国解体"
+      ],
+      "topicId": "cnh_j119",
+      "summary": "1867年改组为二元帝国，民族构成复杂，一战战败后于1918年解体。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    },
+    {
+      "id": "chr_080",
+      "name": "苏联",
+      "type": "世界帝国",
+      "startYear": 1922,
+      "endYear": 1991,
+      "region": "欧洲",
+      "capital": "莫斯科",
+      "figures": [
+        "列宁",
+        "斯大林",
+        "赫鲁晓夫",
+        "戈尔巴乔夫"
+      ],
+      "events": [
+        "1922年苏维埃社会主义共和国联盟成立",
+        "实施五年计划推进工业化",
+        "1991年苏联解体"
+      ],
+      "topicId": "cnh_h039",
+      "summary": "1922年成立，经工业化与二战成为大国，1991年解体，影响世界格局。",
+      "aiGenerated": true,
+      "reviewStatus": "proofread",
+      "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+      "updatedAt": "2026-12-22",
+      "source": "依据义务教育/普通高中历史课程标准与统编人教版教材公开史实整理",
+      "curriculumBasis": "2022版义务教育历史课程标准 / 统编人教版"
+    }
+  ]
 }

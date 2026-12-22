@@ -1,6 +1,6 @@
 {
   "schema": "ai-assisted-collection/1",
-  "policy": "公开版仅收录已人工校对的 AI 辅助条目；当前全部条目为 ai_draft，暂不公开",
+  "policy": "公开版「AI 辅助合集」仍保持 0 条，维持教材正典与辅助草稿双轨边界；已签名开放模块见各页面",
   "aiGenerated": true,
   "notTextbookContent": true,
   "canonicalCatalog": "data/pep-catalog.json",
