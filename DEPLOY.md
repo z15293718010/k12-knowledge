@@ -7,7 +7,7 @@
 当前全部讲解、题库、自测、地图锚点、年表、人文专题、小语种词库与闯关路径均为 `ai_draft`，按站点门禁不应公开。用下面命令可在**不覆盖本地预览数据**的前提下生成一份纯正典公开副本：
 
 ```bash
-python3 scripts/build_public.py --check   # 校验人教版正典指纹（3726 条）
+python3 scripts/build_public.py --check   # 校验人教版正典指纹（4000 条）
 python3 scripts/build_public.py           # 生成 public/ 目录
 node scripts/test_public.js               # 校验公开副本草稿条目为 0、页面脚本空数据无异常
 ```

@@ -4,7 +4,7 @@
   "source": "人教版教材正典目录 · 公开版仅收录已人工校对练习",
   "disclaimer": "离线智能助教：公开版暂无已校对练习；不调用外部大模型、不收集作答数据",
   "stats": {
-    "topics": 3726,
+    "topics": 4000,
     "explanations": 0,
     "pitfalls": 0,
     "breakthroughs": 0,
@@ -33548,6 +33548,2472 @@
       "stage": "",
       "grade": 9,
       "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnc_h025",
+      "name": "《侍坐》中的礼治理想与人物言志",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第1单元 中华文明之光",
+      "explained": false
+    },
+    {
+      "id": "cnc_h026",
+      "name": "《齐桓晋文之事》的保民而王论证",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第1单元 中华文明之光",
+      "explained": false
+    },
+    {
+      "id": "cnc_h027",
+      "name": "《庖丁解牛》的寓言说理与养生旨趣",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第1单元 中华文明之光",
+      "explained": false
+    },
+    {
+      "id": "cnc_h028",
+      "name": "《烛之武退秦师》的辞令与利害分析",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第1单元 中华文明之光",
+      "explained": false
+    },
+    {
+      "id": "cnc_h029",
+      "name": "《鸿门宴》的人物对照与情节张力",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第1单元 中华文明之光",
+      "explained": false
+    },
+    {
+      "id": "cnc_h030",
+      "name": "《窦娥冤》的悲剧冲突与浪漫控诉",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第2单元 悲剧的诞生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h031",
+      "name": "《雷雨》的舞台冲突与潜台词",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第2单元 悲剧的诞生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h032",
+      "name": "《哈姆莱特》的独白与人文主义困境",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第2单元 悲剧的诞生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h033",
+      "name": "科学发现的实证过程与协作精神",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第3单元 探索与创新",
+      "explained": false
+    },
+    {
+      "id": "cnc_h034",
+      "name": "好奇心、想象与动手实验的关系",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第3单元 探索与创新",
+      "explained": false
+    },
+    {
+      "id": "cnc_h035",
+      "name": "中国建筑九大特征与「文法」比喻",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第3单元 探索与创新",
+      "explained": false
+    },
+    {
+      "id": "cnc_h036",
+      "name": "「木叶」与「树叶」的意象辨析",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第3单元 探索与创新",
+      "explained": false
+    },
+    {
+      "id": "cnc_h037",
+      "name": "多媒介的特点与传播情境",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第4单元 信息时代的语文生活",
+      "explained": false
+    },
+    {
+      "id": "cnc_h038",
+      "name": "跨媒介改写与有效表达",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第4单元 信息时代的语文生活",
+      "explained": false
+    },
+    {
+      "id": "cnc_h039",
+      "name": "媒介信息的可信度核查",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第4单元 信息时代的语文生活",
+      "explained": false
+    },
+    {
+      "id": "cnc_h040",
+      "name": "《谏逐客书》的对比论证与说服力",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第5单元 抱负与使命",
+      "explained": false
+    },
+    {
+      "id": "cnc_h041",
+      "name": "《与妻书》的家国情怀与书信抒情",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第5单元 抱负与使命",
+      "explained": false
+    },
+    {
+      "id": "cnc_h042",
+      "name": "《促织》的情节转折与社会讽刺",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第6单元 观察与批判",
+      "explained": false
+    },
+    {
+      "id": "cnc_h043",
+      "name": "《变形记》的荒诞与异化主题",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第6单元 观察与批判",
+      "explained": false
+    },
+    {
+      "id": "cnc_h044",
+      "name": "整本书阅读《红楼梦》的人物与结构",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第7单元 整本书阅读",
+      "explained": false
+    },
+    {
+      "id": "cnc_h045",
+      "name": "《谏太宗十思疏》的居安思危与十条建议",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第8单元 责任与担当",
+      "explained": false
+    },
+    {
+      "id": "cnc_h046",
+      "name": "《答司马谏议书》的驳论与名实之辩",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第8单元 责任与担当",
+      "explained": false
+    },
+    {
+      "id": "cnc_h047",
+      "name": "《阿房宫赋》的铺陈夸张与借古讽今",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第8单元 责任与担当",
+      "explained": false
+    },
+    {
+      "id": "cnc_h048",
+      "name": "《六国论》的立论、论据与借史议政",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 第8单元 责任与担当",
+      "explained": false
+    },
+    {
+      "id": "cnc_h049",
+      "name": "必修下册古诗词诵读的诵读与意象",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修下册 古诗词诵读",
+      "explained": false
+    },
+    {
+      "id": "cnc_h050",
+      "name": "开幕词的历史宣告与号召力",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h051",
+      "name": "回忆录中的现场感与集体记忆",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h052",
+      "name": "战地叙事中的人道主义细节",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h053",
+      "name": "新闻特写的现场切换与标题双关",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h054",
+      "name": "人物通讯的细节与精神刻画",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h055",
+      "name": "重大事件纪实的多角度概括",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h056",
+      "name": "《论语》中的君子修养与为学之道",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第2单元 百家争鸣",
+      "explained": false
+    },
+    {
+      "id": "cnc_h057",
+      "name": "《大学》的三纲领与八条目",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第2单元 百家争鸣",
+      "explained": false
+    },
+    {
+      "id": "cnc_h058",
+      "name": "孟子四端说的类比推演",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第2单元 百家争鸣",
+      "explained": false
+    },
+    {
+      "id": "cnc_h059",
+      "name": "《老子》中的有无、知行与慎终",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第2单元 百家争鸣",
+      "explained": false
+    },
+    {
+      "id": "cnc_h060",
+      "name": "《庄子》的功用之辩与开阔视角",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第2单元 百家争鸣",
+      "explained": false
+    },
+    {
+      "id": "cnc_h061",
+      "name": "墨家兼爱主张的推理方式",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第2单元 百家争鸣",
+      "explained": false
+    },
+    {
+      "id": "cnc_h062",
+      "name": "狄更斯小说中的儿童视角与细节",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第3单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h063",
+      "name": "托尔斯泰的心理描写与道德自省",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第3单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h064",
+      "name": "海明威的硬汉形象与简洁叙事",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第3单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h065",
+      "name": "魔幻现实主义的时空与孤独主题",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第3单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h066",
+      "name": "常见逻辑谬误的识别",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第4单元 逻辑的力量",
+      "explained": false
+    },
+    {
+      "id": "cnc_h067",
+      "name": "演绎、归纳与类比推理的基本形式",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第4单元 逻辑的力量",
+      "explained": false
+    },
+    {
+      "id": "cnc_h068",
+      "name": "论证结构与反驳策略",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 第4单元 逻辑的力量",
+      "explained": false
+    },
+    {
+      "id": "cnc_h069",
+      "name": "选必上册古诗词诵读的意境与情感",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修上册 古诗词诵读",
+      "explained": false
+    },
+    {
+      "id": "cnc_h070",
+      "name": "经济基础与上层建筑的辩证关系",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h071",
+      "name": "理论联系实际的学风辨析",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h072",
+      "name": "认识来源与实践检验的简明论述",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h073",
+      "name": "真理标准讨论的论证逻辑",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h074",
+      "name": "立其诚与求真务实的治学态度",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h075",
+      "name": "卢梭关于怜悯心的论证",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h076",
+      "name": "苏格拉底式追问与正义立场",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第1单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h077",
+      "name": "纪念性散文的悲愤与冷静",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第2单元 苦难与新生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h078",
+      "name": "「忘却」与铭记的辩证表达",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第2单元 苦难与新生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h079",
+      "name": "报告文学的纪实数据与典型人物",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第2单元 苦难与新生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h080",
+      "name": "孙犁小说的诗化语言与妇女成长",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第2单元 苦难与新生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h081",
+      "name": "赵树理的乡土语言与移风易俗",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第2单元 苦难与新生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h082",
+      "name": "细节物件与信仰抉择",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第2单元 苦难与新生",
+      "explained": false
+    },
+    {
+      "id": "cnc_h083",
+      "name": "《屈原列传》的史传笔法与评价",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第3单元 历史的背影",
+      "explained": false
+    },
+    {
+      "id": "cnc_h084",
+      "name": "《苏武传》的对照衬托与气节",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第3单元 历史的背影",
+      "explained": false
+    },
+    {
+      "id": "cnc_h085",
+      "name": "《过秦论》的铺陈蓄势与结论",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第3单元 历史的背影",
+      "explained": false
+    },
+    {
+      "id": "cnc_h086",
+      "name": "《伶官传序》的盛衰之理与忧劳",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第3单元 历史的背影",
+      "explained": false
+    },
+    {
+      "id": "cnc_h087",
+      "name": "易卜生的社会问题剧与女性觉醒",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第4单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h088",
+      "name": "《迷娘》的复沓与故园想象",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第4单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h089",
+      "name": "《致大海》的自由意象与告别",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第4单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h090",
+      "name": "《自己之歌》的泛神论与自我扩张",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第4单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h091",
+      "name": "《树和天空》的陌生化与存在之思",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 第4单元",
+      "explained": false
+    },
+    {
+      "id": "cnc_h092",
+      "name": "选必中册古诗词诵读的用典与志向",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 选择性必修中册 古诗词诵读",
+      "explained": false
+    },
+    {
+      "id": "cnc_h093",
+      "name": "《氓》的叙事线索与弃妇自省",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第1单元 诗的国度",
+      "explained": false
+    },
+    {
+      "id": "cnc_h094",
+      "name": "《离骚》的香草比兴与家国情怀",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第1单元 诗的国度",
+      "explained": false
+    },
+    {
+      "id": "cnc_h095",
+      "name": "《孔雀东南飞》的叙事铺陈与悲剧根源",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第1单元 诗的国度",
+      "explained": false
+    },
+    {
+      "id": "cnc_h096",
+      "name": "《蜀道难》的夸张、神话与节奏",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第1单元 诗的国度",
+      "explained": false
+    },
+    {
+      "id": "cnc_h097",
+      "name": "《蜀相》的凭吊与壮志难酬",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第1单元 诗的国度",
+      "explained": false
+    },
+    {
+      "id": "cnc_h098",
+      "name": "《望海潮》的铺叙与城市风物",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第1单元 诗的国度",
+      "explained": false
+    },
+    {
+      "id": "cnc_h099",
+      "name": "《扬州慢》的今昔对照与黍离之悲",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第1单元 诗的国度",
+      "explained": false
+    },
+    {
+      "id": "cnc_h100",
+      "name": "《阿Q正传》的精神胜利法",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第2单元 时代之镜",
+      "explained": false
+    },
+    {
+      "id": "cnc_h101",
+      "name": "《边城》的湘西风物与人性美",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第2单元 时代之镜",
+      "explained": false
+    },
+    {
+      "id": "cnc_h102",
+      "name": "《大堰河》的排比铺陈与深情",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第2单元 时代之镜",
+      "explained": false
+    },
+    {
+      "id": "cnc_h103",
+      "name": "《再别康桥》的意象与轻盈语调",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第2单元 时代之镜",
+      "explained": false
+    },
+    {
+      "id": "cnc_h104",
+      "name": "冯至散文中的风物与历史感",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第2单元 时代之镜",
+      "explained": false
+    },
+    {
+      "id": "cnc_h105",
+      "name": "《秦腔》的地域声腔与生活气息",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第2单元 时代之镜",
+      "explained": false
+    },
+    {
+      "id": "cnc_h106",
+      "name": "《茶馆》的群像与世态变迁",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第2单元 时代之镜",
+      "explained": false
+    },
+    {
+      "id": "cnc_h107",
+      "name": "《陈情表》的孝情与忠孝两全之辩",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第3单元 生命之思",
+      "explained": false
+    },
+    {
+      "id": "cnc_h108",
+      "name": "《项脊轩志》的琐事与物是人非",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第3单元 生命之思",
+      "explained": false
+    },
+    {
+      "id": "cnc_h109",
+      "name": "《兰亭集序》的乐与痛、生死之叹",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第3单元 生命之思",
+      "explained": false
+    },
+    {
+      "id": "cnc_h110",
+      "name": "《归去来兮辞》的归隐抉择与田园之趣",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第3单元 生命之思",
+      "explained": false
+    },
+    {
+      "id": "cnc_h111",
+      "name": "《种树郭橐驼传》的寓言与治民之道",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第3单元 生命之思",
+      "explained": false
+    },
+    {
+      "id": "cnc_h112",
+      "name": "《石钟山记》的实地考察与质疑精神",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第3单元 生命之思",
+      "explained": false
+    },
+    {
+      "id": "cnc_h113",
+      "name": "达尔文证据链与科学假说",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第4单元 科学之旅",
+      "explained": false
+    },
+    {
+      "id": "cnc_h114",
+      "name": "宇宙尺度解说与由远及近的顺序",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第4单元 科学之旅",
+      "explained": false
+    },
+    {
+      "id": "cnc_h115",
+      "name": "浑盖之争中的科学方法与实证精神",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 第4单元 科学之旅",
+      "explained": false
+    },
+    {
+      "id": "cnc_h116",
+      "name": "选必下册古诗词诵读的拟古与感怀",
+      "subject": "chinese",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修下册 古诗词诵读",
+      "explained": false
+    },
+    {
+      "id": "cnd_h025",
+      "name": "公有制主体地位与多种所有制共同发展",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第1单元 生产资料所有制与经济体制",
+      "explained": false
+    },
+    {
+      "id": "cnd_h026",
+      "name": "毫不动摇巩固和发展公有制经济、鼓励支持引导非公有制经济",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第1单元 生产资料所有制与经济体制",
+      "explained": false
+    },
+    {
+      "id": "cnd_h027",
+      "name": "价格、供求、竞争机制与市场调节的边界",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第1单元 生产资料所有制与经济体制",
+      "explained": false
+    },
+    {
+      "id": "cnd_h028",
+      "name": "宏观调控目标与政府经济职能",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第1单元 生产资料所有制与经济体制",
+      "explained": false
+    },
+    {
+      "id": "cnd_h029",
+      "name": "全国统一大市场与营商环境建设",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第1单元 生产资料所有制与经济体制",
+      "explained": false
+    },
+    {
+      "id": "cnd_h030",
+      "name": "创新、协调、绿色、开放、共享发展的内在联系",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第2单元 经济发展与社会进步",
+      "explained": false
+    },
+    {
+      "id": "cnd_h031",
+      "name": "实体经济、科技创新与高质量发展",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第2单元 经济发展与社会进步",
+      "explained": false
+    },
+    {
+      "id": "cnd_h032",
+      "name": "按劳分配为主体、多种分配方式并存",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第2单元 经济发展与社会进步",
+      "explained": false
+    },
+    {
+      "id": "cnd_h033",
+      "name": "社会保险、社会救助、社会福利等保障层次",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第2单元 经济发展与社会进步",
+      "explained": false
+    },
+    {
+      "id": "cnd_h034",
+      "name": "企业社会责任与共同富裕",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修2《经济与社会》 第2单元 经济发展与社会进步",
+      "explained": false
+    },
+    {
+      "id": "cnd_h035",
+      "name": "哲学的起源与对生活追问的回应",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h036",
+      "name": "思维与存在的关系问题",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h037",
+      "name": "马克思主义哲学的实践观点与理论品质",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h038",
+      "name": "物质的定义与世界的统一性在于物质性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h039",
+      "name": "运动、规律与主观能动性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h040",
+      "name": "联系的普遍性、客观性与多样性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h041",
+      "name": "发展的实质与量变质变、前进性曲折性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h042",
+      "name": "矛盾的对立统一与普遍特殊关系",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h043",
+      "name": "辩证法与形而上学的分歧",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第1单元 探索世界与把握规律",
+      "explained": false
+    },
+    {
+      "id": "cnd_h044",
+      "name": "实践是认识的来源、动力、目的和检验标准",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h045",
+      "name": "真理的客观性、条件性与具体性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h046",
+      "name": "社会存在与社会意识的辩证关系",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h047",
+      "name": "生产力与生产关系、经济基础与上层建筑的矛盾运动",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h048",
+      "name": "人民群众是历史的创造者与群众路线",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h049",
+      "name": "人生价值评价与价值观导向",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h050",
+      "name": "自觉遵循规律、站在最广大人民立场",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h051",
+      "name": "在劳动和奉献中、在个人与社会统一中创造价值",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h052",
+      "name": "以唯物史观看待历史人物与事件",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第2单元 认识社会与价值选择",
+      "explained": false
+    },
+    {
+      "id": "cnd_h053",
+      "name": "文化的内涵与引领、教育、服务功能",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h054",
+      "name": "中华优秀传统文化的主要内容与当代价值",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h055",
+      "name": "中华民族精神的基本内涵与时代弘扬",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h056",
+      "name": "文化多样性及民族文化的独特价值",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h057",
+      "name": "交流互鉴推动文化发展",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h058",
+      "name": "面向世界、博采众长与立足国情",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h059",
+      "name": "中国特色社会主义文化的发展道路",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h060",
+      "name": "坚定理想信念、人民至上与融通中外",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h061",
+      "name": "建设社会主义文化强国与提升文化软实力",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h062",
+      "name": "指导思想一元与文化多样性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 11,
+      "chapter": "高二 必修4《哲学与文化》 第3单元 文化传承与文化创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_h063",
+      "name": "民事法律关系与民法基本原则",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h064",
+      "name": "生命权、身体权、健康权与人格尊严",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h065",
+      "name": "所有权、用益物权与担保物权",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h066",
+      "name": "著作权、专利权与商标权",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h067",
+      "name": "要约、承诺与合同成立生效",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h068",
+      "name": "合同履行、违约责任与免责情形",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h069",
+      "name": "侵权责任的构成与举证责任",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h070",
+      "name": "相邻关系、公共利益与权利不得滥用",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h071",
+      "name": "产权保护与要素市场化配置",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第1单元 民事权利与义务",
+      "explained": false
+    },
+    {
+      "id": "cnd_h072",
+      "name": "家庭成员间的扶养、抚养与赡养义务",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第2单元 家庭与婚姻",
+      "explained": false
+    },
+    {
+      "id": "cnd_h073",
+      "name": "法定继承、遗嘱继承与遗赠",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第2单元 家庭与婚姻",
+      "explained": false
+    },
+    {
+      "id": "cnd_h074",
+      "name": "结婚条件、登记程序与无效婚姻",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第2单元 家庭与婚姻",
+      "explained": false
+    },
+    {
+      "id": "cnd_h075",
+      "name": "夫妻共同财产与个人财产、离婚冷静期",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第2单元 家庭与婚姻",
+      "explained": false
+    },
+    {
+      "id": "cnd_h076",
+      "name": "家风建设与法律援助",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第2单元 家庭与婚姻",
+      "explained": false
+    },
+    {
+      "id": "cnd_h077",
+      "name": "劳动合同与劳动者权利",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第3单元 就业与创业",
+      "explained": false
+    },
+    {
+      "id": "cnd_h078",
+      "name": "劳动争议解决与安全生产",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第3单元 就业与创业",
+      "explained": false
+    },
+    {
+      "id": "cnd_h079",
+      "name": "市场主体登记与反不正当竞争",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第3单元 就业与创业",
+      "explained": false
+    },
+    {
+      "id": "cnd_h080",
+      "name": "消费者权益保护与依法纳税",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第3单元 就业与创业",
+      "explained": false
+    },
+    {
+      "id": "cnd_h081",
+      "name": "创业合规清单与风险防范",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第3单元 就业与创业",
+      "explained": false
+    },
+    {
+      "id": "cnd_h082",
+      "name": "人民调解、行业调解与商事仲裁",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第4单元 社会争议解决",
+      "explained": false
+    },
+    {
+      "id": "cnd_h083",
+      "name": "民事诉讼、行政诉讼与刑事诉讼",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第4单元 社会争议解决",
+      "explained": false
+    },
+    {
+      "id": "cnd_h084",
+      "name": "委托辩护与代理、上诉与法律援助",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第4单元 社会争议解决",
+      "explained": false
+    },
+    {
+      "id": "cnd_h085",
+      "name": "管辖、起诉应诉与两审终审",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第4单元 社会争议解决",
+      "explained": false
+    },
+    {
+      "id": "cnd_h086",
+      "name": "证据种类、举证责任与证据链",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第4单元 社会争议解决",
+      "explained": false
+    },
+    {
+      "id": "cnd_h087",
+      "name": "以事实为根据、以法律为准绳",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《法律与生活》 第4单元 社会争议解决",
+      "explained": false
+    },
+    {
+      "id": "cnd_h088",
+      "name": "思维的间接性、概括性与能动性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第1单元 树立科学思维观念",
+      "explained": false
+    },
+    {
+      "id": "cnd_h089",
+      "name": "抽象思维、形象思维与发散聚合等分类",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第1单元 树立科学思维观念",
+      "explained": false
+    },
+    {
+      "id": "cnd_h090",
+      "name": "逻辑规律、逻辑学与逻辑思维的区分",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第1单元 树立科学思维观念",
+      "explained": false
+    },
+    {
+      "id": "cnd_h091",
+      "name": "同一律、矛盾律与排中律",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第1单元 树立科学思维观念",
+      "explained": false
+    },
+    {
+      "id": "cnd_h092",
+      "name": "科学思维的可检验性与结果预见性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第1单元 树立科学思维观念",
+      "explained": false
+    },
+    {
+      "id": "cnd_h093",
+      "name": "科学思维对认识与社会生活的价值",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第1单元 树立科学思维观念",
+      "explained": false
+    },
+    {
+      "id": "cnd_h094",
+      "name": "思维品质与日常论证审视",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第1单元 树立科学思维观念",
+      "explained": false
+    },
+    {
+      "id": "cnd_h095",
+      "name": "概念的内涵与外延及概念间关系",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h096",
+      "name": "定义、划分与限制概括",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h097",
+      "name": "判断的特征与类型划分",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h098",
+      "name": "性质判断与关系判断",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h099",
+      "name": "联言、选言、假言与否定判断",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h100",
+      "name": "推理结构与演绎推理的有效性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h101",
+      "name": "换质推理、换位推理与三段论",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h102",
+      "name": "假言推理与选言推理的规则",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h103",
+      "name": "完全归纳与不完全归纳、求因果五法",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h104",
+      "name": "类比的根据与提高可靠性的条件",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h105",
+      "name": "常见论证谬误的诊断与修正",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第2单元 遵循逻辑思维规则",
+      "explained": false
+    },
+    {
+      "id": "cnd_h106",
+      "name": "整体性、动态性与对立统一",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第3单元 运用辩证思维方法",
+      "explained": false
+    },
+    {
+      "id": "cnd_h107",
+      "name": "分析为综合奠基、综合指导分析",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第3单元 运用辩证思维方法",
+      "explained": false
+    },
+    {
+      "id": "cnd_h108",
+      "name": "量变积累与质变飞跃",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第3单元 运用辩证思维方法",
+      "explained": false
+    },
+    {
+      "id": "cnd_h109",
+      "name": "适度、得中与「过犹不及」",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第3单元 运用辩证思维方法",
+      "explained": false
+    },
+    {
+      "id": "cnd_h110",
+      "name": "辩证否定观与扬弃",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第3单元 运用辩证思维方法",
+      "explained": false
+    },
+    {
+      "id": "cnd_h111",
+      "name": "从感性具体到抽象规定、再到思维具体",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第3单元 运用辩证思维方法",
+      "explained": false
+    },
+    {
+      "id": "cnd_h112",
+      "name": "辩证思维在真实议题中的运用",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第3单元 运用辩证思维方法",
+      "explained": false
+    },
+    {
+      "id": "cnd_h113",
+      "name": "创新思维的多向性、跨越性与独特性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第4单元 提高创新思维能力",
+      "explained": false
+    },
+    {
+      "id": "cnd_h114",
+      "name": "迁移与想象、联结与畅想",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第4单元 提高创新思维能力",
+      "explained": false
+    },
+    {
+      "id": "cnd_h115",
+      "name": "发散与聚合的交替使用",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第4单元 提高创新思维能力",
+      "explained": false
+    },
+    {
+      "id": "cnd_h116",
+      "name": "反向思考与利弊反转化",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第4单元 提高创新思维能力",
+      "explained": false
+    },
+    {
+      "id": "cnd_h117",
+      "name": "前瞻性、探索性与预测性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第4单元 提高创新思维能力",
+      "explained": false
+    },
+    {
+      "id": "cnd_h118",
+      "name": "矛盾分析、推理与想象在预判中的配合",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第4单元 提高创新思维能力",
+      "explained": false
+    },
+    {
+      "id": "cnd_h119",
+      "name": "以实践检验创新设想",
+      "subject": "morality",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《逻辑与思维》 第4单元 提高创新思维能力",
+      "explained": false
+    },
+    {
+      "id": "cnb_h025",
+      "name": "种群密度与出生率、死亡率等数量特征",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第1章 种群及其动态",
+      "explained": false
+    },
+    {
+      "id": "cnb_h026",
+      "name": "J形增长、S形增长与K值",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第1章 种群及其动态",
+      "explained": false
+    },
+    {
+      "id": "cnb_h027",
+      "name": "非生物因素、生物因素与种群波动",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第1章 种群及其动态",
+      "explained": false
+    },
+    {
+      "id": "cnb_h028",
+      "name": "物种组成、种间关系与群落空间结构",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第2章 群落及其演替",
+      "explained": false
+    },
+    {
+      "id": "cnb_h029",
+      "name": "荒漠、草原、森林等陆地群落与水生群落",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第2章 群落及其演替",
+      "explained": false
+    },
+    {
+      "id": "cnb_h030",
+      "name": "初生演替、次生演替与人类活动影响",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第2章 群落及其演替",
+      "explained": false
+    },
+    {
+      "id": "cnb_h031",
+      "name": "生态系统的组成成分与营养结构",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第3章 生态系统及其稳定性",
+      "explained": false
+    },
+    {
+      "id": "cnb_h032",
+      "name": "能量单向流动与逐级递减",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第3章 生态系统及其稳定性",
+      "explained": false
+    },
+    {
+      "id": "cnb_h033",
+      "name": "碳循环、氮循环与生物富集",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第3章 生态系统及其稳定性",
+      "explained": false
+    },
+    {
+      "id": "cnb_h034",
+      "name": "物理、化学与行为信息及其作用",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第3章 生态系统及其稳定性",
+      "explained": false
+    },
+    {
+      "id": "cnb_h035",
+      "name": "抵抗力稳定性、恢复力稳定性与自我调节",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修2《生物与环境》 第3章 生态系统及其稳定性",
+      "explained": false
+    },
+    {
+      "id": "cnb_h036",
+      "name": "果酒、果醋、泡菜制作中的微生物",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第1章 发酵工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h037",
+      "name": "培养基、无菌操作与微生物计数",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第1章 发酵工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h038",
+      "name": "发酵罐条件控制与产品分离提纯",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第1章 发酵工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h039",
+      "name": "植物组织培养、体细胞杂交与微型繁殖",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第2章 细胞工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h040",
+      "name": "动物细胞培养、融合与单克隆抗体",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第2章 细胞工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h041",
+      "name": "体外受精、胚胎移植与胚胎分割",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第2章 细胞工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h042",
+      "name": "限制性内切核酸酶、DNA连接酶与载体",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第3章 基因工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h043",
+      "name": "目的基因获取、表达载体构建与检测鉴定",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第3章 基因工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h044",
+      "name": "转基因作物、基因治疗与生物制药",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第3章 基因工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h045",
+      "name": "从预期蛋白功能到基因改造",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第3章 基因工程",
+      "explained": false
+    },
+    {
+      "id": "cnb_h046",
+      "name": "转基因安全评价与标识管理",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第4章 生物技术的安全性与伦理问题",
+      "explained": false
+    },
+    {
+      "id": "cnb_h047",
+      "name": "治疗性克隆与生殖性克隆的伦理边界",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第4章 生物技术的安全性与伦理问题",
+      "explained": false
+    },
+    {
+      "id": "cnb_h048",
+      "name": "生物武器公约与生物安全防线",
+      "subject": "biology",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《生物技术与工程》 第4章 生物技术的安全性与伦理问题",
+      "explained": false
+    },
+    {
+      "id": "cnk_h025",
+      "name": "硫、二氧化硫与硫酸的转化",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第5章 化工生产中的重要非金属元素",
+      "explained": false
+    },
+    {
+      "id": "cnk_h026",
+      "name": "氨、硝酸与氮氧化物",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第5章 化工生产中的重要非金属元素",
+      "explained": false
+    },
+    {
+      "id": "cnk_h027",
+      "name": "硅酸盐材料与新型无机非金属材料",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第5章 化工生产中的重要非金属元素",
+      "explained": false
+    },
+    {
+      "id": "cnk_h028",
+      "name": "吸热放热反应与化学电池基础",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第6章 化学反应与能量",
+      "explained": false
+    },
+    {
+      "id": "cnk_h029",
+      "name": "反应速率影响因素与化学平衡初步",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第6章 化学反应与能量",
+      "explained": false
+    },
+    {
+      "id": "cnk_h030",
+      "name": "甲烷结构与烷烃取代反应",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第7章 有机化合物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h031",
+      "name": "乙烯加成聚合与常见合成高分子",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第7章 有机化合物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h032",
+      "name": "乙醇、乙酸的性质与酯化反应",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第7章 有机化合物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h033",
+      "name": "糖类、油脂、蛋白质的组成与检验",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第7章 有机化合物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h034",
+      "name": "金属冶炼、海水资源与煤石油天然气利用",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第8章 化学与可持续发展",
+      "explained": false
+    },
+    {
+      "id": "cnk_h035",
+      "name": "化肥农药、食品添加剂与用药安全",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第8章 化学与可持续发展",
+      "explained": false
+    },
+    {
+      "id": "cnk_h036",
+      "name": "污染治理与原子经济性",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 10,
+      "chapter": "高一下册 必修第二册 第8章 化学与可持续发展",
+      "explained": false
+    },
+    {
+      "id": "cnk_h037",
+      "name": "碳骨架、官能团与同分异构体",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第1章 有机化合物的结构特点与研究方法",
+      "explained": false
+    },
+    {
+      "id": "cnk_h038",
+      "name": "分离提纯、元素分析与谱图鉴定",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第1章 有机化合物的结构特点与研究方法",
+      "explained": false
+    },
+    {
+      "id": "cnk_h039",
+      "name": "烷烃系统命名与构象、取代规律",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第2章 烃",
+      "explained": false
+    },
+    {
+      "id": "cnk_h040",
+      "name": "烯烃炔烃的加成、氧化与加聚",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第2章 烃",
+      "explained": false
+    },
+    {
+      "id": "cnk_h041",
+      "name": "苯的结构、取代定位与苯的同系物",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第2章 烃",
+      "explained": false
+    },
+    {
+      "id": "cnk_h042",
+      "name": "卤代烃的水解与消去反应",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第3章 烃的衍生物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h043",
+      "name": "醇的氧化消去与苯酚的弱酸性",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第3章 烃的衍生物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h044",
+      "name": "醛基的氧化、还原与银镜反应",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第3章 烃的衍生物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h045",
+      "name": "羧酸酸性、酯与酰胺的水解",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第3章 烃的衍生物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h046",
+      "name": "官能团引入、转换与合成路线设计",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第3章 烃的衍生物",
+      "explained": false
+    },
+    {
+      "id": "cnk_h047",
+      "name": "单糖、二糖与多糖的结构和水解",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第4章 生物大分子",
+      "explained": false
+    },
+    {
+      "id": "cnk_h048",
+      "name": "氨基酸两性、成肽与蛋白质结构层次",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第4章 生物大分子",
+      "explained": false
+    },
+    {
+      "id": "cnk_h049",
+      "name": "核酸组成与碱基互补配对",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第4章 生物大分子",
+      "explained": false
+    },
+    {
+      "id": "cnk_h050",
+      "name": "加聚反应与缩聚反应的链节推导",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第5章 合成高分子",
+      "explained": false
+    },
+    {
+      "id": "cnk_h051",
+      "name": "通用高分子、功能高分子与可降解材料",
+      "subject": "chemistry",
+      "stage": "",
+      "grade": 12,
+      "chapter": "高二 选择性必修3《有机化学基础》 第5章 合成高分子",
+      "explained": false
+    },
+    {
+      "id": "cnd_r001",
+      "name": "第1讲 我爱你中国",
+      "subject": "morality",
+      "stage": "",
+      "grade": 3,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学低年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r002",
+      "name": "第2讲 一心跟着共产党",
+      "subject": "morality",
+      "stage": "",
+      "grade": 3,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学低年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r003",
+      "name": "第3讲 走进新时代",
+      "subject": "morality",
+      "stage": "",
+      "grade": 3,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学低年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r004",
+      "name": "第4讲 我们的中国梦",
+      "subject": "morality",
+      "stage": "",
+      "grade": 3,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学低年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r005",
+      "name": "第5讲 我们是共产主义接班人",
+      "subject": "morality",
+      "stage": "",
+      "grade": 3,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学低年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r006",
+      "name": "第6讲 做新时代的好少年",
+      "subject": "morality",
+      "stage": "",
+      "grade": 3,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学低年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r007",
+      "name": "第1讲 伟大事业都始于梦想",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r008",
+      "name": "第2讲 办好中国的事情关键在党",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r009",
+      "name": "第3讲 把人民放在心中最高位置",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r010",
+      "name": "第4讲 唯改革才有出路",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r011",
+      "name": "第5讲 块头大不等于强",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r012",
+      "name": "第6讲 国家一切权力属于人民",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r013",
+      "name": "第7讲 法律是治国之重器",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r014",
+      "name": "第8讲 人无精神则不立 国无精神则不强",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r015",
+      "name": "第9讲 「蛋糕」做大了同时要分好",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r016",
+      "name": "第10讲 绿水青山就是金山银山",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r017",
+      "name": "第11讲 国家安全是头等大事",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r018",
+      "name": "第12讲 强国必须强军",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r019",
+      "name": "第13讲 统一是历史大势",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r020",
+      "name": "第14讲 人类是一个休戚与共的命运共同体",
+      "subject": "morality",
+      "stage": "",
+      "grade": 5,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·小学高年级",
+      "explained": false
+    },
+    {
+      "id": "cnd_r021",
+      "name": "第1讲 中华民族伟大复兴的中国梦",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·初中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r022",
+      "name": "第2讲 中国特色社会主义进入新时代",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·初中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r023",
+      "name": "第3讲 「五位一体」和「四个全面」",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·初中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r024",
+      "name": "第4讲 将全面深化改革进行到底",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·初中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r025",
+      "name": "第5讲 法治兴则国家兴",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·初中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r026",
+      "name": "第6讲 筑牢坚不可摧的钢铁长城",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·初中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r027",
+      "name": "第7讲 携手构建人类命运共同体",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·初中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r028",
+      "name": "第8讲 中国共产党是民族复兴的引路人",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·初中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r029",
+      "name": "第1讲 指导思想：习近平新时代中国特色社会主义思想",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r030",
+      "name": "第2讲 目标任务：实现社会主义现代化和中华民族伟大复兴",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r031",
+      "name": "第3讲 领导力量：坚持和加强党的全面领导",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r032",
+      "name": "第4讲 根本立场：坚持以人民为中心",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r033",
+      "name": "第5讲 总体布局：统筹推进「五位一体」",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r034",
+      "name": "第6讲 战略布局：协调推进「四个全面」",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r035",
+      "name": "第7讲 安邦定国：民族复兴的坚强保障",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
+      "explained": false
+    },
+    {
+      "id": "cnd_r036",
+      "name": "第8讲 和平发展：新时代中国特色大国外交",
+      "subject": "morality",
+      "stage": "",
+      "grade": 10,
+      "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
       "explained": false
     }
   ],
