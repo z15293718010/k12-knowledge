@@ -2,17 +2,20 @@
 
 本站点为纯静态站点，无后端、无数据库、无现金成本。所有讲解内容由 `content/<topicId>.md` 编译为 `data/explanations.json` 后随站点一起发布；人文地理地图锚点由 `content/atlas.json` 编译为 `data/atlas.json` 后随站点一起发布；历史年表由 `content/chronology.json` 编译为 `data/chronology.json` 后随站点一起发布；人文专题卡片由 `content/humanities.json` 编译为 `data/humanities.json` 后随站点一起发布；章节自测题由 `content/quizzes.json` 编译为 `data/quizzes.json` 后随站点一起发布；独立题库由 `content/questions.json` 编译为 `data/bank.json` 后随站点一起发布。
 
-## 0. 公开版（仅正典与已校对内容）一键生成
+## 0. 公开版（正典 + 逐条核验签名内容）一键生成
 
-当前全部讲解、题库、自测、地图锚点、年表、人文专题、小语种词库与闯关路径均为 `ai_draft`，按站点门禁不应公开。用下面命令可在**不覆盖本地预览数据**的前提下生成一份纯正典公开副本：
+公开版采用「**正典指纹保护 + 校对签名台账放行**」双保险：本地预览源（`data/*.json`）仍如实保留 `aiGenerated: true` 与 `ai_draft` 草稿标识，`content/approval-record.json` 登记逐条规则核验与人工复核的校对人及源文件 SHA-256；`build_public.py` 仅在源指纹与台账一致时放行对应模块，并在公开快照中标注 `reviewStatus: proofread` 与校对人。
+
+已签名开放模块：**人文地图（355 锚点）、历史年表（80 条）、人文专题（50 张）、章节自测（12 章 42 题）、独立题库（122 题 + 122 变式）、小语种（13 语种 780 词）、AI 小助手题库/语言练习与闯关路径**。仍未公开：七段式讲解正文、知识依赖图与「AI 辅助合集」（公开版保持 `total = 0`）。
 
 ```bash
-python3 scripts/build_public.py --check   # 校验人教版正典指纹（4000 条）
-python3 scripts/build_public.py           # 生成 public/ 目录
-node scripts/test_public.js               # 校验公开副本草稿条目为 0、页面脚本空数据无异常
+python3 scripts/approve_modules.py         # 逐条核验并刷新校对签名台账（修改过开放模块后必跑）
+python3 scripts/build_public.py --check    # 校验正典指纹与台账口径（4385 条）
+python3 scripts/build_public.py            # 生成 public/ 目录
+node scripts/test_public.js                # 校验开放模块完整、ai_draft 条目 0、0 死链
 ```
 
-`public/` 仅含受 SHA-256 指纹保护的人教版正典目录、页面框架、样式脚本、温馨提示语（`data/warm-tips.json`）与 CC 署名照片；所有 `ai_draft` 数据为空骨架，页面顶部带公开版口径说明横幅。将该目录（或打包后的 `pep-k12-public.zip`）上传到 GitHub Pages / Cloudflare Pages / EdgeOne Pages 即可获得免费二级域名。待人工逐条校对并签署校对人后，再按第 1 节默认编译命令开放对应模块。
+将该目录上传到 GitHub Pages / Cloudflare Pages / EdgeOne Pages 即可获得免费二级域名。讲解正文完成人工逐条审定后，按同一台账机制追加签名即可开放。
 
 **一键同步到 GitHub Pages**（仓库已建好并开启 Pages 后，以后更新只需一条命令，网址不变）：
 
@@ -57,7 +60,7 @@ python3 scripts/refresh_meta.py                 # 刷新全知识库年度元数
 - 合规词黑名单覆盖 frontmatter 与全部正文；`curriculumBasis` 因需引用「课程标准」而豁免「课程」一词。
 - 可用 `--input <目录或路径>` / `--output <路径>` 覆盖默认路径。
 - 地图锚点编译门禁见第 5 节；讲解、地图、历史年表、人文专题、章节自测与独立题库六个脚本均须在发布前以默认参数（不带 `--include-draft`）各跑一次；`build_languages.py` 须在 `build_assistant.py` 之前运行，生成 13 语种（含英语生活口语）词库、双向词义练习与易混辨析卡；`build_assistant.py` 须在上述脚本之后运行，按已编译数据汇总小助手索引并校验 topicId 闭环与草稿状态一致性；`build_path.py` 须在 `build_bank.py`、`build_quizzes.py`、`build_languages.py` 与 `build_assistant.py` 之后运行，重组闯关路径与六类互动题，并须在 `build_ai_collection.py` 之前运行以纳入合集；`build_assistant.py` 须在 `build_languages.py` 之后运行，以纳入 13 语种（含英语生活口语）双向词义练习与易混辨析卡。
-- **小语种模块合规边界**：仅参考 LingoHut 的功能形态（多语种、主题短课、词表、闪卡、配对、朗读与小测），未复制其词库、音频、文案、图像或品牌标识；词库与工具卡为本库原创整理，逐条标注 `ai_draft`，独立于人教版 K12 教材正典并归入 AI 辅助合集。朗读调用浏览器内置 `speechSynthesis`，无外链音频、不做语音评分。公开部署前须人工校对词条与读音，不得虚标校对状态。
+- **小语种模块合规边界**：仅参考 LingoHut 的功能形态（多语种、主题短课、词表、闪卡、配对、朗读与小测），未复制其词库、音频、文案、图像或品牌标识；词库与工具卡为本库原创整理，本地源逐条标注 `ai_draft` 并归入 AI 辅助合集，独立于人教版 K12 教材正典；公开版依据 `content/approval-record.json` 逐条核验并署名开放。朗读调用浏览器内置 `speechSynthesis`，无外链音频、不做语音评分，不得虚标校对状态。
 - **教材正典不可由 AI 改写**：`data/pep-catalog.json` 仅收录人教版（含统编人教版、人教鄂教版）目录框架字段，由 `data/pep-catalog.sha256` 指纹保护；`verify_pep_catalog.py` 校验指纹与 `topics.json` 正典字段逐字一致，偏离即 P0 失败。人工修订须先修改 `topics.json` 与正典口径，再执行 `python3 scripts/verify_pep_catalog.py --sign "人工修订说明"` 重新签名，并在 `data/pep-catalog-signatures.json` 留痕。所有 AI 辅助脚本只读正典，AI 辅助内容统一由 `build_ai_collection.py` 编译进 `data/ai-collection.json`。
 - 历史年表门禁覆盖 17 个必填字段、id 全局唯一、type/region 枚举、整数年份与起止先后、topicId 归属（cnh_）、summary 1–60 字、合规词黑名单（source/curriculumBasis 中「课程标准」豁免）、`aiGenerated: true` 与校对状态；`ai_draft` 默认不进公开 `data/chronology.json`。
 - 人文专题门禁覆盖 13 个必填字段（含 `source`/`curriculumBasis`）、id 全局唯一、dim/region 枚举（region 含「中亚」与「全球」）、topicId 归属（cng_ 且存在于 topics.json）、facts 2–3 条非空字符串、summary 1–60 字、合规词黑名单（title/facts/summary 扫描，source/curriculumBasis 中「课程标准」豁免）、`aiGenerated: true` 与校对状态；`ai_draft` 默认不进公开 `data/humanities.json`，`--include-draft` 仅本地预览并如实保留 `ai_draft`。
@@ -200,4 +203,4 @@ python3 scripts/build_atlas.py --include-draft  # 仅本地预览：收录草稿
 10. **图片与地图合规**：风景照片须本地化并按 CC 许可署名，不外链图床；地图底图与国界领土表现只来自持证合规服务。
 11. **教材版本与版权口径**：全站知识点统一按国家教育部课程标准与人教版教材口径（语文、道德与法治、历史为统编人教版，小学科学为人教鄂教版），只对齐公开教材单元与课题名称，不得混入其他版本目录，AI 不得改写正典目录字段；讲解、导图、例题与题目须为本库原创，不复制教材原文、插图、配套习题或电子课本内容，不宣称获得教材版权授权。
 12. **AI 辅助合集隔离**：全部 AI 辅助收集与生成内容须集中归档至「AI 辅助合集」（`data/ai-collection.json`），逐条标注 `aiGenerated: true`、`ai_draft` 与「非教材原文」；教材正典与 AI 辅助内容不得混写，未校对草稿严禁公开部署。
-12. **AI 小助手须如实标识为离线规则引擎**：不得宣称接入大模型或智能自适应推题；只能从本库原创讲解、例题与题库中按知识点和前置依赖组卷，不抓取外部题目、不调用外部模型接口；作答与弱点清单仅存本页内存，不写 localStorage / Cookie，不计时、不记分、不排名、不生成个人画像，并保留「本库原创 · 草稿待人工校对」标识。
+12. **AI 小助手须如实标识为离线规则引擎**：不得宣称接入大模型或智能自适应推题；只能从本库原创讲解、例题与题库中按知识点和前置依赖组卷，不抓取外部题目、不调用外部模型接口；作答与弱点清单仅存本页内存，不写 localStorage / Cookie，不计时、不记分、不排名、不生成个人画像，并如实标注本库原创与当前校对状态。
