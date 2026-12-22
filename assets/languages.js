@@ -634,7 +634,7 @@
     ]));
   }
   function renderAssistantTool(box) {
-    box.appendChild(el('p', { class: 'lng-hint', text: '小语种词条已编译进站内 AI 小助手的离线练习池，与 K12 十科共享「按难点出题 / 阶梯提示 / 专攻弱点」流程，但完全独立于人教版教材正典。' }));
+    box.appendChild(el('p', { class: 'lng-hint', text: '小语种词条已编译进站内 AI 小助手的离线练习池，与 K12 正典共享「按难点出题 / 阶梯提示 / 专攻弱点」流程，但完全独立于人教版教材正典。' }));
     box.appendChild(el('div', { class: 'lng-card-grid' }, [
       el('div', { class: 'lng-info-card' }, [
         el('h3', { text: '已接入的练习与辨析卡' }),

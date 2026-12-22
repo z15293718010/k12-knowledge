@@ -4,13 +4,13 @@
   "source": "人教版教材正典目录 · 公开版仅收录已人工校对练习",
   "disclaimer": "离线智能助教：公开版暂无已校对练习；不调用外部大模型、不收集作答数据",
   "stats": {
-    "topics": 4000,
+    "topics": 4385,
     "explanations": 0,
     "pitfalls": 0,
     "breakthroughs": 0,
     "choices": 0,
     "practiceTotal": 0,
-    "subjects": 10,
+    "subjects": 13,
     "languageItems": 0,
     "languageConfusionCards": 0,
     "languages": 0
@@ -36014,6 +36014,3471 @@
       "stage": "",
       "grade": 10,
       "chapter": "习近平新时代中国特色社会主义思想学生读本·高中",
+      "explained": false
+    },
+    {
+      "id": "cna_p001",
+      "name": "我的名字",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第一单元 龙的传人",
+      "explained": false
+    },
+    {
+      "id": "cna_p002",
+      "name": "生肖大家庭",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第一单元 龙的传人",
+      "explained": false
+    },
+    {
+      "id": "cna_p003",
+      "name": "龙的故事",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第一单元 龙的传人",
+      "explained": false
+    },
+    {
+      "id": "cna_p004",
+      "name": "灵动的龙",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第一单元 龙的传人",
+      "explained": false
+    },
+    {
+      "id": "cna_p005",
+      "name": "中秋月儿圆",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第一单元 龙的传人",
+      "explained": false
+    },
+    {
+      "id": "cna_p006",
+      "name": "落叶去哪儿了",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第二单元 奉献最美",
+      "explained": false
+    },
+    {
+      "id": "cna_p007",
+      "name": "勤劳的蚕宝宝",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第二单元 奉献最美",
+      "explained": false
+    },
+    {
+      "id": "cna_p008",
+      "name": "寸草心",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第二单元 奉献最美",
+      "explained": false
+    },
+    {
+      "id": "cna_p009",
+      "name": "新龟兔赛跑",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第三单元 成长足迹",
+      "explained": false
+    },
+    {
+      "id": "cna_p010",
+      "name": "蜗牛的坚持",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第三单元 成长足迹",
+      "explained": false
+    },
+    {
+      "id": "cna_p011",
+      "name": "看我七十二变",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第三单元 成长足迹",
+      "explained": false
+    },
+    {
+      "id": "cna_p012",
+      "name": "红星闪闪",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第四单元 我的祖国",
+      "explained": false
+    },
+    {
+      "id": "cna_p013",
+      "name": "时光记忆",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第四单元 我的祖国",
+      "explained": false
+    },
+    {
+      "id": "cna_p014",
+      "name": "山河新貌",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第四单元 我的祖国",
+      "explained": false
+    },
+    {
+      "id": "cna_p015",
+      "name": "星辰大海",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级上册 第四单元 我的祖国",
+      "explained": false
+    },
+    {
+      "id": "cna_p016",
+      "name": "春天在哪里",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第一单元 大地母亲",
+      "explained": false
+    },
+    {
+      "id": "cna_p017",
+      "name": "春天的使者",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第一单元 大地母亲",
+      "explained": false
+    },
+    {
+      "id": "cna_p018",
+      "name": "大地的肌理",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第一单元 大地母亲",
+      "explained": false
+    },
+    {
+      "id": "cna_p019",
+      "name": "自然的馈赠",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第一单元 大地母亲",
+      "explained": false
+    },
+    {
+      "id": "cna_p020",
+      "name": "远古的信息",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第二单元 时空印迹",
+      "explained": false
+    },
+    {
+      "id": "cna_p021",
+      "name": "前人的巧思",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第二单元 时空印迹",
+      "explained": false
+    },
+    {
+      "id": "cna_p022",
+      "name": "文物修复师",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第二单元 时空印迹",
+      "explained": false
+    },
+    {
+      "id": "cna_p023",
+      "name": "丝路的故事",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第二单元 时空印迹",
+      "explained": false
+    },
+    {
+      "id": "cna_p024",
+      "name": "致敬平凡",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第三单元 身边的人",
+      "explained": false
+    },
+    {
+      "id": "cna_p025",
+      "name": "守护生命",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第三单元 身边的人",
+      "explained": false
+    },
+    {
+      "id": "cna_p026",
+      "name": "创造奇迹",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第三单元 身边的人",
+      "explained": false
+    },
+    {
+      "id": "cna_p027",
+      "name": "走进旧时光",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第四单元 家的故事",
+      "explained": false
+    },
+    {
+      "id": "cna_p028",
+      "name": "难忘的童年",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第四单元 家的故事",
+      "explained": false
+    },
+    {
+      "id": "cna_p029",
+      "name": "家乡变化大",
+      "subject": "art",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级下册 第四单元 家的故事",
+      "explained": false
+    },
+    {
+      "id": "cna_p030",
+      "name": "树叶的“血管”",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第一单元 身边的自然",
+      "explained": false
+    },
+    {
+      "id": "cna_p031",
+      "name": "拼摆的乐趣",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第一单元 身边的自然",
+      "explained": false
+    },
+    {
+      "id": "cna_p032",
+      "name": "与风做朋友",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第一单元 身边的自然",
+      "explained": false
+    },
+    {
+      "id": "cna_p033",
+      "name": "吹皱的水波",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第一单元 身边的自然",
+      "explained": false
+    },
+    {
+      "id": "cna_p034",
+      "name": "多样的窗",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第二单元 爱我家园",
+      "explained": false
+    },
+    {
+      "id": "cna_p035",
+      "name": "独特的建筑",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第二单元 爱我家园",
+      "explained": false
+    },
+    {
+      "id": "cna_p036",
+      "name": "校园小导游",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第二单元 爱我家园",
+      "explained": false
+    },
+    {
+      "id": "cna_p037",
+      "name": "回家路上",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第二单元 爱我家园",
+      "explained": false
+    },
+    {
+      "id": "cna_p038",
+      "name": "有序地缠绕",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第三单元 我是小工匠",
+      "explained": false
+    },
+    {
+      "id": "cna_p039",
+      "name": "声音的秘密",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第三单元 我是小工匠",
+      "explained": false
+    },
+    {
+      "id": "cna_p040",
+      "name": "玩具的巧思",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第三单元 我是小工匠",
+      "explained": false
+    },
+    {
+      "id": "cna_p041",
+      "name": "稳稳当当",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第三单元 我是小工匠",
+      "explained": false
+    },
+    {
+      "id": "cna_p042",
+      "name": "指尖撕撕乐",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第四单元 寻找年味儿",
+      "explained": false
+    },
+    {
+      "id": "cna_p043",
+      "name": "窗头春意浓",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第四单元 寻找年味儿",
+      "explained": false
+    },
+    {
+      "id": "cna_p044",
+      "name": "福叠绵绵意",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第四单元 寻找年味儿",
+      "explained": false
+    },
+    {
+      "id": "cna_p045",
+      "name": "福气满满",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级上册 第四单元 寻找年味儿",
+      "explained": false
+    },
+    {
+      "id": "cna_p046",
+      "name": "孩童时光",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第一单元 我们的游戏",
+      "explained": false
+    },
+    {
+      "id": "cna_p047",
+      "name": "玩转季节色",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第一单元 我们的游戏",
+      "explained": false
+    },
+    {
+      "id": "cna_p048",
+      "name": "指尖植物园",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第一单元 我们的游戏",
+      "explained": false
+    },
+    {
+      "id": "cna_p049",
+      "name": "纸偶奇遇记",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第一单元 我们的游戏",
+      "explained": false
+    },
+    {
+      "id": "cna_p050",
+      "name": "天然的形态",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第二单元 人类的朋友",
+      "explained": false
+    },
+    {
+      "id": "cna_p051",
+      "name": "丰富的肌理",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第二单元 人类的朋友",
+      "explained": false
+    },
+    {
+      "id": "cna_p052",
+      "name": "斑斓的色彩",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第二单元 人类的朋友",
+      "explained": false
+    },
+    {
+      "id": "cna_p053",
+      "name": "不息的生命",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第二单元 人类的朋友",
+      "explained": false
+    },
+    {
+      "id": "cna_p054",
+      "name": "我的小承诺",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第三单元 我们的约定",
+      "explained": false
+    },
+    {
+      "id": "cna_p055",
+      "name": "我们是朋友",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第三单元 我们的约定",
+      "explained": false
+    },
+    {
+      "id": "cna_p056",
+      "name": "大海的约定",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第三单元 我们的约定",
+      "explained": false
+    },
+    {
+      "id": "cna_p057",
+      "name": "我们在一起",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第三单元 我们的约定",
+      "explained": false
+    },
+    {
+      "id": "cna_p058",
+      "name": "观察小能手",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第四单元 长大以后",
+      "explained": false
+    },
+    {
+      "id": "cna_p059",
+      "name": "百变制作家",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第四单元 长大以后",
+      "explained": false
+    },
+    {
+      "id": "cna_p060",
+      "name": "设计小名师",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第四单元 长大以后",
+      "explained": false
+    },
+    {
+      "id": "cna_p061",
+      "name": "伙伴同成长",
+      "subject": "art",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级下册 第四单元 长大以后",
+      "explained": false
+    },
+    {
+      "id": "cna_p062",
+      "name": "童年艺趣",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第一单元 童年生活—美术作品欣赏",
+      "explained": false
+    },
+    {
+      "id": "cna_p063",
+      "name": "童真时光",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第一单元 童年生活—美术作品欣赏",
+      "explained": false
+    },
+    {
+      "id": "cna_p064",
+      "name": "定格纯真",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第一单元 童年生活—美术作品欣赏",
+      "explained": false
+    },
+    {
+      "id": "cna_p065",
+      "name": "表情变变变",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第二单元 我和家人—学画人物画",
+      "explained": false
+    },
+    {
+      "id": "cna_p066",
+      "name": "其乐融融",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第二单元 我和家人—学画人物画",
+      "explained": false
+    },
+    {
+      "id": "cna_p067",
+      "name": "幸福一家亲",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第二单元 我和家人—学画人物画",
+      "explained": false
+    },
+    {
+      "id": "cna_p068",
+      "name": "班级的姓氏",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第三单元 爱集体· 爱劳动—传承中华美德",
+      "explained": false
+    },
+    {
+      "id": "cna_p069",
+      "name": "我们爱劳动",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第三单元 爱集体· 爱劳动—传承中华美德",
+      "explained": false
+    },
+    {
+      "id": "cna_p070",
+      "name": "劳作之美",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第三单元 爱集体· 爱劳动—传承中华美德",
+      "explained": false
+    },
+    {
+      "id": "cna_p071",
+      "name": "我们的舞台",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第四单元 走进儿童剧—表演儿童剧",
+      "explained": false
+    },
+    {
+      "id": "cna_p072",
+      "name": "走进儿童剧",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级上册 第四单元 走进儿童剧—表演儿童剧",
+      "explained": false
+    },
+    {
+      "id": "cna_p073",
+      "name": "水火土的猜想",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第一单元 陶器世界——彩陶艺术欣赏",
+      "explained": false
+    },
+    {
+      "id": "cna_p074",
+      "name": "陶器上的纹样",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第一单元 陶器世界——彩陶艺术欣赏",
+      "explained": false
+    },
+    {
+      "id": "cna_p075",
+      "name": "母亲河的彩陶",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第一单元 陶器世界——彩陶艺术欣赏",
+      "explained": false
+    },
+    {
+      "id": "cna_p076",
+      "name": "永恒的记忆",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第二单元 继往开来——学习制陶工艺",
+      "explained": false
+    },
+    {
+      "id": "cna_p077",
+      "name": "红色的烙印",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第二单元 继往开来——学习制陶工艺",
+      "explained": false
+    },
+    {
+      "id": "cna_p078",
+      "name": "胜利的号角",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第二单元 继往开来——学习制陶工艺",
+      "explained": false
+    },
+    {
+      "id": "cna_p079",
+      "name": "皮影的生命力",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第三单元 童年趣事——表现人物动态",
+      "explained": false
+    },
+    {
+      "id": "cna_p080",
+      "name": "印痕里的时光",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第三单元 童年趣事——表现人物动态",
+      "explained": false
+    },
+    {
+      "id": "cna_p081",
+      "name": "我运动我快乐",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第三单元 童年趣事——表现人物动态",
+      "explained": false
+    },
+    {
+      "id": "cna_p082",
+      "name": "健康数据图像化",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第四单元 饮食健康——将数据可视化",
+      "explained": false
+    },
+    {
+      "id": "cna_p083",
+      "name": "食物成分形象化",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第四单元 饮食健康——将数据可视化",
+      "explained": false
+    },
+    {
+      "id": "cna_p084",
+      "name": "营养搭配可视化",
+      "subject": "art",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级下册 第四单元 饮食健康——将数据可视化",
+      "explained": false
+    },
+    {
+      "id": "cna_p085",
+      "name": "初识青铜器",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第一单元 中华瑰宝——古代青铜艺术",
+      "explained": false
+    },
+    {
+      "id": "cna_p086",
+      "name": "三星堆遐想",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第一单元 中华瑰宝——古代青铜艺术",
+      "explained": false
+    },
+    {
+      "id": "cna_p087",
+      "name": "青铜蕴巧思",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第一单元 中华瑰宝——古代青铜艺术",
+      "explained": false
+    },
+    {
+      "id": "cna_p088",
+      "name": "群鱼戏清波",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第二单元 动物伙伴——水墨动物画",
+      "explained": false
+    },
+    {
+      "id": "cna_p089",
+      "name": "处处闻啼鸟",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第二单元 动物伙伴——水墨动物画",
+      "explained": false
+    },
+    {
+      "id": "cna_p090",
+      "name": "小犬喜人归",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第二单元 动物伙伴——水墨动物画",
+      "explained": false
+    },
+    {
+      "id": "cna_p091",
+      "name": "创意自行车",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第三单元 时空旅行——交通工具设计",
+      "explained": false
+    },
+    {
+      "id": "cna_p092",
+      "name": "未来交通",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第三单元 时空旅行——交通工具设计",
+      "explained": false
+    },
+    {
+      "id": "cna_p093",
+      "name": "星际旅行",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第三单元 时空旅行——交通工具设计",
+      "explained": false
+    },
+    {
+      "id": "cna_p094",
+      "name": "旧物变新颜",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第四单元 物尽其用——废旧物变艺术",
+      "explained": false
+    },
+    {
+      "id": "cna_p095",
+      "name": "环保小精灵",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级上册 第四单元 物尽其用——废旧物变艺术",
+      "explained": false
+    },
+    {
+      "id": "cna_p096",
+      "name": "聚聚散散",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p097",
+      "name": "点的魅力",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p098",
+      "name": "“五谷”作画",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p099",
+      "name": "主题与背景",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p100",
+      "name": "色彩的明与暗",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p101",
+      "name": "色彩的渐变",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p102",
+      "name": "色彩的情感",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p103",
+      "name": "我画的动漫形象",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p104",
+      "name": "对称的美",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p105",
+      "name": "那一刻的我",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p106",
+      "name": "走进春天",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p107",
+      "name": "平凡的美",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p108",
+      "name": "吹塑纸版画",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p109",
+      "name": "藏书票",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p110",
+      "name": "设计文化衫",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p111",
+      "name": "千姿百态的帽子",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p112",
+      "name": "会游的玩具",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p113",
+      "name": "电脑美术──“笔刷”画画",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p114",
+      "name": "光的魅力",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p115",
+      "name": "珍爱国宝──秦始皇陵及兵马俑",
+      "subject": "art",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p116",
+      "name": "汉字的魅力",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第一单元 汉字传情——书法篆刻赏析",
+      "explained": false
+    },
+    {
+      "id": "cna_p117",
+      "name": "金石方寸间",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第一单元 汉字传情——书法篆刻赏析",
+      "explained": false
+    },
+    {
+      "id": "cna_p118",
+      "name": "云中锦书来",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第一单元 汉字传情——书法篆刻赏析",
+      "explained": false
+    },
+    {
+      "id": "cna_p119",
+      "name": "传情达意的汉字",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第二单元 书画同源——书画艺术初探",
+      "explained": false
+    },
+    {
+      "id": "cna_p120",
+      "name": "方寸之间有天地",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第二单元 书画同源——书画艺术初探",
+      "explained": false
+    },
+    {
+      "id": "cna_p121",
+      "name": "托物言志水墨画",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第二单元 书画同源——书画艺术初探",
+      "explained": false
+    },
+    {
+      "id": "cna_p122",
+      "name": "书籍印刷与设计",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第三单元 畅游书海——体验书籍设计",
+      "explained": false
+    },
+    {
+      "id": "cna_p123",
+      "name": "学习制作连环画",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第三单元 畅游书海——体验书籍设计",
+      "explained": false
+    },
+    {
+      "id": "cna_p124",
+      "name": "学习制作立体书",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第三单元 畅游书海——体验书籍设计",
+      "explained": false
+    },
+    {
+      "id": "cna_p125",
+      "name": "数字表情",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第四单元 数字时代——探索数字媒体艺术",
+      "explained": false
+    },
+    {
+      "id": "cna_p126",
+      "name": "数字美术",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级上册 第四单元 数字时代——探索数字媒体艺术",
+      "explained": false
+    },
+    {
+      "id": "cna_p127",
+      "name": "形的魅力",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p128",
+      "name": "形体的组合",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p129",
+      "name": "抽象的雕塑",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p130",
+      "name": "学构图",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p131",
+      "name": "静物写生",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p132",
+      "name": "喜怒哀乐",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p133",
+      "name": "夸张的脸",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p134",
+      "name": "神奇的肥皂粉",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p135",
+      "name": "写意蔬果",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p136",
+      "name": "写意动物",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p137",
+      "name": "学画松树",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p138",
+      "name": "十二生肖",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p139",
+      "name": "风筝的魅力",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p140",
+      "name": "微观世界",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p141",
+      "name": "会亮的玩具",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p142",
+      "name": "小布偶",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p143",
+      "name": "电脑美术——对称图形",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p144",
+      "name": "旅游节",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p145",
+      "name": "舞台上的布景",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p146",
+      "name": "珍爱国宝——古代的青铜艺术",
+      "subject": "art",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p147",
+      "name": "走进博物馆",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第一单元 艺术殿堂——博物馆之旅",
+      "explained": false
+    },
+    {
+      "id": "cna_p148",
+      "name": "偶然的发现",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第一单元 艺术殿堂——博物馆之旅",
+      "explained": false
+    },
+    {
+      "id": "cna_p149",
+      "name": "丝路开繁花",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第一单元 艺术殿堂——博物馆之旅",
+      "explained": false
+    },
+    {
+      "id": "cna_p150",
+      "name": "徽章设计",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第二单元 校园文化——美化与改造",
+      "explained": false
+    },
+    {
+      "id": "cna_p151",
+      "name": "形象设计",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第二单元 校园文化——美化与改造",
+      "explained": false
+    },
+    {
+      "id": "cna_p152",
+      "name": "环境改造",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第二单元 校园文化——美化与改造",
+      "explained": false
+    },
+    {
+      "id": "cna_p153",
+      "name": "理想的胜境",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第三单元 和而不同——山水画与风景画",
+      "explained": false
+    },
+    {
+      "id": "cna_p154",
+      "name": "独特的景色",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第三单元 和而不同——山水画与风景画",
+      "explained": false
+    },
+    {
+      "id": "cna_p155",
+      "name": "流动的色彩",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第三单元 和而不同——山水画与风景画",
+      "explained": false
+    },
+    {
+      "id": "cna_p156",
+      "name": "影片筹拍",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第四单元 记录生活——微电影摄制",
+      "explained": false
+    },
+    {
+      "id": "cna_p157",
+      "name": "拍摄剪辑",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级上册 第四单元 记录生活——微电影摄制",
+      "explained": false
+    },
+    {
+      "id": "cna_p158",
+      "name": "明暗与立体",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p159",
+      "name": "寻找美的踪迹",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p160",
+      "name": "记录色彩",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p161",
+      "name": "雕与刻的乐趣",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p162",
+      "name": "浮雕",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p163",
+      "name": "扇面画",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p164",
+      "name": "工笔花卉",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p165",
+      "name": "我设计的服装",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p166",
+      "name": "图文并茂",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p167",
+      "name": "宇宙之旅",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p168",
+      "name": "奥运精神",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p169",
+      "name": "二十年后的学校",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p170",
+      "name": "毕业啦",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p171",
+      "name": "电脑美术──电子报",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cna_p172",
+      "name": "我国古代建筑艺术",
+      "subject": "art",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级下册 分课编排",
+      "explained": false
+    },
+    {
+      "id": "cnt_p001",
+      "name": "我们爱运动",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p002",
+      "name": "游戏比赛守规则",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p003",
+      "name": "好好吃饭",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p004",
+      "name": "充足睡眠",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p005",
+      "name": "爱清洁，讲卫生",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p006",
+      "name": "坐立行我最美",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p007",
+      "name": "认识身体",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p008",
+      "name": "认识情绪",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p009",
+      "name": "安全运动和游戏",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p010",
+      "name": "生病了怎么办",
+      "subject": "pe",
+      "stage": "",
+      "grade": 1,
+      "chapter": "1年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p011",
+      "name": "了解中华传统体育",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p012",
+      "name": "初识奥运会",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p013",
+      "name": "天天运动",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p014",
+      "name": "足量喝水",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p015",
+      "name": "爱护眼睛",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p016",
+      "name": "男生和女生",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p017",
+      "name": "会沟通，能交流",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p018",
+      "name": "我会拨打“120”",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p019",
+      "name": "学会处理轻微外伤",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p020",
+      "name": "防溺水，知危险",
+      "subject": "pe",
+      "stage": "",
+      "grade": 2,
+      "chapter": "2年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p021",
+      "name": "认识中华武术",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p022",
+      "name": "体育比赛展风采",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p023",
+      "name": "选择新鲜卫生的食物",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p024",
+      "name": "含糖饮料要少喝",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p025",
+      "name": "保持良好睡眠",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p026",
+      "name": "预防近视很重要",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p027",
+      "name": "学会调节情绪",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p028",
+      "name": "学会与他人交往",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p029",
+      "name": "学会处理割伤、刺伤和烧烫伤",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p030",
+      "name": "中暑的预防与处理",
+      "subject": "pe",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p031",
+      "name": "奥林匹克圣火传友谊",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p032",
+      "name": "迎难而上我最棒",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p033",
+      "name": "团结协作力量大",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p034",
+      "name": "体育锻炼讲科学",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p035",
+      "name": "规律作息好习惯",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p036",
+      "name": "近视了怎么办",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p037",
+      "name": "远离烟草危害",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p038",
+      "name": "青春期变化早知道",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p039",
+      "name": "学会处理扭伤和挫伤",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p040",
+      "name": "冻伤的预防与处理",
+      "subject": "pe",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p041",
+      "name": "增强自信，勇于挑战",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p042",
+      "name": "中华传统养生健身方法",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p043",
+      "name": "制订计划，科学锻炼",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p044",
+      "name": "营养均衡，饮食多样",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p045",
+      "name": "关注健康，远离疾病",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p046",
+      "name": "视力不良的防控",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p047",
+      "name": "拒绝饮酒",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p048",
+      "name": "拥抱青春期",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p049",
+      "name": "调节情绪方法多",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p050",
+      "name": "识别骨折，正确处理",
+      "subject": "pe",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p051",
+      "name": "公平竞争，追求卓越",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p052",
+      "name": "弘扬女排精神",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第一单元 体育文化与体育精神",
+      "explained": false
+    },
+    {
+      "id": "cnt_p053",
+      "name": "呵护脊柱健康",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p054",
+      "name": "体重与健康",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p055",
+      "name": "吃对三餐，适当运动",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p056",
+      "name": "珍爱生命，远离毒品",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第二单元 健康行为与生活方式",
+      "explained": false
+    },
+    {
+      "id": "cnt_p057",
+      "name": "人际交往讲技巧",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第三单元 生长发育与心理健康",
+      "explained": false
+    },
+    {
+      "id": "cnt_p058",
+      "name": "预防传染病",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cnt_p059",
+      "name": "心肺复苏的方法",
+      "subject": "pe",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第四单元 疾病预防与安全应急",
+      "explained": false
+    },
+    {
+      "id": "cni_p001",
+      "name": "寻找信息科技",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第1单元 开启信息生活",
+      "explained": false
+    },
+    {
+      "id": "cni_p002",
+      "name": "使用数字设备",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第1单元 开启信息生活",
+      "explained": false
+    },
+    {
+      "id": "cni_p003",
+      "name": "体验人机交互",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第1单元 开启信息生活",
+      "explained": false
+    },
+    {
+      "id": "cni_p004",
+      "name": "图片记录瞬间",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第2单元 记录美好时光",
+      "explained": false
+    },
+    {
+      "id": "cni_p005",
+      "name": "美化处理图片",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第2单元 记录美好时光",
+      "explained": false
+    },
+    {
+      "id": "cni_p006",
+      "name": "视频记录片段",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第2单元 记录美好时光",
+      "explained": false
+    },
+    {
+      "id": "cni_p007",
+      "name": "音频记录声音",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第2单元 记录美好时光",
+      "explained": false
+    },
+    {
+      "id": "cni_p008",
+      "name": "浏览网络资源",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第3单元 畅游网络世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p009",
+      "name": "在线搜索资源",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第3单元 畅游网络世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p010",
+      "name": "保存信息资源",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第3单元 畅游网络世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p011",
+      "name": "整理信息资源",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第3单元 畅游网络世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p012",
+      "name": "认识数字作品",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第4单元 创作数字作品",
+      "explained": false
+    },
+    {
+      "id": "cni_p013",
+      "name": "制作数字相册",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第4单元 创作数字作品",
+      "explained": false
+    },
+    {
+      "id": "cni_p014",
+      "name": "制作数字小报",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第4单元 创作数字作品",
+      "explained": false
+    },
+    {
+      "id": "cni_p015",
+      "name": "展示数字作品",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第4单元 创作数字作品",
+      "explained": false
+    },
+    {
+      "id": "cni_p016",
+      "name": "畅享在线交流",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第5单元 在线分享交流",
+      "explained": false
+    },
+    {
+      "id": "cni_p017",
+      "name": "参与网络社交",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第5单元 在线分享交流",
+      "explained": false
+    },
+    {
+      "id": "cni_p018",
+      "name": "在线行为规范",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第5单元 在线分享交流",
+      "explained": false
+    },
+    {
+      "id": "cni_p019",
+      "name": "认识数字身份",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第5单元 在线分享交流",
+      "explained": false
+    },
+    {
+      "id": "cni_p020",
+      "name": "体验在线学习",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第6单元 在线学习探究",
+      "explained": false
+    },
+    {
+      "id": "cni_p021",
+      "name": "分享学习资源",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第6单元 在线学习探究",
+      "explained": false
+    },
+    {
+      "id": "cni_p022",
+      "name": "探讨在线学习",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第6单元 在线学习探究",
+      "explained": false
+    },
+    {
+      "id": "cni_p023",
+      "name": "分解描述问题",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第7单元 合作解决问题",
+      "explained": false
+    },
+    {
+      "id": "cni_p024",
+      "name": "分组分派任务",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第7单元 合作解决问题",
+      "explained": false
+    },
+    {
+      "id": "cni_p025",
+      "name": "合作制作作品",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第7单元 合作解决问题",
+      "explained": false
+    },
+    {
+      "id": "cni_p026",
+      "name": "完善评价作品",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第7单元 合作解决问题",
+      "explained": false
+    },
+    {
+      "id": "cni_p027",
+      "name": "感悟在线社会",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第8单元 守护在线安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p028",
+      "name": "初识人工智能",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第8单元 守护在线安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p029",
+      "name": "了解自主可控",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第8单元 守护在线安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p030",
+      "name": "在线安全防范",
+      "subject": "it",
+      "stage": "",
+      "grade": 3,
+      "chapter": "3年级全一册 第8单元 守护在线安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p031",
+      "name": "数据宝藏在身边",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第1单元 奇妙的数据世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p032",
+      "name": "获取数据有方法",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第1单元 奇妙的数据世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p033",
+      "name": "寻找可靠数据源",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第1单元 奇妙的数据世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p034",
+      "name": "记录数据讲诀窍",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第1单元 奇妙的数据世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p035",
+      "name": "数据价值巧发现",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第1单元 奇妙的数据世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p036",
+      "name": "古往今来话编码",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第2单元 用编码描绘世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p037",
+      "name": "数据编码随处见",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第2单元 用编码描绘世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p038",
+      "name": "编码管理我知道",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第2单元 用编码描绘世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p039",
+      "name": "二维码伴我生活",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第2单元 用编码描绘世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p040",
+      "name": "数据错误及时验",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第2单元 用编码描绘世界",
+      "explained": false
+    },
+    {
+      "id": "cni_p041",
+      "name": "嘀嘀嗒嗒的秘密",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第3单元 有趣的编码应用",
+      "explained": false
+    },
+    {
+      "id": "cni_p042",
+      "name": "二值的黑白图像",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第3单元 有趣的编码应用",
+      "explained": false
+    },
+    {
+      "id": "cni_p043",
+      "name": "多彩的数字世界",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第3单元 有趣的编码应用",
+      "explained": false
+    },
+    {
+      "id": "cni_p044",
+      "name": "编码也能动起来",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第3单元 有趣的编码应用",
+      "explained": false
+    },
+    {
+      "id": "cni_p045",
+      "name": "自定编码讲规则",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第3单元 有趣的编码应用",
+      "explained": false
+    },
+    {
+      "id": "cni_p046",
+      "name": "数据管理与编码",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第4单元 数据管理与安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p047",
+      "name": "查找筛选讲效率",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第4单元 数据管理与安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p048",
+      "name": "排序计算有方法",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第4单元 数据管理与安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p049",
+      "name": "数据安全意识强",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第4单元 数据管理与安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p050",
+      "name": "保护数据小妙招",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第4单元 数据管理与安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p051",
+      "name": "展现数量的关系",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第5单元 数据表达我做主",
+      "explained": false
+    },
+    {
+      "id": "cni_p052",
+      "name": "探寻趋势与规律",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第5单元 数据表达我做主",
+      "explained": false
+    },
+    {
+      "id": "cni_p053",
+      "name": "挑战多角度比拼",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第5单元 数据表达我做主",
+      "explained": false
+    },
+    {
+      "id": "cni_p054",
+      "name": "抽取文本汇词云",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第5单元 数据表达我做主",
+      "explained": false
+    },
+    {
+      "id": "cni_p055",
+      "name": "知识图谱来帮忙",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第5单元 数据表达我做主",
+      "explained": false
+    },
+    {
+      "id": "cni_p056",
+      "name": "用数据支撑观点",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第5单元 数据表达我做主",
+      "explained": false
+    },
+    {
+      "id": "cni_p057",
+      "name": "数据点亮新生活",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第6单元 人工智能耀未来",
+      "explained": false
+    },
+    {
+      "id": "cni_p058",
+      "name": "大数据助力智能",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第6单元 人工智能耀未来",
+      "explained": false
+    },
+    {
+      "id": "cni_p059",
+      "name": "生成式人工智能",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第6单元 人工智能耀未来",
+      "explained": false
+    },
+    {
+      "id": "cni_p060",
+      "name": "应对智能新挑战",
+      "subject": "it",
+      "stage": "",
+      "grade": 4,
+      "chapter": "4年级全一册 第6单元 人工智能耀未来",
+      "explained": false
+    },
+    {
+      "id": "cni_p061",
+      "name": "生活处处有算法",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第1单元 无处不在的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p062",
+      "name": "算法认识与体验",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第1单元 无处不在的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p063",
+      "name": "游戏体验寻规律",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第1单元 无处不在的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p064",
+      "name": "算法应用在身边",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第1单元 无处不在的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p065",
+      "name": "数学运算讲方法",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第2单元 算法结构与描述",
+      "explained": false
+    },
+    {
+      "id": "cni_p066",
+      "name": "判断选择用分支",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第2单元 算法结构与描述",
+      "explained": false
+    },
+    {
+      "id": "cni_p067",
+      "name": "重复操作用循环",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第2单元 算法结构与描述",
+      "explained": false
+    },
+    {
+      "id": "cni_p068",
+      "name": "算法验证与实现",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第2单元 算法结构与描述",
+      "explained": false
+    },
+    {
+      "id": "cni_p069",
+      "name": "互传密信有诀窍",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第3单元 用算法解决问题",
+      "explained": false
+    },
+    {
+      "id": "cni_p070",
+      "name": "猜数游戏有捷径",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第3单元 用算法解决问题",
+      "explained": false
+    },
+    {
+      "id": "cni_p071",
+      "name": "闰年平年我知道(1)",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第3单元 用算法解决问题",
+      "explained": false
+    },
+    {
+      "id": "cni_p072",
+      "name": "闰年平年我知道(2)",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第3单元 用算法解决问题",
+      "explained": false
+    },
+    {
+      "id": "cni_p073",
+      "name": "让计算机会数数",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第4单元 发挥算法的优势",
+      "explained": false
+    },
+    {
+      "id": "cni_p074",
+      "name": "算法效率比一比",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第4单元 发挥算法的优势",
+      "explained": false
+    },
+    {
+      "id": "cni_p075",
+      "name": "简单密码易破解",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第4单元 发挥算法的优势",
+      "explained": false
+    },
+    {
+      "id": "cni_p076",
+      "name": "比较交换找最值",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第5单元 把数据排列有序",
+      "explained": false
+    },
+    {
+      "id": "cni_p077",
+      "name": "选择排序轻松做",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第5单元 把数据排列有序",
+      "explained": false
+    },
+    {
+      "id": "cni_p078",
+      "name": "冒泡排序齐体验(1)",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第5单元 把数据排列有序",
+      "explained": false
+    },
+    {
+      "id": "cni_p079",
+      "name": "冒泡排序齐体验(2)",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第5单元 把数据排列有序",
+      "explained": false
+    },
+    {
+      "id": "cni_p080",
+      "name": "化大为小桶排序",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第5单元 把数据排列有序",
+      "explained": false
+    },
+    {
+      "id": "cni_p081",
+      "name": "鸡兔同笼巧计算",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第6单元 快速遍历数据",
+      "explained": false
+    },
+    {
+      "id": "cni_p082",
+      "name": "兔子增长有规律(1)",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第6单元 快速遍历数据",
+      "explained": false
+    },
+    {
+      "id": "cni_p083",
+      "name": "兔子增长有规律(2)",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第6单元 快速遍历数据",
+      "explained": false
+    },
+    {
+      "id": "cni_p084",
+      "name": "多人过河巧安排",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第7单元 了解更多的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p085",
+      "name": "有趣的七桥问题",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第7单元 了解更多的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p086",
+      "name": "寻找最短的路径",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第7单元 了解更多的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p087",
+      "name": "网页排名有策略",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第7单元 了解更多的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p088",
+      "name": "认识决策树算法",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第8单元 人工智能中的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p089",
+      "name": "智能工具再体验",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第8单元 人工智能中的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p090",
+      "name": "生命游戏有规则",
+      "subject": "it",
+      "stage": "",
+      "grade": 5,
+      "chapter": "5年级全一册 第8单元 人工智能中的算法",
+      "explained": false
+    },
+    {
+      "id": "cni_p091",
+      "name": "设备控制处处在",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第1单元 初识过程与控制",
+      "explained": false
+    },
+    {
+      "id": "cni_p092",
+      "name": "一分为二开与关",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第1单元 初识过程与控制",
+      "explained": false
+    },
+    {
+      "id": "cni_p093",
+      "name": "我是小小控制员",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第1单元 初识过程与控制",
+      "explained": false
+    },
+    {
+      "id": "cni_p094",
+      "name": "输入输出与计算",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第1单元 初识过程与控制",
+      "explained": false
+    },
+    {
+      "id": "cni_p095",
+      "name": "连续变化的数据",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第2单元 数据运算有逻辑",
+      "explained": false
+    },
+    {
+      "id": "cni_p096",
+      "name": "开关量的真与假",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第2单元 数据运算有逻辑",
+      "explained": false
+    },
+    {
+      "id": "cni_p097",
+      "name": "开关量的与运算",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第2单元 数据运算有逻辑",
+      "explained": false
+    },
+    {
+      "id": "cni_p098",
+      "name": "开关量的或运算",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第2单元 数据运算有逻辑",
+      "explained": false
+    },
+    {
+      "id": "cni_p099",
+      "name": "从人工到自动化",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第3单元 有了反馈更优化",
+      "explained": false
+    },
+    {
+      "id": "cni_p100",
+      "name": "开环控制应用广",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第3单元 有了反馈更优化",
+      "explained": false
+    },
+    {
+      "id": "cni_p101",
+      "name": "通过反馈知效果",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第3单元 有了反馈更优化",
+      "explained": false
+    },
+    {
+      "id": "cni_p102",
+      "name": "闭环控制助稳定",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第3单元 有了反馈更优化",
+      "explained": false
+    },
+    {
+      "id": "cni_p103",
+      "name": "控制系统有特点",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第4单元 控制系统的描述",
+      "explained": false
+    },
+    {
+      "id": "cni_p104",
+      "name": "复杂系统可分解",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第4单元 控制系统的描述",
+      "explained": false
+    },
+    {
+      "id": "cni_p105",
+      "name": "模块组装很灵活",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第4单元 控制系统的描述",
+      "explained": false
+    },
+    {
+      "id": "cni_p106",
+      "name": "智能种植初探秘",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第5单元 智能种植有方法",
+      "explained": false
+    },
+    {
+      "id": "cni_p107",
+      "name": "设计我的种植园",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第5单元 智能种植有方法",
+      "explained": false
+    },
+    {
+      "id": "cni_p108",
+      "name": "土壤湿度控制好",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第5单元 智能种植有方法",
+      "explained": false
+    },
+    {
+      "id": "cni_p109",
+      "name": "光照温度要适宜",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第5单元 智能种植有方法",
+      "explained": false
+    },
+    {
+      "id": "cni_p110",
+      "name": "找找电梯子系统",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第6单元 电梯运行的控制",
+      "explained": false
+    },
+    {
+      "id": "cni_p111",
+      "name": "到达指定的楼层",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第6单元 电梯运行的控制",
+      "explained": false
+    },
+    {
+      "id": "cni_p112",
+      "name": "电梯门的开与关",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第6单元 电梯运行的控制",
+      "explained": false
+    },
+    {
+      "id": "cni_p113",
+      "name": "如果超载电梯停",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第6单元 电梯运行的控制",
+      "explained": false
+    },
+    {
+      "id": "cni_p114",
+      "name": "自动熄灭转向灯",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第7单元 汽车里的小奥秘",
+      "explained": false
+    },
+    {
+      "id": "cni_p115",
+      "name": "安全带未系提醒",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第7单元 汽车里的小奥秘",
+      "explained": false
+    },
+    {
+      "id": "cni_p116",
+      "name": "倒车防撞请注意",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第7单元 汽车里的小奥秘",
+      "explained": false
+    },
+    {
+      "id": "cni_p117",
+      "name": "定速巡航的控制",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第7单元 汽车里的小奥秘",
+      "explained": false
+    },
+    {
+      "id": "cni_p118",
+      "name": "使用系统讲安全",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第8单元 自主可控与安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p119",
+      "name": "避免故障保安全",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第8单元 自主可控与安全",
+      "explained": false
+    },
+    {
+      "id": "cni_p120",
+      "name": "自主可控变强大",
+      "subject": "it",
+      "stage": "",
+      "grade": 6,
+      "chapter": "6年级全一册 第8单元 自主可控与安全",
+      "explained": false
+    },
+    {
+      "id": "cnm_p301",
+      "name": "认识负数",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第1单元 负数",
+      "explained": false
+    },
+    {
+      "id": "cnm_p302",
+      "name": "用负数解决实际问题",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第1单元 负数",
+      "explained": false
+    },
+    {
+      "id": "cnm_p303",
+      "name": "折扣",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第2单元 百分数（二）",
+      "explained": false
+    },
+    {
+      "id": "cnm_p304",
+      "name": "成数",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第2单元 百分数（二）",
+      "explained": false
+    },
+    {
+      "id": "cnm_p305",
+      "name": "税率",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第2单元 百分数（二）",
+      "explained": false
+    },
+    {
+      "id": "cnm_p306",
+      "name": "利率",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第2单元 百分数（二）",
+      "explained": false
+    },
+    {
+      "id": "cnm_p307",
+      "name": "百分数（二）解决问题",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第2单元 百分数（二）",
+      "explained": false
+    },
+    {
+      "id": "cnm_p308",
+      "name": "生活与百分数",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第2单元 百分数（二）",
+      "explained": false
+    },
+    {
+      "id": "cnm_p309",
+      "name": "圆柱与圆锥解决问题",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第3单元 圆柱与圆锥",
+      "explained": false
+    },
+    {
+      "id": "cnm_p310",
+      "name": "数学游戏：圆柱与圆锥",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第3单元 圆柱与圆锥",
+      "explained": false
+    },
+    {
+      "id": "cnm_p311",
+      "name": "比例的基本性质",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第4单元 比例",
+      "explained": false
+    },
+    {
+      "id": "cnm_p312",
+      "name": "正比例和反比例",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第4单元 比例",
+      "explained": false
+    },
+    {
+      "id": "cnm_p313",
+      "name": "整理和复习（比例）",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第4单元 比例",
+      "explained": false
+    },
+    {
+      "id": "cnm_p314",
+      "name": "鸽巢问题：4个放进3个里",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第5单元 数学广角——鸽巢问题",
+      "explained": false
+    },
+    {
+      "id": "cnm_p315",
+      "name": "鸽巢问题：7个放进3个里",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第5单元 数学广角——鸽巢问题",
+      "explained": false
+    },
+    {
+      "id": "cnm_p316",
+      "name": "鸽巢问题的逆向应用",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第5单元 数学广角——鸽巢问题",
+      "explained": false
+    },
+    {
+      "id": "cnm_p317",
+      "name": "数的认识",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p318",
+      "name": "数的运算",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p319",
+      "name": "估算",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p320",
+      "name": "用计算解决问题",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p321",
+      "name": "式与方程",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p322",
+      "name": "比和比例",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p323",
+      "name": "图形的认识与测量",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p324",
+      "name": "图形的运动",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p325",
+      "name": "图形与位置",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p326",
+      "name": "统计与概率",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p327",
+      "name": "数学思考",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p328",
+      "name": "综合与实践：绿色出行",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p329",
+      "name": "综合与实践：北京五日游",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p330",
+      "name": "综合与实践：邮票中的数学问题",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cnm_p331",
+      "name": "综合与实践：有趣的平衡",
+      "subject": "math",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级下册 第6单元 整理与复习",
+      "explained": false
+    },
+    {
+      "id": "cne_p301",
+      "name": "复习：Being a good guest",
+      "subject": "english",
+      "stage": "",
+      "grade": 3,
+      "chapter": "三年级上册 复习 Being a good guest",
+      "explained": false
+    },
+    {
+      "id": "cne_p302",
+      "name": "复习：New Year's party",
+      "subject": "english",
+      "stage": "",
+      "grade": 5,
+      "chapter": "五年级上册 复习 New Year's party",
+      "explained": false
+    },
+    {
+      "id": "cne_p303",
+      "name": "复习：Learning in museums",
+      "subject": "english",
+      "stage": "",
+      "grade": 6,
+      "chapter": "六年级上册 复习 Learning in museums",
       "explained": false
     }
   ],

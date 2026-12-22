@@ -17,7 +17,10 @@
     history: { name: '历史', prefix: 'cnh', standard: 'chs', sample: 'cnh_j001', range: '七年级到高中', edition: '统编人教版' },
     geography: { name: '地理', prefix: 'cng', standard: 'cgs', sample: 'cng_j001', range: '七年级到高中', edition: '人教版' },
     biology: { name: '生物', prefix: 'cnb', standard: 'cbs', sample: 'cnb_j001', range: '七年级到高中', edition: '人教版' },
-    chemistry: { name: '化学', prefix: 'cnk', standard: 'cks', sample: 'cnk_j002', range: '九年级到高中', edition: '人教版' }
+    chemistry: { name: '化学', prefix: 'cnk', standard: 'cks', sample: 'cnk_j002', range: '九年级到高中', edition: '人教版' },
+    art: { name: '艺术·美术', prefix: 'cna', standard: 'cas', sample: 'cna_p001', range: '一年级到六年级', edition: '人教版' },
+    pe: { name: '体育与健康', prefix: 'cnt', standard: 'cts', sample: 'cnt_p001', range: '一年级到六年级', edition: '人教版' },
+    it: { name: '信息科技', prefix: 'cni', standard: 'cis', sample: 'cni_p001', range: '三年级到六年级', edition: '人教版' }
   };
   const keys = Object.keys(catalog);
   const byPrefix = new Map(keys.map(key => [catalog[key].prefix, key]));
