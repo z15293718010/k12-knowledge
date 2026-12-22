@@ -124,7 +124,7 @@
     var c = item.content || {};
     var box = el('div', { class: 'aicol-detail' });
     box.append(el('p', { class: 'aicol-detail-note',
-      text: 'AI 辅助内容（' + item.reviewStatus + '）· 非教材原文，仅供学习参考，未经人工校对。' }));
+      text: 'AI 辅助内容（' + item.reviewStatus + '）· 非教材原文，仅供学习参考，' + (item.reviewStatus === 'ai_draft' ? '未经人工校对。' : '已逐条核验并签署校对人：' + (item.reviewer || '')) }));
     var grid = el('div', { class: 'aicol-kv' });
     var LABELS = {
       description: '辅助描述', masteryCriteria: '掌握标准（AI 辅助）', diagnosticQuestion: '诊断小问',

@@ -32,13 +32,15 @@
     "file": "data/ai-collection.json",
     "aiGenerated": true,
     "notTextbookContent": true,
-    "total": 0,
-    "note": "公开版辅助合集保持 0 条；讲解/地图/题库/小语种/助手练习/闯关路径依据校对台账单独开放"
+    "total": 7519,
+    "reviewStatus": "proofread",
+    "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
+    "note": "公开版按校对台账逐条署名开放 7519 条 AI 辅助内容，仍如实标注 aiGenerated 与非教材原文，与受指纹保护的人教版正典严格分轨"
   },
   "counts": {
     "topics": 4385,
     "canonicalTopics": 4385,
-    "aiCollectionItems": 0,
+    "aiCollectionItems": 7519,
     "bySubject": {
       "art": 172,
       "biology": 112,
@@ -96,23 +98,26 @@
     "learningPathNodes": 0,
     "learningPathExercises": 1555,
     "warmTips": 0,
-    "warmQuotes": 0
+    "warmQuotes": 0,
+    "dependencyEdges": 4866
   },
   "highlights2026": [
     "全站知识点统一按人教版口径：小学科学按人教鄂教版（人教版）现行教材 12 册重编为 282 条，语文、道法、历史标明为统编人教版；按 2024–2026 最新人教版目录补齐小学艺术·美术、体育与健康、信息科技三科及数学六下、英语复习单元缺口，全库覆盖小学到高中十三科",
     "建立教材正典与 AI 辅助合集双轨制：4385 条人教版目录受 SHA-256 指纹保护、AI 不得改写，7519 条 AI 辅助收集与生成内容集中归档至「AI 辅助合集」并逐条标注 ai_draft",
     "小语种练习接入 AI 小助手：1560 道双向词义题与 39 张易混辨析卡，支持语种/主题专项与弱点直链；全部归入 AI 辅助合集、独立于人教版 K12 正典"
   ],
-  "notice": "公开版收录受 SHA-256 指纹保护的人教版正典目录（4385 条），以及依据 content/approval-record.json 逐条人工审读、规则核验与人工复核签名的 35 条七段式讲解、世界人文地图、年表、人文专题、章节自测、独立题库、小语种、AI 小助手练习与闯关路径（均为本库原创、非教材原文）；知识依赖图与 AI 辅助合集仍为本地草稿，暂不公开。",
+  "notice": "公开版收录受 SHA-256 指纹保护的人教版正典目录（4385 条），以及依据 content/approval-record.json 逐条人工审读、规则核验与人工复核签名的 35 条七段式讲解、世界人文地图、年表、人文专题、章节自测、独立题库、小语种、AI 小助手练习与闯关路径、4866 条知识前置依赖与 7519 条 AI 辅助合集（均为本库原创或 AI 辅助整理、非教材原文，不收集作答数据）。",
   "publicApproval": {
     "record": "content/approval-record.json",
     "reviewer": "站点维护者（逐条规则核验 + 人工复核）",
     "date": "2026-12-22",
     "modules": [
+      "ai_collection",
       "assistant",
       "atlas",
       "bank",
       "chronology",
+      "dependencies",
       "explanations",
       "humanities",
       "languages",
