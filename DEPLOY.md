@@ -7,12 +7,20 @@
 当前全部讲解、题库、自测、地图锚点、年表、人文专题、小语种词库与闯关路径均为 `ai_draft`，按站点门禁不应公开。用下面命令可在**不覆盖本地预览数据**的前提下生成一份纯正典公开副本：
 
 ```bash
-python3 scripts/build_public.py --check   # 校验人教版正典指纹（3666 条）
+python3 scripts/build_public.py --check   # 校验人教版正典指纹（3726 条）
 python3 scripts/build_public.py           # 生成 public/ 目录
 node scripts/test_public.js               # 校验公开副本草稿条目为 0、页面脚本空数据无异常
 ```
 
 `public/` 仅含受 SHA-256 指纹保护的人教版正典目录、页面框架、样式脚本、温馨提示语（`data/warm-tips.json`）与 CC 署名照片；所有 `ai_draft` 数据为空骨架，页面顶部带公开版口径说明横幅。将该目录（或打包后的 `pep-k12-public.zip`）上传到 GitHub Pages / Cloudflare Pages / EdgeOne Pages 即可获得免费二级域名。待人工逐条校对并签署校对人后，再按第 1 节默认编译命令开放对应模块。
+
+**一键同步到 GitHub Pages**（仓库已建好并开启 Pages 后，以后更新只需一条命令，网址不变）：
+
+```bash
+python3 scripts/publish_github_pages.py
+```
+
+该脚本会重建并校验 `public/`（0 草稿、0 死链），同步至独立发布目录 `../github-pages/` 并提交推送；首次推送由 Windows 凭据管理器唤起 GitHub 登录，脚本不接触或保存账号密码。
 
 ## 1. 内容编译（发布前必做）
 

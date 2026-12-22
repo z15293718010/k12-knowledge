@@ -105482,5 +105482,1925 @@
     ],
     "root_reason": "高中阶段化学核心主题，补齐原基座仅有初中学段的缺口。",
     "edition": "人教版"
+  },
+  {
+    "id": "cnd_j086",
+    "name": "改革开放让国家富强起来，也改变了普通人的生活",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第1单元 富强与创新",
+    "type": "conceptual",
+    "description": "踏上强国之路框：坚持改革开放。改革开放把劳动、知识、技术、管理和资本等要素的活力激发出来，使国家经济总量、基础设施与人民生活水平同步提高；它是决定当代中国命运的关键一招。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "有人说「现在日子变好了，就不需要再改革了」。这种看法的问题在哪里？",
+      "answer": "发展中出现的新问题仍要靠深化改革解决，改革开放是持续的过程，不是一次性的任务。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "踏上强国之路",
+    "frames": "坚持改革开放",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j087",
+    "name": "走向共同富裕要求发展成果由人民共享",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第1单元 富强与创新",
+    "type": "reasoning",
+    "description": "踏上强国之路框：坚持改革开放。共同富裕不是同时同步同等富裕，也不是只让一部分人先富起来就停步；它要求在做大蛋糕的同时分好蛋糕，补齐区域、城乡和群体之间的差距。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「共同富裕就是所有人拿一样的收入」，这种理解对吗？",
+      "answer": "不对。共同富裕承认合理差距，强调人人参与、尽力而为、人人共享发展成果。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "踏上强国之路",
+    "frames": "坚持改革开放",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j088",
+    "name": "共享发展要照顾到困难群体和基本民生",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第1单元 富强与创新",
+    "type": "application",
+    "description": "踏上强国之路框：走向共同富裕。衡量发展是否惠及人民，不仅看平均数字，还要看教育、医疗、养老、就业等基本公共服务是否覆盖到最需要帮助的人。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "一个地区经济总量很大，但部分群众看病上学仍困难，能说共享发展已经到位吗？",
+      "answer": "不能。共享发展要求把基本民生和困难群体纳入保障范围，缩小实际可及的差距。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "踏上强国之路",
+    "frames": "走向共同富裕",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j089",
+    "name": "共同富裕靠全体人民共同奋斗逐步实现",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第1单元 富强与创新",
+    "type": "reasoning",
+    "description": "踏上强国之路框：走向共同富裕。共同富裕既需要国家统筹调节，也离不开每个人在岗位上诚实劳动、合法经营；它要量力而行、循序渐进，不能靠许诺一步到位。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "实现共同富裕只靠政府发钱够不够？",
+      "answer": "不够。政府调节与全体人民共同奋斗要结合，且要与实际发展阶段相适应。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "踏上强国之路",
+    "frames": "走向共同富裕",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j090",
+    "name": "创新来自生活需要，也反过来改变生活方式",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第1单元 富强与创新",
+    "type": "conceptual",
+    "description": "创新驱动发展框：创新改变生活。创新不只是实验室里的重大发明，也包括改进日常工具、服务流程和沟通方式；它回应真实需求，又让出行、学习、就医等生活方式发生变化。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "把共享单车的停放规则改得更方便算不算创新？",
+      "answer": "算。针对真实出行痛点改进服务流程，是贴近生活的创新。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "创新驱动发展",
+    "frames": "创新改变生活",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j091",
+    "name": "创新让生活更便捷，也需要规则和伦理约束",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第1单元 富强与创新",
+    "type": "reasoning",
+    "description": "创新驱动发展框：创新改变生活。新技术可能带来效率提升，也会产生隐私、安全、数字鸿沟等新问题；让创新真正服务生活，需要法律、公德与审慎使用共同护航。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "一款新应用很方便，但会过度收集个人信息，应当怎么看？",
+      "answer": "便利不能替代对个人信息的保护，创新须在规则与伦理边界内运行。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "创新驱动发展",
+    "frames": "创新改变生活",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j092",
+    "name": "建设创新型国家要把科技自立自强放在重要位置",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第1单元 富强与创新",
+    "type": "reasoning",
+    "description": "创新驱动发展框：创新永无止境。关键核心技术靠化缘要不来、买不来、讨不来，必须加强基础研究和原始创新，把发展主动权掌握在自己手里。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么重要技术不能只依赖进口？",
+      "answer": "关键核心技术受制于人会带来供应链与安全隐患，需以自主创新掌握主动权。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "创新驱动发展",
+    "frames": "创新永无止境",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j093",
+    "name": "创新人才培养要从小打好扎实基础与保持好奇心",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第1单元 富强与创新",
+    "type": "application",
+    "description": "创新驱动发展框：创新永无止境。创新能力离不开扎实的基础知识和敢于提问、动手验证的习惯；尊重专利与知识产权，才能让持续创新有稳定环境。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "学生阶段为创新做准备，最该看重什么？",
+      "answer": "打好学科基础、保持好奇与实证习惯，并懂得尊重他人的知识产权。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "创新驱动发展",
+    "frames": "创新永无止境",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j094",
+    "name": "我国社会主义民主是全过程人民民主",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第2单元 民主与法治",
+    "type": "conceptual",
+    "description": "追求民主价值框：生活在新型民主国家。人民不只在日常投票或选举时表达意见，还通过协商、决策、管理、监督等环节持续参与公共事务；民主的价值在于人民真正当家作主。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "有人说「民主就是几年一次投票」，这一说法少了什么？",
+      "answer": "少了选举之外持续参与协商、决策、管理和监督的全过程环节。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "追求民主价值",
+    "frames": "生活在新型民主国家",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j095",
+    "name": "协商民主把不同意见在决策前充分讨论",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第2单元 民主与法治",
+    "type": "application",
+    "description": "追求民主价值框：生活在新型民主国家。在基层议事、公共听证和政协协商等场景中，各方把诉求与理由摆到桌面上，有助于减少误解、提高决策的可接受度。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "社区改造前召开居民议事会，体现的是哪种民主形式？",
+      "answer": "体现协商民主：在决策前听取并协调各方意见。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "追求民主价值",
+    "frames": "生活在新型民主国家",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j096",
+    "name": "公民参与民主生活要有责任意识与理性态度",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第2单元 民主与法治",
+    "type": "application",
+    "description": "追求民主价值框：参与民主生活。参与公共讨论时，应基于事实、尊重不同意见、遵守程序，不把情绪化贴标签或人身攻击当作表达；有序参与才能真正推动问题解决。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "在网上讨论公共事务时，哪种做法更可取？",
+      "answer": "先核实事实、就事论事、遵守规则，而不是贴标签或攻击个人。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "追求民主价值",
+    "frames": "参与民主生活",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j097",
+    "name": "民主监督既要看权利，也要看边界",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第2单元 民主与法治",
+    "type": "reasoning",
+    "description": "追求民主价值框：参与民主生活。公民可以依法对国家机关及其工作人员提出批评、建议、申诉、控告或检举，但不得捏造事实诬告陷害，也不得扰乱正常公务。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "掌握了一点线索就随意发布不实举报，问题出在哪里？",
+      "answer": "民主监督须依法、如实进行，捏造事实或扰乱公务超出了正当边界。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "追求民主价值",
+    "frames": "参与民主生活",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j098",
+    "name": "法治要求实行良法之治与善治",
+    "domain": "法治教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第2单元 民主与法治",
+    "type": "conceptual",
+    "description": "建设法治中国框：夯实法治基础。有法律制度不等于就有法治：良法要反映人民意志、符合公平正义，善治则要求法律得到严格执行、权力受到约束、权利得到保障。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「只要法律条文足够多，就等于实现了法治」，对吗？",
+      "answer": "不对。法治既要有良法，也要有严格公正的实施与监督，即善治。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.FZ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "建设法治中国",
+    "frames": "夯实法治基础",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j099",
+    "name": "全面依法治国要把权力关进制度的笼子",
+    "domain": "法治教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第2单元 民主与法治",
+    "type": "reasoning",
+    "description": "建设法治中国框：夯实法治基础。国家机关必须依法设定和行使权力，法定职责必须为、法无授权不可为；程序正当、权责一致，才能防止任性用权。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "政府部门「想怎么办就怎么办」，违背了法治的哪项要求？",
+      "answer": "违背了依法行使权力、法无授权不可为与程序正当的要求。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.FZ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "建设法治中国",
+    "frames": "夯实法治基础",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j100",
+    "name": "厉行法治需要国家、社会与公民共同发力",
+    "domain": "法治教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第2单元 民主与法治",
+    "type": "conceptual",
+    "description": "建设法治中国框：凝聚法治共识。科学立法、严格执法、公正司法、全民守法相互衔接；政府带头依法行政，公民自觉尊法学法守法用法，法治共识才落得住。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "法治建设只是法院和警察的事吗？",
+      "answer": "不是。立法、执法、司法、守法各环节与每个公民都有关。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.FZ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "建设法治中国",
+    "frames": "凝聚法治共识",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j101",
+    "name": "法治与德治相辅相成，不可互相替代",
+    "domain": "法治教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第2单元 民主与法治",
+    "type": "reasoning",
+    "description": "建设法治中国框：凝聚法治共识。法律划出行为底线并靠国家强制力保障，道德引导价值追求并靠舆论与自觉维系；把二者结合，社会治理才更有温度与秩序。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "有人主张「一切问题都交给法律，道德不用管」，这一问题在哪？",
+      "answer": "法律管底线，许多价值引导与日常自律仍需道德发挥作用，二者应结合。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.FZ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "建设法治中国",
+    "frames": "凝聚法治共识",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j102",
+    "name": "中华文化源远流长、博大精深，需要传承与创新",
+    "domain": "中华优秀传统文化教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第3单元 文明与家园",
+    "type": "conceptual",
+    "description": "守望精神家园框：延续文化血脉。语言文字、典籍、节庆、技艺与思想理念共同构成中华文化；传承不是照搬旧形式，而是让其中的精神资源在当代生活中重新被理解和使用。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "把传统纹样用在现代文具设计上，属于对中华文化怎样的态度？",
+      "answer": "属于在理解基础上创造性转化、创新性发展，让传统文化贴近当代生活。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.WH.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "守望精神家园",
+    "frames": "延续文化血脉",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j103",
+    "name": "坚定文化自信要既不盲目自大也不妄自菲薄",
+    "domain": "中华优秀传统文化教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第3单元 文明与家园",
+    "type": "reasoning",
+    "description": "守望精神家园框：延续文化血脉。文化自信来自对自身文化价值的肯定，也来自开放包容地吸收其他文明的优秀成果；比较时不贬低他者，也不丢失自己的根。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "对待外来文化，哪种态度更稳妥？",
+      "answer": "以我为主、兼收并蓄，取其精华而不盲从，也不排斥交流互鉴。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.WH.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "守望精神家园",
+    "frames": "延续文化血脉",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j104",
+    "name": "民族精神以爱国主义为核心，并有具体时代体现",
+    "domain": "革命传统教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第3单元 文明与家园",
+    "type": "conceptual",
+    "description": "守望精神家园框：凝聚价值追求。团结统一、爱好和平、勤劳勇敢、自强不息等精神品格，在革命、建设与改革的不同年代有不同实践形态，是共同的精神纽带。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么说民族精神不是一句抽象的口号？",
+      "answer": "它体现在具体历史情境中人们的选择与行动，并随时代不断丰富。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GY.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "守望精神家园",
+    "frames": "凝聚价值追求",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j105",
+    "name": "社会主义核心价值观为国家、社会和公民提供价值遵循",
+    "domain": "革命传统教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第3单元 文明与家园",
+    "type": "application",
+    "description": "守望精神家园框：凝聚价值追求。倡导富强民主文明和谐、自由平等公正法治、爱国敬业诚信友善，把宏大目标与日常行为连接起来，可落到学习、劳动和待人处事中。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「诚信」只与做生意有关吗？",
+      "answer": "不只如此。诚信也体现在作业不抄袭、承诺要兑现、信息不夸大等日常场景。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GY.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "守望精神家园",
+    "frames": "凝聚价值追求",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j106",
+    "name": "人口、资源与环境问题相互关联，需要统筹看待",
+    "domain": "自然与环境",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第3单元 文明与家园",
+    "type": "reasoning",
+    "description": "建设美丽中国框：正视发展挑战。资源消耗与排放方式会影响环境质量，人口规模与结构又影响资源需求；看问题不能只盯单一指标，要兼顾发展与承载力的关系。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么讨论发展时不能只看经济增速？",
+      "answer": "还要看资源消耗、环境代价和人口结构，否则难以判断是否可持续。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "建设美丽中国",
+    "frames": "正视发展挑战",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j107",
+    "name": "坚持绿色发展，守住资源消耗上限与环境底线",
+    "domain": "自然与环境",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第3单元 文明与家园",
+    "type": "reasoning",
+    "description": "建设美丽中国框：正视发展挑战。节约资源、保护环境不是放慢发展的借口，而是转变发展方式：提高资源利用效率、减少污染排放，让发展与生态相互促进。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「先污染后治理」为什么不可取？",
+      "answer": "治理成本往往远高于预防，且有些生态损害难以恢复，应在发展中同步保护。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "建设美丽中国",
+    "frames": "正视发展挑战",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j108",
+    "name": "人与自然和谐共生要求尊重、顺应并保护自然",
+    "domain": "自然与环境",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第3单元 文明与家园",
+    "type": "conceptual",
+    "description": "建设美丽中国框：共筑生命家园。山水林田湖草沙是相互联系的生命共同体，改造自然要遵循生态规律，不能只按眼前便利随意取用或排放。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "把湿地填平改作建设用地，最需要先行评估什么？",
+      "answer": "应评估对水文、生物栖息地和生态调节功能的影响，遵循生态规律。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "建设美丽中国",
+    "frames": "共筑生命家园",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j109",
+    "name": "建设美丽中国需要制度保障与全民行动并行",
+    "domain": "自然与环境",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第3单元 文明与家园",
+    "type": "application",
+    "description": "建设美丽中国框：共筑生命家园。碳排放控制、河湖长制、垃圾分类等制度提供约束，个人绿色出行、节约用电与减少浪费则让目标落到日常生活。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "环境保护只靠政府出台政策就够了吗？",
+      "answer": "不够。制度约束与每个人日常选择相结合，才能形成持续效果。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "建设美丽中国",
+    "frames": "共筑生命家园",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j110",
+    "name": "我国是统一的多民族国家，各民族一律平等",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第4单元 和谐与梦想",
+    "type": "conceptual",
+    "description": "中华一家亲框：促进民族团结。各民族在分布上交错杂居、文化上兼收并蓄、经济上相互依存；尊重语言文字、风俗习惯和宗教信仰，是平等团结的具体要求。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么要尊重不同民族的风俗习惯？",
+      "answer": "各民族一律平等，尊重差异是维护团结与相互理解的前提。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "中华一家亲",
+    "frames": "促进民族团结",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j111",
+    "name": "铸牢中华民族共同体意识要增进共同性、尊重差异性",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第4单元 和谐与梦想",
+    "type": "reasoning",
+    "description": "中华一家亲框：促进民族团结。共同体意识强调共同家园、共同身份与共同奋斗，同时保护各民族文化特色，把「中华民族」与「各民族」统一起来理解。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "强调共同体意识是否意味着要抹去民族特色？",
+      "answer": "不是。它在增进共同性的同时尊重并保护各民族的合理差异。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "中华一家亲",
+    "frames": "促进民族团结",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j112",
+    "name": "一个中国原则是维护国家主权和领土完整的根本遵循",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第4单元 和谐与梦想",
+    "type": "conceptual",
+    "description": "中华一家亲框：维护祖国统一。世界上只有一个中国，台湾是中国领土不可分割的一部分；维护国家统一、反对分裂，是包括台湾同胞在内的全体中华儿女的共同责任。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "面对任何形式的分裂言论，判断其错误的根本依据是什么？",
+      "answer": "它违背一个中国原则，损害国家主权与领土完整。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "中华一家亲",
+    "frames": "维护祖国统一",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j113",
+    "name": "维护国家安全与统一要落实在守法与警惕中",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第4单元 和谐与梦想",
+    "type": "application",
+    "description": "中华一家亲框：维护祖国统一。保守国家秘密、抵制谣言与渗透、依法维护民族团结，都是公民可以实际做到的具体行动，而不是与己无关的大话。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "普通学生能为维护国家安全做什么？",
+      "answer": "不传播未经核实的信息、保守国家秘密、依法举报可疑行为并增强辨别力。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "中华一家亲",
+    "frames": "维护祖国统一",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j114",
+    "name": "中国梦的本质是国家富强、民族振兴、人民幸福",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第4单元 和谐与梦想",
+    "type": "conceptual",
+    "description": "中国人 中国梦框：我们的梦想。中国梦把国家发展目标、民族复兴追求与每个人对美好生活的向往连在一起，既着眼整体，也关照个体。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "中国梦与个人理想是互相排斥的吗？",
+      "answer": "不是。国家发展为个人成长提供条件，个人奋斗也汇聚成民族复兴的力量。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "中国人 中国梦",
+    "frames": "我们的梦想",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j115",
+    "name": "实现梦想需要认清阶段目标并接续奋斗",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第4单元 和谐与梦想",
+    "type": "reasoning",
+    "description": "中国人 中国梦框：我们的梦想。从全面建成小康社会到基本实现社会主义现代化、再到建成社会主义现代化强国，目标是分阶段推进的，需要一代代人接力完成。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么不能把长远目标当成一步可及的任务？",
+      "answer": "发展有阶段性与客观规律，须把长远愿景分解为可落实的阶段性任务。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "中国人 中国梦",
+    "frames": "我们的梦想",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j116",
+    "name": "实现中国梦必须走中国道路、弘扬中国精神、凝聚中国力量",
+    "domain": "中国特色社会主义",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第4单元 和谐与梦想",
+    "type": "conceptual",
+    "description": "中国人 中国梦框：共圆中国梦。中国道路立足本国国情，中国精神提供价值动力，中国力量来自全体人民大团结；三者共同构成实现民族复兴的基本支撑。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「照搬别国发展模式就能实现中国梦」，错在哪里？",
+      "answer": "忽略了本国历史与国情，中国道路必须从自身实际出发。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "中国人 中国梦",
+    "frames": "共圆中国梦",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j117",
+    "name": "少年担当要把个人成长融入国家发展需要",
+    "domain": "中国特色社会主义",
+    "grade": 9,
+    "semester": "上",
+    "chapter": "九年级上册 第4单元 和谐与梦想",
+    "type": "application",
+    "description": "中国人 中国梦框：共圆中国梦。把爱国情、强国志、报国行落到学好本领、锤炼品德、关注社会与勇于实践中，就能在平凡岗位为共同梦想贡献力量。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "学生阶段怎样把「共圆中国梦」落到具体行动？",
+      "answer": "踏实学习、诚信做人、关心公共事务并参与力所能及的社会实践。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "中国人 中国梦",
+    "frames": "共圆中国梦",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j118",
+    "name": "开放与互动让各国生产、生活和文化紧密相连",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1单元 我们共同的世界",
+    "type": "conceptual",
+    "description": "同住地球村框：开放互动的世界。商品、技术、人员与信息跨国流动，使一件日常用品往往凝结多个国家的劳动；相互依存带来便利，也意味着一地波动可能传导到别处。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "一部手机由多个国家参与设计制造，说明了什么？",
+      "answer": "说明生产与供应链已高度全球化，各国经济相互联系、相互依存。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "同住地球村",
+    "frames": "开放互动的世界",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j119",
+    "name": "文化多样性让世界丰富，也要求平等尊重",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1单元 我们共同的世界",
+    "type": "reasoning",
+    "description": "同住地球村框：开放互动的世界。不同民族的语言、饮食、节庆与艺术各有价值；交流时既欣赏差异，也不以优劣论高下，更不把本国习惯强加于人。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "面对与本国不同的饮食习惯，合适的态度是什么？",
+      "answer": "尊重差异、了解背后成因，平等交流而不评判高低。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "同住地球村",
+    "frames": "开放互动的世界",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j120",
+    "name": "国际关系在合作与竞争并存中不断调整",
+    "domain": "当代国际政治与经济",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1单元 我们共同的世界",
+    "type": "reasoning",
+    "description": "同住地球村框：复杂多变的关系。国家利益是国际关系的决定性因素，共同利益促成合作，利益分歧带来竞争；关系会随实力、议题与格局变化而重组。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么两个国家可能在某领域合作、在另一领域竞争？",
+      "answer": "因为不同议题上的共同利益与分歧并存，国家会依利益作出选择。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "同住地球村",
+    "frames": "复杂多变的关系",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j121",
+    "name": "世界多极化与经济全球化使格局更复杂",
+    "domain": "当代国际政治与经济",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1单元 我们共同的世界",
+    "type": "conceptual",
+    "description": "同住地球村框：复杂多变的关系。多个力量中心与全球产业链相互交织，既提供发展机遇，也带来治理难题；看国际新闻要避免用单一原因解释复杂事件。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "分析一条国际新闻时，为什么不能只看单一因素？",
+      "answer": "它往往同时受经济、政治、历史与安全等多重因素影响。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "同住地球村",
+    "frames": "复杂多变的关系",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j122",
+    "name": "和平与发展仍是时代主题，但面临诸多挑战",
+    "domain": "当代国际政治与经济",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1单元 我们共同的世界",
+    "type": "conceptual",
+    "description": "构建人类命运共同体框：推动和平与发展。局部冲突、贫困、公共卫生与气候变化等问题跨越国界，没有哪个国家能独自应对；维护和平需要对话协商而非诉诸武力。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么跨国公共卫生问题需要多国协作？",
+      "answer": "传播不受国界限制，单国行动难以阻断风险，须共享信息与协同应对。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "构建人类命运共同体",
+    "frames": "推动和平与发展",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j123",
+    "name": "各国应以对话协商解决分歧，反对霸权与强权",
+    "domain": "当代国际政治与经济",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1单元 我们共同的世界",
+    "type": "reasoning",
+    "description": "构建人类命运共同体框：推动和平与发展。国家不论大小强弱都应一律平等，通过谈判、调解与多边机制处理争端，尊重彼此合理安全关切与发展道路。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "处理国际争端时，哪种方式更符合和平与发展要求？",
+      "answer": "平等对话、协商与多边调解，而不是单方面施压或以武力相威胁。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "构建人类命运共同体",
+    "frames": "推动和平与发展",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j124",
+    "name": "构建人类命运共同体回应共同挑战",
+    "domain": "当代国际政治与经济",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1单元 我们共同的世界",
+    "type": "conceptual",
+    "description": "构建人类命运共同体框：谋求互利共赢。面对气候变化、粮食安全与公共卫生等全球性问题，各国利益深度交融，需要共商共建共享，把本国发展与共同利益结合起来。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「各国各顾各的就能解决全球性问题」，为什么站不住？",
+      "answer": "问题具有外溢性，单个国家无法独立承担，必须协同行动。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "构建人类命运共同体",
+    "frames": "谋求互利共赢",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j125",
+    "name": "互利共赢反对零和思维与单边主义",
+    "domain": "当代国际政治与经济",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1单元 我们共同的世界",
+    "type": "reasoning",
+    "description": "构建人类命运共同体框：谋求互利共赢。合作不是一方全得、一方全失，而是通过优势互补把共同蛋糕做大；把贸易或技术当作胁迫工具，最终也会反噬自身。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "什么是「零和思维」在国际合作中的表现？",
+      "answer": "认为对方获益必以己方受损为代价，从而拒绝本来可以共赢的合作。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "构建人类命运共同体",
+    "frames": "谋求互利共赢",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j126",
+    "name": "中国在力所能及范围内承担国际责任",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2单元 世界舞台上的中国",
+    "type": "conceptual",
+    "description": "与世界紧密相连框：中国担当。作为负责任大国，中国参与联合国维和、人道救援、减贫合作与气候行动，既量力而行，也尽力而为，不附加政治条件。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "中国参与国际援助时强调「量力而行」，应如何理解？",
+      "answer": "承担与自身发展阶段相符的责任，同时尽力兑现承诺，不搞超越能力的许诺。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "与世界紧密相连",
+    "frames": "中国担当",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j127",
+    "name": "中国担当既维护本国利益，也促进共同利益",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2单元 世界舞台上的中国",
+    "type": "reasoning",
+    "description": "与世界紧密相连框：中国担当。负责任不是放弃自身发展权益，而是在维护国家主权、安全、发展利益的同时，为全球公共产品与稳定作出贡献。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「大国担当意味着本国利益要让给别国」，对吗？",
+      "answer": "不对。担当是在维护正当本国利益的基础上促进共同利益，二者可以统一。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "与世界紧密相连",
+    "frames": "中国担当",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j128",
+    "name": "中国与世界在经贸、科技、文化上双向互动",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2单元 世界舞台上的中国",
+    "type": "conceptual",
+    "description": "与世界紧密相连框：与世界深度互动。中国既是全球市场与供应链的重要一环，也通过进口、投资、留学与文化交流吸收有益经验；互动是相互学习，而非单向输出。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "举例说明中国与世界的互动为什么是双向的。",
+      "answer": "中国产品与服务走向世界，同时技术、管理经验与多元文化也进入国内生活。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "与世界紧密相连",
+    "frames": "与世界深度互动",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j129",
+    "name": "文明交流互鉴要求各美其美、美美与共",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2单元 世界舞台上的中国",
+    "type": "application",
+    "description": "与世界紧密相连框：与世界深度互动。在对外交往中既讲清中国故事，也耐心倾听他人，以平等语气沟通，避免用居高临下或迎合讨好的姿态。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "对外介绍中国文化时，哪种表达方式更恰当？",
+      "answer": "立足事实、尊重对方、平等交流，既不自大也不卑怯。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "与世界紧密相连",
+    "frames": "与世界深度互动",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j130",
+    "name": "抓住发展机遇要认清自身优势与外部环境",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2单元 世界舞台上的中国",
+    "type": "reasoning",
+    "description": "与世界共发展框：中国的机遇与挑战。超大规模市场、完整产业体系与持续升级的创新能力构成优势，同时外部需求波动、技术封锁与竞争加剧也带来现实压力。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "外部市场环境变化时，为什么既要看到机遇也要看到风险？",
+      "answer": "机遇与风险常同时存在，只有客观评估才能抓住机会并守住底线。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "与世界共发展",
+    "frames": "中国的机遇与挑战",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j131",
+    "name": "应对挑战要把立足点放在自身高质量发展上",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2单元 世界舞台上的中国",
+    "type": "application",
+    "description": "与世界共发展框：中国的机遇与挑战。面对不确定性，最可靠的办法是夯实基础研究、提升产业链韧性、扩大内需并坚持开放合作，而不是退缩或盲目冒进。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "面对外部技术限制，更稳妥的应对思路是什么？",
+      "answer": "加强自主创新、补齐短板，同时保持开放合作，走高质量发展道路。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "与世界共发展",
+    "frames": "中国的机遇与挑战",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j132",
+    "name": "共享发展机遇推动合作共赢",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2单元 世界舞台上的中国",
+    "type": "conceptual",
+    "description": "与世界共发展框：携手促发展。通过共建「一带一路」、扩大市场准入与国际产能合作，中国把自身市场与产业优势转化为各国可参与的机会，促进共同发展。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "国际合作项目怎样才算真正互利？",
+      "answer": "各方都能获得与投入相称的发展机会，并尊重当地民生与生态。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "与世界共发展",
+    "frames": "携手促发展",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j133",
+    "name": "促进共同发展要兼顾民生、生态与当地实际",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2单元 世界舞台上的中国",
+    "type": "application",
+    "description": "与世界共发展框：携手促发展。走出去的项目应遵守当地法律、尊重文化习俗、保护生态环境并创造本地就业，避免只顾短期收益。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "企业参与海外建设时，哪些因素不能忽略？",
+      "answer": "当地法律、文化、生态保护与社区民生，不能只看短期经济回报。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "与世界共发展",
+    "frames": "携手促发展",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j134",
+    "name": "少年走向世界要有开放视野与扎实本领",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "conceptual",
+    "description": "少年的担当框：走向世界大舞台。了解不同国家与文明、掌握沟通与协作能力、关注全球性议题，才能在更广阔的舞台上理解问题并提出建设性看法。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "参与国际交流时，除了语言还需要什么准备？",
+      "answer": "还需了解文化差异、具备理性表达与倾听能力，并关注共同议题。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "少年的担当",
+    "frames": "走向世界大舞台",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j135",
+    "name": "在对外交往中做有底气、有分寸的中国少年",
+    "domain": "国情教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "application",
+    "description": "少年的担当框：走向世界大舞台。既自信介绍真实的法律、历史与生活，也尊重对方习惯，不卑不亢、守礼守信，维护个人与国家形象。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "与外国同学交流时，如何把握「自信」与「自大」的界限？",
+      "answer": "自信基于事实与平等尊重；自大则贬低对方、强加己见。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "少年的担当",
+    "frames": "走向世界大舞台",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j136",
+    "name": "自强要把理想落到日复一日的行动里",
+    "domain": "中国特色社会主义",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "application",
+    "description": "少年的担当框：少年当自强。自强不是一时热血，而是设定清晰目标、坚持学习与锻炼、遇到困难能复盘调整；个人进步与时代需要结合起来更有力量。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「立志远大就可以不必管日常小事」，这种看法对吗？",
+      "answer": "不对。远大目标要靠每天具体、可坚持的行动来支撑。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "少年的担当",
+    "frames": "少年当自强",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j137",
+    "name": "少年担当需要家国情怀与责任意识",
+    "domain": "中国特色社会主义",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "reasoning",
+    "description": "少年的担当框：少年当自强。关心国家发展、遵守法纪、承担家庭与集体责任、在公共生活中不作旁观者，都是把爱国情感变成实际行动的途径。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "怎样把「家国情怀」落到中学生能做的事上？",
+      "answer": "认真学习、诚信守纪、关心公共事务并参与力所能及的服务。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "少年的担当",
+    "frames": "少年当自强",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j138",
+    "name": "学习是贯穿一生的任务，不只发生在课堂",
+    "domain": "学校生活",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "conceptual",
+    "description": "我的毕业季框：学无止境。书本知识提供基础，实践、阅读、交流与反思同样是学习；毕业不是学习的终点，而是更自主学习的起点。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "离开学校后还需要学习吗？为什么？",
+      "answer": "需要。知识更新很快，工作与生活里的新问题都要靠持续学习来应对。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.SH.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "我的毕业季",
+    "frames": "学无止境",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j139",
+    "name": "面对升学与选择，要理性认识自己并学会调适压力",
+    "domain": "学校生活",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "application",
+    "description": "我的毕业季框：学无止境。结合兴趣、能力与长远发展作决定，不盲从他人也不逃避现实；压力可以转化为动力，过度焦虑时需要合理作息与寻求帮助。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "填报志愿时只听别人说「哪个热门」，问题在哪里？",
+      "answer": "忽略自身兴趣与能力差异，容易作出不适合自己的选择。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.SH.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "我的毕业季",
+    "frames": "学无止境",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j140",
+    "name": "职业没有高低贵贱，各有社会价值与能力要求",
+    "domain": "生命安全与健康教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "conceptual",
+    "description": "我的毕业季框：多彩的职业。不同职业分工满足社会不同需要，尊重劳动与劳动者、理解职业的规范要求，比简单按收入排高低更重要。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么不应把职业简单分成「体面」和「不体面」？",
+      "answer": "社会分工不同但都不可或缺，劳动本身值得尊重，价值不能只用收入衡量。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.JK.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "我的毕业季",
+    "frames": "多彩的职业",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j141",
+    "name": "准备职业要兼顾兴趣、能力与时代需要",
+    "domain": "生命安全与健康教育",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "reasoning",
+    "description": "我的毕业季框：多彩的职业。了解行业变化、培养可迁移的技能与职业道德，并保持继续学习的意愿，才能适应未来岗位的调整。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "选择未来方向时，除了兴趣还应考虑什么？",
+      "answer": "自身能力、社会需求、行业发展与相应的职业道德要求。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.JK.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "我的毕业季",
+    "frames": "多彩的职业",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j142",
+    "name": "回望成长要客观看待收获与不足",
+    "domain": "学校生活",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "reasoning",
+    "description": "从这里出发框：回望成长。成长既有知识与能力的增长，也有性格、习惯与人际理解的变化；总结时既肯定努力，也诚实辨认还需改进的地方。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "做成长复盘时只记成绩、不提不足，会遗漏什么？",
+      "answer": "会遗漏需要改进的习惯与方法，不利于下一阶段有针对性的提升。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.SH.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "从这里出发",
+    "frames": "回望成长",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j143",
+    "name": "珍惜过程比只看一次结果更能支撑长远发展",
+    "domain": "学校生活",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "conceptual",
+    "description": "从这里出发框：回望成长。一次考试或比赛不能定义全部，过程中形成的坚持、合作与纠错能力，往往在更长时间里发挥作用。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "一次失利就否定自己，问题出在哪里？",
+      "answer": "把单一结果当成全部评价，忽略了过程中积累的能力与可改正的空间。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.SH.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "从这里出发",
+    "frames": "回望成长",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j144",
+    "name": "面向未来要把个人选择与时代脉搏结合起来",
+    "domain": "中国特色社会主义",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "reasoning",
+    "description": "从这里出发框：走向未来。国家发展不断产生新职业、新议题与新机会，关注社会需要、把个人所长投向有价值的方向，能让选择更有方向感。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "为什么规划未来时要了解国家与社会发展趋势？",
+      "answer": "个人发展离不开时代环境，顺应合理趋势能找到更广阔的实践空间。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "从这里出发",
+    "frames": "走向未来",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
+  },
+  {
+    "id": "cnd_j145",
+    "name": "走向未来需要勇气，也需要脚踏实地的准备",
+    "domain": "中国特色社会主义",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第3单元 走向未来的少年",
+    "type": "application",
+    "description": "从这里出发框：走向未来。既敢于设定有挑战的目标，也把知识、技能、体魄与心理调适一并准备好，遇到变化能保持踏实与韧性。",
+    "mastery_criteria": [
+      "能说出该框对应的核心观点与适用情境。",
+      "能结合生活实例说明这一观点，并辨明常见误解。"
+    ],
+    "diagnostic_question": {
+      "question": "「有勇气就够了，准备可以以后再说」，问题在哪？",
+      "answer": "勇气需要能力与准备支撑，否则目标难以落实，遇挫也不易坚持。"
+    },
+    "external": false,
+    "subject": "morality",
+    "standards": [
+      {
+        "id": "cds-2022:4.GQ.01",
+        "confidence": "inferred",
+        "note": "依据 2022 版义务教育道德与法治课程标准与国家中小学智慧教育平台 2026 最新统编人教版《道德与法治》九年级公开目录整理；本条为公开转述、非教材原文。"
+      }
+    ],
+    "catalog_status": "official_catalog_aligned",
+    "lesson": "从这里出发",
+    "frames": "走向未来",
+    "root_reason": "依据国家中小学智慧教育平台最新统编人教版九年级教材目录补齐原正典缺失的道德与法治九年级上下册。",
+    "edition": "统编人教版"
   }
 ]

@@ -4,7 +4,7 @@
   "source": "人教版教材正典目录 · 公开版仅收录已人工校对练习",
   "disclaimer": "离线智能助教：公开版暂无已校对练习；不调用外部大模型、不收集作答数据",
   "stats": {
-    "topics": 3666,
+    "topics": 3726,
     "explanations": 0,
     "pitfalls": 0,
     "breakthroughs": 0,
@@ -33008,6 +33008,546 @@
       "stage": "",
       "grade": 12,
       "chapter": "高二 选择性必修3《有机化学基础》",
+      "explained": false
+    },
+    {
+      "id": "cnd_j086",
+      "name": "改革开放让国家富强起来，也改变了普通人的生活",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第1单元 富强与创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_j087",
+      "name": "走向共同富裕要求发展成果由人民共享",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第1单元 富强与创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_j088",
+      "name": "共享发展要照顾到困难群体和基本民生",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第1单元 富强与创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_j089",
+      "name": "共同富裕靠全体人民共同奋斗逐步实现",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第1单元 富强与创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_j090",
+      "name": "创新来自生活需要，也反过来改变生活方式",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第1单元 富强与创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_j091",
+      "name": "创新让生活更便捷，也需要规则和伦理约束",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第1单元 富强与创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_j092",
+      "name": "建设创新型国家要把科技自立自强放在重要位置",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第1单元 富强与创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_j093",
+      "name": "创新人才培养要从小打好扎实基础与保持好奇心",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第1单元 富强与创新",
+      "explained": false
+    },
+    {
+      "id": "cnd_j094",
+      "name": "我国社会主义民主是全过程人民民主",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第2单元 民主与法治",
+      "explained": false
+    },
+    {
+      "id": "cnd_j095",
+      "name": "协商民主把不同意见在决策前充分讨论",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第2单元 民主与法治",
+      "explained": false
+    },
+    {
+      "id": "cnd_j096",
+      "name": "公民参与民主生活要有责任意识与理性态度",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第2单元 民主与法治",
+      "explained": false
+    },
+    {
+      "id": "cnd_j097",
+      "name": "民主监督既要看权利，也要看边界",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第2单元 民主与法治",
+      "explained": false
+    },
+    {
+      "id": "cnd_j098",
+      "name": "法治要求实行良法之治与善治",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第2单元 民主与法治",
+      "explained": false
+    },
+    {
+      "id": "cnd_j099",
+      "name": "全面依法治国要把权力关进制度的笼子",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第2单元 民主与法治",
+      "explained": false
+    },
+    {
+      "id": "cnd_j100",
+      "name": "厉行法治需要国家、社会与公民共同发力",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第2单元 民主与法治",
+      "explained": false
+    },
+    {
+      "id": "cnd_j101",
+      "name": "法治与德治相辅相成，不可互相替代",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第2单元 民主与法治",
+      "explained": false
+    },
+    {
+      "id": "cnd_j102",
+      "name": "中华文化源远流长、博大精深，需要传承与创新",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第3单元 文明与家园",
+      "explained": false
+    },
+    {
+      "id": "cnd_j103",
+      "name": "坚定文化自信要既不盲目自大也不妄自菲薄",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第3单元 文明与家园",
+      "explained": false
+    },
+    {
+      "id": "cnd_j104",
+      "name": "民族精神以爱国主义为核心，并有具体时代体现",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第3单元 文明与家园",
+      "explained": false
+    },
+    {
+      "id": "cnd_j105",
+      "name": "社会主义核心价值观为国家、社会和公民提供价值遵循",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第3单元 文明与家园",
+      "explained": false
+    },
+    {
+      "id": "cnd_j106",
+      "name": "人口、资源与环境问题相互关联，需要统筹看待",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第3单元 文明与家园",
+      "explained": false
+    },
+    {
+      "id": "cnd_j107",
+      "name": "坚持绿色发展，守住资源消耗上限与环境底线",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第3单元 文明与家园",
+      "explained": false
+    },
+    {
+      "id": "cnd_j108",
+      "name": "人与自然和谐共生要求尊重、顺应并保护自然",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第3单元 文明与家园",
+      "explained": false
+    },
+    {
+      "id": "cnd_j109",
+      "name": "建设美丽中国需要制度保障与全民行动并行",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第3单元 文明与家园",
+      "explained": false
+    },
+    {
+      "id": "cnd_j110",
+      "name": "我国是统一的多民族国家，各民族一律平等",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第4单元 和谐与梦想",
+      "explained": false
+    },
+    {
+      "id": "cnd_j111",
+      "name": "铸牢中华民族共同体意识要增进共同性、尊重差异性",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第4单元 和谐与梦想",
+      "explained": false
+    },
+    {
+      "id": "cnd_j112",
+      "name": "一个中国原则是维护国家主权和领土完整的根本遵循",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第4单元 和谐与梦想",
+      "explained": false
+    },
+    {
+      "id": "cnd_j113",
+      "name": "维护国家安全与统一要落实在守法与警惕中",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第4单元 和谐与梦想",
+      "explained": false
+    },
+    {
+      "id": "cnd_j114",
+      "name": "中国梦的本质是国家富强、民族振兴、人民幸福",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第4单元 和谐与梦想",
+      "explained": false
+    },
+    {
+      "id": "cnd_j115",
+      "name": "实现梦想需要认清阶段目标并接续奋斗",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第4单元 和谐与梦想",
+      "explained": false
+    },
+    {
+      "id": "cnd_j116",
+      "name": "实现中国梦必须走中国道路、弘扬中国精神、凝聚中国力量",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第4单元 和谐与梦想",
+      "explained": false
+    },
+    {
+      "id": "cnd_j117",
+      "name": "少年担当要把个人成长融入国家发展需要",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级上册 第4单元 和谐与梦想",
+      "explained": false
+    },
+    {
+      "id": "cnd_j118",
+      "name": "开放与互动让各国生产、生活和文化紧密相连",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第1单元 我们共同的世界",
+      "explained": false
+    },
+    {
+      "id": "cnd_j119",
+      "name": "文化多样性让世界丰富，也要求平等尊重",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第1单元 我们共同的世界",
+      "explained": false
+    },
+    {
+      "id": "cnd_j120",
+      "name": "国际关系在合作与竞争并存中不断调整",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第1单元 我们共同的世界",
+      "explained": false
+    },
+    {
+      "id": "cnd_j121",
+      "name": "世界多极化与经济全球化使格局更复杂",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第1单元 我们共同的世界",
+      "explained": false
+    },
+    {
+      "id": "cnd_j122",
+      "name": "和平与发展仍是时代主题，但面临诸多挑战",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第1单元 我们共同的世界",
+      "explained": false
+    },
+    {
+      "id": "cnd_j123",
+      "name": "各国应以对话协商解决分歧，反对霸权与强权",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第1单元 我们共同的世界",
+      "explained": false
+    },
+    {
+      "id": "cnd_j124",
+      "name": "构建人类命运共同体回应共同挑战",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第1单元 我们共同的世界",
+      "explained": false
+    },
+    {
+      "id": "cnd_j125",
+      "name": "互利共赢反对零和思维与单边主义",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第1单元 我们共同的世界",
+      "explained": false
+    },
+    {
+      "id": "cnd_j126",
+      "name": "中国在力所能及范围内承担国际责任",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第2单元 世界舞台上的中国",
+      "explained": false
+    },
+    {
+      "id": "cnd_j127",
+      "name": "中国担当既维护本国利益，也促进共同利益",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第2单元 世界舞台上的中国",
+      "explained": false
+    },
+    {
+      "id": "cnd_j128",
+      "name": "中国与世界在经贸、科技、文化上双向互动",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第2单元 世界舞台上的中国",
+      "explained": false
+    },
+    {
+      "id": "cnd_j129",
+      "name": "文明交流互鉴要求各美其美、美美与共",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第2单元 世界舞台上的中国",
+      "explained": false
+    },
+    {
+      "id": "cnd_j130",
+      "name": "抓住发展机遇要认清自身优势与外部环境",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第2单元 世界舞台上的中国",
+      "explained": false
+    },
+    {
+      "id": "cnd_j131",
+      "name": "应对挑战要把立足点放在自身高质量发展上",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第2单元 世界舞台上的中国",
+      "explained": false
+    },
+    {
+      "id": "cnd_j132",
+      "name": "共享发展机遇推动合作共赢",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第2单元 世界舞台上的中国",
+      "explained": false
+    },
+    {
+      "id": "cnd_j133",
+      "name": "促进共同发展要兼顾民生、生态与当地实际",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第2单元 世界舞台上的中国",
+      "explained": false
+    },
+    {
+      "id": "cnd_j134",
+      "name": "少年走向世界要有开放视野与扎实本领",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j135",
+      "name": "在对外交往中做有底气、有分寸的中国少年",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j136",
+      "name": "自强要把理想落到日复一日的行动里",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j137",
+      "name": "少年担当需要家国情怀与责任意识",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j138",
+      "name": "学习是贯穿一生的任务，不只发生在课堂",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j139",
+      "name": "面对升学与选择，要理性认识自己并学会调适压力",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j140",
+      "name": "职业没有高低贵贱，各有社会价值与能力要求",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j141",
+      "name": "准备职业要兼顾兴趣、能力与时代需要",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j142",
+      "name": "回望成长要客观看待收获与不足",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j143",
+      "name": "珍惜过程比只看一次结果更能支撑长远发展",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j144",
+      "name": "面向未来要把个人选择与时代脉搏结合起来",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
+      "explained": false
+    },
+    {
+      "id": "cnd_j145",
+      "name": "走向未来需要勇气，也需要脚踏实地的准备",
+      "subject": "morality",
+      "stage": "",
+      "grade": 9,
+      "chapter": "九年级下册 第3单元 走向未来的少年",
       "explained": false
     }
   ],
